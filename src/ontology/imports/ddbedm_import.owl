@@ -1,0 +1,78 @@
+Prefix(:=<https://w3id.org/mocho/imports/ddbedm_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/ddbedm_import.owl>
+<https://w3id.org/mocho/releases/2026-12-15/imports/ddbedm_import.owl>
+Annotation(owl:versionInfo "2026-12-15")
+
+Declaration(Class(<http://www.europeana.eu/schemas/edm/Agent>))
+Declaration(Class(<http://www.europeana.eu/schemas/edm/Event>))
+Declaration(Class(<http://www.europeana.eu/schemas/edm/PhysicalThing>))
+Declaration(Class(<http://www.europeana.eu/schemas/edm/Place>))
+Declaration(Class(<http://www.europeana.eu/schemas/edm/TimeSpan>))
+Declaration(Class(<http://www.europeana.eu/schemas/edm/WebResource>))
+Declaration(ObjectProperty(<http://www.europeana.eu/schemas/edm/currentLocation>))
+Declaration(ObjectProperty(<http://www.europeana.eu/schemas/edm/occurredAt>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#note>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://www.europeana.eu/schemas/edm/currentLocation> (edm:currentLocation)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/currentLocation> "edm:currentLocation"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.europeana.eu/schemas/edm/currentLocation> "DDB-EDM profile (ProvidedCHO row 25, edm:ProvidedCHO): used for Europeana and DDB; mandatory: no; repeatable: no; range: edm:Place; value: Place URI; notes: to describe the place where the edm:ProvidedCHO is located"@en)
+
+# Object Property: <http://www.europeana.eu/schemas/edm/occurredAt> (edm:occurredAt)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/occurredAt> "edm:occurredAt"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.europeana.eu/schemas/edm/occurredAt> "DDB-EDM profile (ConceptualClasses row 47, edm:Event): used for DDB; mandatory: an edm:Event must have at least an edm:occurredAt or an edm:happenedAt or a crm:P11_had_participant; repeatable: yes; range: edm:TimeSpan; value: TimeSpan URI; notes: if edm:occuredAt is used, there must be at least two edm:occuredAt properties - one for the vocnet URI und notation and one for the begin and end timespan"@en)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://www.europeana.eu/schemas/edm/Agent> (edm:Agent)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/Agent> "edm:Agent"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.europeana.eu/schemas/edm/Agent> "Leonardo da Vinci, the British Museum, W3C")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.europeana.eu/schemas/edm/Agent> "Rationale: This class is a domain of edm:wasPresentAt")
+
+# Class: <http://www.europeana.eu/schemas/edm/Event> (edm:Event)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/Event> "edm:Event"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.europeana.eu/schemas/edm/Event> "the 2nd World War"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.europeana.eu/schemas/edm/Event> "the act of painting Mona Lisa"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.europeana.eu/schemas/edm/Event> "the change of custody of Mona Lisa"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#note> <http://www.europeana.eu/schemas/edm/Event> "Events are identified either by the content provider or by Europeana enrichment at ingestion time"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.europeana.eu/schemas/edm/Event> "Rationale:This class is a domain of edm:happenedAt and the domain of edm:occurredAt"@en)
+
+# Class: <http://www.europeana.eu/schemas/edm/PhysicalThing> (edm:PhysicalThing)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/PhysicalThing> "edm:PhysicalThing"@en)
+
+# Class: <http://www.europeana.eu/schemas/edm/Place> (edm:Place)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/Place> "edm:Place"@en)
+
+# Class: <http://www.europeana.eu/schemas/edm/TimeSpan> (edm:TimeSpan)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/TimeSpan> "edm:TimeSpan"@en)
+
+# Class: <http://www.europeana.eu/schemas/edm/WebResource> (edm:WebResource)
+
+AnnotationAssertion(rdfs:label <http://www.europeana.eu/schemas/edm/WebResource> "edm:WebResource"@en)
+
+
+)

@@ -1,0 +1,11 @@
+http://purl.org/dc/terms/alternative
+http://purl.org/dc/terms/created
+http://purl.org/dc/terms/date
+http://purl.org/dc/terms/extent
+http://purl.org/dc/terms/hasPart
+http://purl.org/dc/terms/isPartOf
+http://purl.org/dc/terms/issued
+http://purl.org/dc/terms/language
+http://purl.org/dc/terms/medium
+http://purl.org/dc/terms/rights
+http://purl.org/dc/terms/subject

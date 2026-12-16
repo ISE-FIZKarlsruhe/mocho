@@ -1,0 +1,1781 @@
+{
+  "graphs" : [ {
+    "id" : "https://w3id.org/mocho/mocho-base.json",
+    "meta" : {
+      "basicPropertyValues" : [ {
+        "pred" : "http://purl.org/dc/elements/1.1/type",
+        "val" : "http://purl.obolibrary.org/obo/IAO_8000001"
+      }, {
+        "pred" : "http://purl.org/dc/terms/description",
+        "val" : "An extension of the Europeana Data Model (EDM) that links the records of the Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA, Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology, Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each source class or property sits below a mocho hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level."
+      }, {
+        "pred" : "http://purl.org/dc/terms/license",
+        "val" : "https://creativecommons.org/licenses/by/4.0/deed.en"
+      }, {
+        "pred" : "http://purl.org/dc/terms/title",
+        "val" : "Middle Ontology for Cultural Heritage Objects"
+      }, {
+        "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+        "val" : "frbr:ResponsibleEntity, frbr:Person, frbr:CorporateBody, frbr:Place, frbr:Concept and frbr:Event are declared by IRI, without the FRBR Core import, as superclasses of MOCHO classes. Imported, FRBR Core's disjointness axioms (Work, Expression, Manifestation and Item pairwise; Person and Corporate Body; Concept, Event, Object and Place) would become part of MOCHO, where they make classes placed at two WEMI levels unsatisfiable and a resource typed both mocho:Concept and mocho:Place inconsistent. A consumer who loads FRBR Core gets these axioms back (cls-D04 FRBR Core retired)."
+      }, {
+        "pred" : "http://www.w3.org/2002/07/owl#priorVersion",
+        "val" : "https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/mocho-full.owl"
+      }, {
+        "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
+        "val" : "2.0"
+      } ],
+      "version" : "https://w3id.org/mocho/releases/2.0/mocho-base.json"
+    },
+    "nodes" : [ {
+      "id" : "http://purl.org/dc/terms/Agent",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/dc/terms/PeriodOfTime",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#Concept",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#CorporateBody",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#Event",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#Person",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#Place",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.org/vocab/frbr/core#ResponsibleEntity",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.europeana.eu/schemas/edm/PhysicalThing",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.europeana.eu/schemas/edm/WebResource",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://www.w3.org/2004/02/skos/core#Concept",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/Expression",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/Item",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/Manifestation",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/Work",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#Agent",
+      "lbl" : "mocho:Agent",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#CollectiveAgent",
+      "lbl" : "mocho:CollectiveAgent",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://www.ica.org/standards/RiC/ontology#Group"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Two or more agents that act together as an agent."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Concept",
+      "lbl" : "mocho:Concept",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#Conference",
+      "lbl" : "mocho:Conference",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "An event, as NFDIcore treats it (NFDI_0010020, an event under BFO process). GND's reading of a conference as a corporate body (gndo:ConferenceOrEvent subClassOf rdac:C10005) is not taken; cls-D07 mocho disjointness, amendment of 2026-11-29." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0010020"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An event where experts and scholars gather to present research, exchange ideas, and discuss advancements in a particular field."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#CorporateBody",
+      "lbl" : "mocho:CorporateBody",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#CulturalHeritage",
+      "lbl" : "mocho:CulturalHeritage",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://w3id.org/arco/ontology/arco/CulturalProperty"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A legacy, tangible or intangible, that a community recognises as part of its cultural heritage."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Event",
+      "lbl" : "mocho:Event",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#Expression",
+      "lbl" : "mocho:Expression",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Hub for the Expression level: classes that their own source defines at the Expression level sit below it (cls-D01 decision 1), openwemi:Expression sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Expression, \"A perceivable form of the creation.\" (cls-D01 decision 7)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.ifla.org/VII/s13/frbr/"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://ns.dublincore.org/openwemi/"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "The intellectual or artistic realization of a work in the form of alpha-numeric, musical, or choreographic notation, sound, image, object, movement, etc., or any combination of such forms."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "The German text of Goethe's Faust, Part One"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Family",
+      "lbl" : "mocho:Family",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#ImmovableHeritage",
+      "lbl" : "mocho:ImmovableHeritage",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://w3id.org/arco/ontology/arco/ImmovableCulturalProperty"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Tangible heritage that is fastened to or incorporated into the ground or another physical thing, such as buildings, monumental complexes and sites."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#IntangibleHeritage",
+      "lbl" : "mocho:IntangibleHeritage",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://ich.unesco.org/en/convention"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Practices, representations, expressions, knowledge and skills that communities recognise as part of their cultural heritage."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Item",
+      "lbl" : "mocho:Item",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Hub for the Item level: classes that their own source defines at the Item level sit below it (cls-D01 decision 1), openwemi:Item sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Item, \"An exemplar of a creation.\" (cls-D01 decision 7)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.ifla.org/VII/s13/frbr/"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://ns.dublincore.org/openwemi/"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A single exemplar of a manifestation."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "A copy of the first edition of Goethe's Faust, Part One (1808)"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Manifestation",
+      "lbl" : "mocho:Manifestation",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Hub for the Manifestation level: classes that their own source defines at the Manifestation level sit below it (cls-D01 decision 1), openwemi:Manifestation sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition adapts the FRBR Final Report (IFLA 1997, amended 2009) and covers physical and digital form, as the dct:description of openwemi:Manifestation does (\"realized in some physical or digital form\"); source: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Manifestation, \"The physical embodiment of a creation.\" (cls-D01 decision 7)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.ifla.org/VII/s13/frbr/"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://ns.dublincore.org/openwemi/"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An embodiment of an expression of a work, in physical or digital form."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Goethe's Faust, first edition of Part One (1808)"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#MovableHeritage",
+      "lbl" : "mocho:MovableHeritage",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://w3id.org/arco/ontology/arco/MovableCulturalProperty"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Tangible heritage that has physical boundaries separating it from other things, so that it can be moved."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#Person",
+      "lbl" : "mocho:Person",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#Place",
+      "lbl" : "mocho:Place",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#TangibleHeritage",
+      "lbl" : "mocho:TangibleHeritage",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://w3id.org/arco/ontology/arco/TangibleCulturalProperty"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Cultural heritage that is a physical thing, movable or immovable."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#TimeSpan",
+      "lbl" : "mocho:TimeSpan",
+      "type" : "CLASS"
+    }, {
+      "id" : "https://w3id.org/mocho#Work",
+      "lbl" : "mocho:Work",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Hub for the Work level: classes that their own source defines at the Work level sit below it (cls-D01 decision 1), openwemi:Work sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Work, \"An abstract notion of an artistic or intellectual creation.\" (cls-D01 decision 7)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://www.ifla.org/VII/s13/frbr/"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://ns.dublincore.org/openwemi/"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A distinct intellectual or artistic creation."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Goethe's Faust"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.org/dc/terms/contributor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/creator",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/hasFormat",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/hasPart",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/isFormatOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/isPartOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/relation",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.org/dc/terms/subject",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/expressedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/expresses",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/instantiatedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/instantiates",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/manifestedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://ns.dublincore.org/openwemi/manifests",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://w3id.org/mocho#adaptedBy",
+      "lbl" : "mocho:adaptedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "A work/expression adapted in another one.\n\nThis property describe the modification of an original work that is sufficient in degree to warrant their being considered as new works, rather than simply different expressions of the same work. If there exists a relation of this kind among two different expressions, they always refer to different works." ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#adapts",
+      "lbl" : "mocho:adapts",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "It identifies the work/expression of an adapted one." ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#depictedBy",
+      "lbl" : "mocho:depictedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://w3id.org/mocho#depicts",
+      "lbl" : "mocho:depicts",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://w3id.org/mocho#embodiedBy",
+      "lbl" : "mocho:embodiedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#embodies",
+      "lbl" : "mocho:embodies",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#exemplifiedBy",
+      "lbl" : "mocho:exemplifiedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#exemplifies",
+      "lbl" : "mocho:exemplifies",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#exemplifiesWork",
+      "lbl" : "mocho:exemplifiesWork",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An item linked to the work of which it is an exemplar."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#expressedBy",
+      "lbl" : "mocho:expressedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#expresses",
+      "lbl" : "mocho:expresses",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasArchitect",
+      "lbl" : "mocho:hasArchitect",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10062"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for creating an architectural design."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasArtist",
+      "lbl" : "mocho:hasArtist",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10058"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for creating an original graphic design, drawing, painting or similar work."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasAuthor",
+      "lbl" : "mocho:hasAuthor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10061"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for creating it as a textual work."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasCommissioner",
+      "lbl" : "mocho:hasCommissioner",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10287"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for commissioning it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasContributor",
+      "lbl" : "mocho:hasContributor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "Hub for properties that link a resource to an agent who contributes to it; mocho:hasCreator, mocho:hasPublisher and mocho:hasPerformer sit below it, the source contribution properties below those or below it directly (cls-D03 hub rule, cls-D11, cls-D14). No domain and no range; schema:rangeIncludes names mocho:Agent." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/dc/terms/contributor"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent responsible for making contributions to the resource."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasCreator",
+      "lbl" : "mocho:hasCreator",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/vocab/frbr/core#creator"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10065"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work, expression or manifestation linked to an agent responsible for creating it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasDedicatee",
+      "lbl" : "mocho:hasDedicatee",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/i/P40025"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10069"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work or item linked to an agent to whom it is dedicated, in acknowledgement of that agent's inspiration or support."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasDedicator",
+      "lbl" : "mocho:hasDedicator",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10048"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent who dedicates it to another agent, in acknowledgement of that agent's inspiration or support."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasDesigner",
+      "lbl" : "mocho:hasDesigner",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10051"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for creating a design for an object."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasFormerOwner",
+      "lbl" : "mocho:hasFormerOwner",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/i/P40019"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An item or object linked to an agent who had former legal possession of it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasIssuer",
+      "lbl" : "mocho:hasIssuer",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10046"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent who issues it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasOwner",
+      "lbl" : "mocho:hasOwner",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/i/P40021"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An item or object linked to an agent who has current or former legal possession of it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasPart",
+      "lbl" : "mocho:hasPart",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/dc/terms/hasPart"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A related resource that is included either physically or logically in the described resource."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasPerformer",
+      "lbl" : "mocho:hasPerformer",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20039"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An expression linked to an agent who contributes to it by performing music, acting, dancing, speaking or another role."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasPhotographer",
+      "lbl" : "mocho:hasPhotographer",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10056"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an agent responsible for creating it as a photographic work."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasPlace",
+      "lbl" : "mocho:hasPlace",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20218"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/i/P40162"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30086"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30087"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30088"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10218"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work, expression, manifestation or item linked to a place from which it originated, where it was recorded, produced, manufactured or published, or where it is held."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Place"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasPublisher",
+      "lbl" : "mocho:hasPublisher",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30083"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A manifestation linked to an agent responsible for publishing, releasing or issuing it."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasRelatedAgent",
+      "lbl" : "mocho:hasRelatedAgent",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/x/P00006"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A resource linked to an agent who is associated with it in any role."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasReproduction",
+      "lbl" : "mocho:hasReproduction",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An item or manifestation linked to a manifestation that reproduces its content in another format, such as a full digitisation."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasSculptor",
+      "lbl" : "mocho:hasSculptor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10202"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work linked to an artist responsible for creating it as a three-dimensional work by modelling, carving or a similar technique."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasSubject",
+      "lbl" : "mocho:hasSubject",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/vocab/frbr/core#subject"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A resource linked to something it is about: a topic, agent, place, time span, event or work."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasTimeSpan",
+      "lbl" : "mocho:hasTimeSpan",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20004"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30009"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30010"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30011"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10219"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A work, expression, manifestation or event linked to a time span in which it originated, was recorded, produced, manufactured or published, or in which it took place."
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#TimeSpan"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hierarchyType",
+      "lbl" : "mocho:hierarchyType",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "Links a DDB ProvidedCHO to its DDB hierarchy type concept (vocnet hierarchietyp, http://ddb.vocnet.org/hierarchietyp/). Replaces ddb:hierarchyType, which DDB-EDM declares a datatype property although the transform writes concept IRIs as its values." ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isArchitectOf",
+      "lbl" : "mocho:isArchitectOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work for which it created an architectural design."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isArtistOf",
+      "lbl" : "mocho:isArtistOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work for which it created an original graphic design, drawing, painting or similar work."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isAuthorOf",
+      "lbl" : "mocho:isAuthorOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work that it created as a textual work."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isCommissionerOf",
+      "lbl" : "mocho:isCommissionerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work that it commissioned."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isContributorOf",
+      "lbl" : "mocho:isContributorOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isCreatorOf",
+      "lbl" : "mocho:isCreatorOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10065"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work, expression or manifestation that it is responsible for creating."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isDedicateeOf",
+      "lbl" : "mocho:isDedicateeOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isDedicatorOf",
+      "lbl" : "mocho:isDedicatorOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10048"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work that it dedicates to another agent."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isDesignerOf",
+      "lbl" : "mocho:isDesignerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work for which it created a design for an object."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isFormerOwnerOf",
+      "lbl" : "mocho:isFormerOwnerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to an item or object of which it had former legal possession."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isIssuerOf",
+      "lbl" : "mocho:isIssuerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work that it issues."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isOwnerOf",
+      "lbl" : "mocho:isOwnerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to an item or object of which it has current or former legal possession."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isPartOf",
+      "lbl" : "mocho:isPartOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/dc/terms/isPartOf"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A related resource in which the described resource is physically or logically included."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isPerformerOf",
+      "lbl" : "mocho:isPerformerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20039"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to an expression to which it contributes by performing."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isPhotographerOf",
+      "lbl" : "mocho:isPhotographerOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a work that it created as a photographic work."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isPlaceOf",
+      "lbl" : "mocho:isPlaceOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20218"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/i/P40162"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30086"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30087"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30088"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10218"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A place linked to a work, expression, manifestation or item that originated, was recorded, produced, manufactured or published there, or is held there."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Place"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isPublisherOf",
+      "lbl" : "mocho:isPublisherOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30083"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a manifestation that it published, released or issued."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isRelatedAgentOf",
+      "lbl" : "mocho:isRelatedAgentOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An agent linked to a resource with which it is associated in any role."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isReproductionOf",
+      "lbl" : "mocho:isReproductionOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isSculptorOf",
+      "lbl" : "mocho:isSculptorOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An artist linked to a work that it created as a three-dimensional work by modelling, carving or a similar technique."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Agent"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isSubjectOf",
+      "lbl" : "mocho:isSubjectOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://purl.org/vocab/frbr/core#subject"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Something linked to a resource that is about it."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#isTimeSpanOf",
+      "lbl" : "mocho:isTimeSpanOf",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/e/P20004"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30009"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30010"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/m/P30011"
+        }, {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "http://rdaregistry.info/Elements/w/P10219"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A time span linked to a work, expression, manifestation or event that originated, was recorded, produced, manufactured or published in it, or took place in it."
+        }, {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#TimeSpan"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#manifestedBy",
+      "lbl" : "mocho:manifestedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#manifests",
+      "lbl" : "mocho:manifests",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Manifestation"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#mediaType",
+      "lbl" : "mocho:mediaType",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "Links a DDB ProvidedCHO to its mediatype (DDB medientyp) concept. Mediatype values: mt001 Audio, mt002 Image, mt003 Text, mt004 Full Text, mt005 Video, mt006 Other, mt007 No Digital Representation, mt008 Institution, mt009 Public View (xTree.public), mt010 3D Model (English labels per the cls-D23 label rules); only mt001, mt002, mt003, mt005, mt007 and mt010 occur in the DDB data." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A resource linked to the DDB media type (vocnet medientyp) of its digital representation. In the DDB cortex record the value is the medientyp concept given as the type of the record's web resources (edm:WebResource type, declared as an edm:Concept); a record without a digital representation has a web resource typed mt007 No Digital Representation. A few records carry two media types."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#relatedEndeavor",
+      "lbl" : "mocho:relatedEndeavor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "https://w3id.org/mocho#representedBy",
+      "lbl" : "mocho:representedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#represents",
+      "lbl" : "mocho:represents",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Expression"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#sector",
+      "lbl" : "mocho:sector",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "Links a DDB ProvidedCHO to its institutional sector (DDB sparte) concept. Sector values: sparte001 Archive, sparte002 Library, sparte003 Monument Preservation, sparte004 Research, sparte005 Media Library, sparte006 Museum, sparte007 Other (ddb.vocnet.org skos:prefLabel, except sectors 3 and 5, which use the preferred labels of gemea data/reference/ddb-sectors-preferred.csv)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A resource linked to the DDB sector (vocnet sparte) of the institution that provided its record. In the DDB cortex record the value is the sparte concept given as the type of the data-providing agent (edm:Agent type, declared as an edm:Concept); it describes the provider, not the object."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#workExemplifiedBy",
+      "lbl" : "mocho:workExemplifiedBy",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "https://schema.org/domainIncludes",
+          "val" : "https://w3id.org/mocho#Work"
+        }, {
+          "pred" : "https://schema.org/rangeIncludes",
+          "val" : "https://w3id.org/mocho#Item"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#hasIdentifier",
+      "lbl" : "mocho:hasIdentifier",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "comments" : [ "Generic hub for identifier strings of a resource or agent, e.g. the ISIL of a data provider (wdt:P791). A datatype property: its values are literals." ]
+      }
+    }, {
+      "id" : "https://w3id.org/mocho#mimeType",
+      "lbl" : "mocho:mimeType",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "comments" : [ "MIME type of the digital binary associated with this WebResource. Sourced from binaries.binary[].mimetype in the DDB JSON API response (non-EDM field). Example: \"image/jpeg\"." ]
+      }
+    }, {
+      "id" : "http://purl.org/dc/elements/1.1/type",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/description",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/license",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/source",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/title",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.w3.org/2004/02/skos/core#definition",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.w3.org/2004/02/skos/core#example",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://schema.org/domainIncludes",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://schema.org/rangeIncludes",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    } ],
+    "edges" : [ {
+      "sub" : "https://w3id.org/mocho#Agent",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/dc/terms/Agent"
+    }, {
+      "sub" : "https://w3id.org/mocho#Agent",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#ResponsibleEntity"
+    }, {
+      "sub" : "https://w3id.org/mocho#CollectiveAgent",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#Agent"
+    }, {
+      "sub" : "https://w3id.org/mocho#Concept",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#Concept"
+    }, {
+      "sub" : "https://w3id.org/mocho#Conference",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#Event"
+    }, {
+      "sub" : "https://w3id.org/mocho#CorporateBody",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#CorporateBody"
+    }, {
+      "sub" : "https://w3id.org/mocho#CorporateBody",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#CollectiveAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#Event",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#Event"
+    }, {
+      "sub" : "https://w3id.org/mocho#Expression",
+      "pred" : "is_a",
+      "obj" : "https://ns.dublincore.org/openwemi/Expression"
+    }, {
+      "sub" : "https://w3id.org/mocho#Family",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#CollectiveAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#ImmovableHeritage",
+      "pred" : "is_a",
+      "obj" : "http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"
+    }, {
+      "sub" : "https://w3id.org/mocho#ImmovableHeritage",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#TangibleHeritage"
+    }, {
+      "sub" : "https://w3id.org/mocho#IntangibleHeritage",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#CulturalHeritage"
+    }, {
+      "sub" : "https://w3id.org/mocho#Item",
+      "pred" : "is_a",
+      "obj" : "https://ns.dublincore.org/openwemi/Item"
+    }, {
+      "sub" : "https://w3id.org/mocho#Manifestation",
+      "pred" : "is_a",
+      "obj" : "https://ns.dublincore.org/openwemi/Manifestation"
+    }, {
+      "sub" : "https://w3id.org/mocho#MovableHeritage",
+      "pred" : "is_a",
+      "obj" : "http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"
+    }, {
+      "sub" : "https://w3id.org/mocho#MovableHeritage",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#TangibleHeritage"
+    }, {
+      "sub" : "https://w3id.org/mocho#Person",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#Person"
+    }, {
+      "sub" : "https://w3id.org/mocho#Person",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#Agent"
+    }, {
+      "sub" : "https://w3id.org/mocho#Place",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/vocab/frbr/core#Place"
+    }, {
+      "sub" : "https://w3id.org/mocho#TangibleHeritage",
+      "pred" : "is_a",
+      "obj" : "http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"
+    }, {
+      "sub" : "https://w3id.org/mocho#TangibleHeritage",
+      "pred" : "is_a",
+      "obj" : "http://www.europeana.eu/schemas/edm/PhysicalThing"
+    }, {
+      "sub" : "https://w3id.org/mocho#TangibleHeritage",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/mocho#CulturalHeritage"
+    }, {
+      "sub" : "https://w3id.org/mocho#TimeSpan",
+      "pred" : "is_a",
+      "obj" : "http://purl.org/dc/terms/PeriodOfTime"
+    }, {
+      "sub" : "https://w3id.org/mocho#Work",
+      "pred" : "is_a",
+      "obj" : "https://ns.dublincore.org/openwemi/Work"
+    }, {
+      "sub" : "https://w3id.org/mocho#adaptedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#adapts",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#embodiedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/manifestedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#embodies",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/manifests"
+    }, {
+      "sub" : "https://w3id.org/mocho#exemplifiedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiatedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#exemplifies",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiates"
+    }, {
+      "sub" : "https://w3id.org/mocho#exemplifiesWork",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiates"
+    }, {
+      "sub" : "https://w3id.org/mocho#expressedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/expressedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#expresses",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/expresses"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasArchitect",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasCreator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasArtist",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasCreator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasAuthor",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasCreator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCommissioner",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasRelatedAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasContributor",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/contributor"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasContributor",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasRelatedAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCreator",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/creator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCreator",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasContributor"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCreator",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasRelatedAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDedicatee",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDedicator",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDesigner",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasCreator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasFormerOwner",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasOwner"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasIssuer",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasRelatedAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasOwner",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasRelatedAgent"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPart",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/hasPart"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPerformer",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasContributor"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPhotographer",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasCreator"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPlace",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPublisher",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasContributor"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasReproduction",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/hasFormat"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasSculptor",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/mocho#hasArtist"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasSubject",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/subject"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasTimeSpan",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#isPartOf",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/isPartOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#isReproductionOf",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/isFormatOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#manifestedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/manifestedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#manifests",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/manifests"
+    }, {
+      "sub" : "https://w3id.org/mocho#relatedEndeavor",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.org/dc/terms/relation"
+    }, {
+      "sub" : "https://w3id.org/mocho#representedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiatedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#represents",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiates"
+    }, {
+      "sub" : "https://w3id.org/mocho#workExemplifiedBy",
+      "pred" : "subPropertyOf",
+      "obj" : "https://ns.dublincore.org/openwemi/instantiatedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#adaptedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#adapts"
+    }, {
+      "sub" : "https://w3id.org/mocho#depictedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#depicts"
+    }, {
+      "sub" : "https://w3id.org/mocho#embodiedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#embodies"
+    }, {
+      "sub" : "https://w3id.org/mocho#exemplifiedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#exemplifies"
+    }, {
+      "sub" : "https://w3id.org/mocho#exemplifiesWork",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#workExemplifiedBy"
+    }, {
+      "sub" : "https://w3id.org/mocho#expressedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#expresses"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasArchitect",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isArchitectOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasArtist",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isArtistOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasAuthor",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isAuthorOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCommissioner",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isCommissionerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasContributor",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isContributorOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasCreator",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isCreatorOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDedicatee",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isDedicateeOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDedicator",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isDedicatorOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasDesigner",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isDesignerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasFormerOwner",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isFormerOwnerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasIssuer",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isIssuerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasOwner",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isOwnerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPart",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isPartOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPerformer",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isPerformerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPhotographer",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isPhotographerOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPlace",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isPlaceOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasPublisher",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isPublisherOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasRelatedAgent",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isRelatedAgentOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasReproduction",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isReproductionOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasSculptor",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isSculptorOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasSubject",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isSubjectOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#hasTimeSpan",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#isTimeSpanOf"
+    }, {
+      "sub" : "https://w3id.org/mocho#manifestedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#manifests"
+    }, {
+      "sub" : "https://w3id.org/mocho#representedBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/mocho#represents"
+    } ],
+    "domainRangeAxioms" : [ {
+      "predicateId" : "https://w3id.org/mocho#hierarchyType",
+      "rangeClassIds" : [ "http://www.w3.org/2004/02/skos/core#Concept" ]
+    }, {
+      "predicateId" : "https://w3id.org/mocho#mediaType",
+      "rangeClassIds" : [ "http://www.w3.org/2004/02/skos/core#Concept" ]
+    }, {
+      "predicateId" : "https://w3id.org/mocho#sector",
+      "rangeClassIds" : [ "http://www.w3.org/2004/02/skos/core#Concept" ]
+    } ]
+  } ]
+}

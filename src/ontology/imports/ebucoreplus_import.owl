@@ -1,0 +1,359 @@
+Prefix(:=<https://w3id.org/mocho/imports/ebucoreplus_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/ebucoreplus_import.owl>
+<https://w3id.org/mocho/releases/2.0/imports/ebucoreplus_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://www.ebu.ch/metadata/ontologies/ebucoreplus/2.0.0>)
+Annotation(owl:versionInfo "2026-03-19")
+
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset>))
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject>))
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork>))
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource>))
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource>))
+Declaration(Class(<http://www.w3.org/2004/02/skos/core#Concept>))
+Declaration(Class(<http://www.w3.org/2004/02/skos/core#ConceptScheme>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#inScheme>))
+Declaration(DataProperty(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio>))
+Declaration(DataProperty(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription>))
+Declaration(DataProperty(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag>))
+Declaration(DataProperty(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#title>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#abridgedTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#serialTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#seriesTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#subtitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#translationTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#versionTitle>))
+Declaration(NamedIndividual(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#workingTitle>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://www.w3.org/2004/02/skos/core#definition> (definition)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core>)
+AnnotationAssertion(rdfs:label <http://www.w3.org/2004/02/skos/core#definition> "definition"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core#definition> "A statement or formal explanation of the meaning of a concept."@en)
+
+# Annotation Property: <http://www.w3.org/2004/02/skos/core#example> (example)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#example> <http://www.w3.org/2004/02/skos/core>)
+AnnotationAssertion(rdfs:label <http://www.w3.org/2004/02/skos/core#example> "example"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core#example> "An example of the use of a concept."@en)
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#inScheme> (is in scheme)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#inScheme> <http://www.w3.org/2004/02/skos/core>)
+AnnotationAssertion(rdfs:label <http://www.w3.org/2004/02/skos/core#inScheme> "is in scheme"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core#inScheme> "Relates a resource (for example a concept) to a concept scheme in which it is included."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.w3.org/2004/02/skos/core#inScheme> "A concept may be a member of more than one concept scheme."@en)
+ObjectPropertyRange(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.w3.org/2004/02/skos/core#ConceptScheme>)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> (Rapport d'aspect)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "Pour spécifier le rapport d'aspect."@fr)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "To specify the aspect ratio."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "Um das Seitenverhältnis festzulegen."@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "Aspect ratio"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "Bildseitenverhältnis"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> "Rapport d'aspect"@fr)
+DataPropertyRange(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> xsd:string)
+
+# Data Property: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> (Beschreibung des Inhalts)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "Ceci peut être spécialisé en utilisant des sous-propriétés comme celles définies dans https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_DescriptionTypeCodeCS.xml mises en œuvre à titre d'exemple, comme par exemple \"summary\" ou \"script\"."@fr)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "Dies kann durch die Verwendung von Untereigenschaften spezialisiert werden wie in https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_DescriptionTypeCodeCS.xml definiert als Beispiele implementiert sind, wie z.B. 'summary' oder 'Skript'."@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "This can be specialised by using sub-properties like defined in https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_DescriptionTypeCodeCS.xml implemented as examples as e.g. 'summary' or 'script'."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> <dc:description>)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "Beschreibung des Inhalts"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "Content description"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription> "Description du contenu"@fr)
+
+# Data Property: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> (Tag)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "Pour fournir une liste de balises."@fr)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "To provide a list of tags."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "Zur Bereitstellung einer Liste von Tags."@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "Tag"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "Tag"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> "Étiquette"@fr)
+SubDataPropertyOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#contentDescription>)
+
+# Data Property: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> (Titel)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Alle Werte des EBU-Titelstatus-Klassifizierungsschemas (https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_TitleStatusCodeCS.xml) sind Kandidaten Untereigenschaften der Eigenschaft title, wie sie zum Beispiel mit alternativeTitel."@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Specifies the title or name given to the resource. A root for the definition of subproperties defining ebucore titles of different types. The ebucore title type can be used to define sub-properties to optionally refine the category of the title. All value of the EBU title status classification scheme (https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_TitleStatusCodeCS.xml) are candidates subproperties of the title property as implemented for an example with alternativeTitle."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Toutes les valeurs du système de classification du statut du titre de l'UER (https://github.com/ebu/ebu_cs/blob/main/metadata/cs/ebu_TitleStatusCodeCS.xml) sont des candidats sous-propriétés de la propriété title comme implémenté par exemple avec alternativeTitle."@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Titel"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Title"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> "Titre"@fr)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> (Asset)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Assets are EditorialObjects or Resources with associated Rights. An «Asset» is an object to which an identifier will be associated at commissioning time. It serves as a central reference point to manage rights associated with EditorialObjects, MediaResources or Essences, and - by inference - PublicationEvents (distribution and exploitation conditions). Remember that the MediaResources or Essences will in this model always be represented by an EditorialObject. Example: The CCDM model allows the association of Rights to a related EditorialObject that is represented by one or more Essences."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Assets sind Inhaltsobjekte oder Medienobjekte und ihre zugeordneten (Verwertungs-)Rechte. Ein Asset erhält durch die Beauftragung einen Identifikator. Es dient als zentrale Referenz, um die Rechte zu verwalten, die mit Inhaltsobjekten, Medienobjekten, Essenzen sowie Veröffentlichungsereignissen (per Deduktion) verknüpft sind. Achtung: Medienobjekte oder Essenzen werden in diesem Modell immer durch Inhaltsobjekte repräsentiert. Beispiel: CCDM gestattet die Verknüpfung von Verwertungsrechten mit einem Inhaltsobjekt, das von einem oder auch mehreren Essenzen repräsentiert wird."@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Les actifs sont des EditorialObjects ou des ressources avec des droits associés. Un \"Asset\" est un objet auquel un identifiant sera associé lors de la mise en service. Il sert de point de référence central pour gérer les droits associés aux EditorialObjects, MediaResources ou Essences, et par déduction - les PublicationEvents (conditions de distribution et d'exploitation). Il est a noté que les MediaResources ou Essences seront dans ce modèle toujours représentées par un EditorialObject. Exemple : Le modèle CCDM permet l'association de droits à un EditorialObject connexe représenté par une ou plusieurs essences, Essences."@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Actif"@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Asset"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "Asset"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "a media object that is intended for publication and consumption, attributed with author's rights and copyrights, and representing value."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "ein Medienobjekt, das für die Veröffentlichung und den Konsum bestimmt ist, mit Urheberrechten und Copyrights versehen ist und einen Wert darstellt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "un objet médiatique destiné à être publié et consommé, auquel sont attribués des droits d'auteur et des droits de reproduction, et qui représente une valeur."@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "- a film on tape in the archive
+- a digital audio recording with associated author's right and copyright
+- a book
+- a collection of books"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "- ein Film auf Band im Archiv
+- eine digitale Tonaufnahme mit Urheberrecht und Copyright
+- ein Buch
+- eine Sammlung von Büchern"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset> "- un film sur bande dans les archives
+- un enregistrement audio numérique avec droits d'auteur et copyright associés
+- un livre
+- une collection de livres"@fr)
+
+# Class: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> (Objet éditorial)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "An EditorialObject collects all the descriptive information about an object to be realised as a single MediaResource or a collection thereof. An «EditorialObject» describes any idea, any story and will be used to transform a concept into an editorial definition of a MediaResource before fabrication (Production Domain) and Distribution (Distribution Domain). An «EditorialObject» is a set of descriptive metadata summarising e.g. editing decisions. An «EditorialObject» can be a group of EditorialObjects. An «EditorialObject» can also be a part of another «EditorialObject», which is defined by its start time and duration. EditorialObjects can be ordered either as groups or as items on a timeline. Examples of simple EditorialObjects: Programme, Item, Shot,Part, etc. Examples of Groups: Brand, Series, Serial, Collection, etc.
+
+A simplifieduse-case:
+A news broadcast consists of two news items. One news item contains the last ten seconds of a one minute long interview taken from another source (i.e. 50\">60\" ). This could be modelled as follows:
+• The NewsBroadcast is linked to a MediaResource using the instantiates-property
+• The NewsItems are linked to the NewsBroadcast using a TimelineTrack. Tech 3351 EBU CCDM 13
+• The InterviewPart is linked to the NewsItem using the hasMember-property. Start and Duration are properties within the InterviewPart indicating its appearance within the NewsItem2.
+• The InterviewPart is linked to its original source using the existsAs-property
+• The Interview instantiates a MediaResource, which in turn is linked from the MediaResource of the NewsBroadcast using the hasSource-property
+• Representation of segmentation: TimelineTracks are preferred over hasPart-properties, when a rundown is needed, e.g. for playout."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "Ein Medieninhalt versammelt sämtliche deskriptiven informationen über ein Objekt, das als Resource (oder eine Menge davon) realisiert werden soll. Der Medieninhalt beschreibt eine Idee, eine Geschichte und wird benutzt, um ein Konzept in eine inhaltliche Festlegung einer Resource zu erreichen, und zwar vor der Herstellung und der Verbreitung.
+
+Ein Medieninhalt besteht aus einer Menge beschreibender Metadaten, z.B. Schnittlisten. Ein Medieninhalt kann eine Gruppe von anderen Medieninhalten sein. Ein Medieninhalt kann auch Teil eines anderen Medieninhalts sein, was durch den Zeitpunkt des Beginns und die Dauer dafiniert wird. Medieninhalte können gruppiert werden or entlang einer Zeitachse angeordnet werden.
+
+Beispiele für einfache Medieninhalte: Sendung, Beitrag, Szene
+Beispiele für Gruppierungen: Marke, Serie, Reihe, Sammlung"@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "Un EditorialObject rassemble toutes les informations descriptives d'un objet à réaliser comme une MediaResource ou une collection de MediaResource. Un EditorialObject décrit une idée, une histoire. Il est utilisé pour transformer un concept en une définition éditoriale, une MediaResource avant sa fabrication (domaine de la production) et sa distribution (domaine de la distribution).
+Un EditorialObject est un ensemble de métadonnées descriptives résumant, par exemple, les décisions d'édition. Un EditorialObject peut être un groupe d'EditorialObjects. Un EditorialObject peut également faire partie d'un autre EditorialObject, qui est défini par son heure de début et sa durée.
+Les objets éditoriaux peuvent être ordonnés soit en tant que groupes, soit en tant qu'éléments sur une ligne de temps.
+ Exemples d'EditorialObjects simples : Programme, Article, Une prise de vue, Une Partie, etc.
+Exemples de groupes d'EditorialObjects : Marque, Série, Collection, etc.
+
+Un cas d'utilisation simplifié :
+------------------------
+Un journal télévisé se compose de deux éléments d'information. L'un d'entre eux contient les dix dernières secondes d'une interview d'une minute provenant d'une autre source (c'est-à-dire entre la seconde 50 et la seconde 60).
+Cette situation pourrait être modélisée comme suit :
+o NewsBroadcast est lié à un MediaResource à l'aide de la propriété instantiates.
+o NewsItems sont liés au NewsBroadcast à l'aide d'un TimelineTrack. Tech 3351 EBU CCDM 13
+o L'InterviewPart est liée au NewsItem à l'aide de la propriété hasMember. Start et Duration sont des propriétés de l'InterviewPart qui indiquent son apparence dans le NewsItem.
+o L'InterviewPart est liée à sa source originale à l'aide de la propriété existsAs.
+o L'interview instancie une MediaResource, qui à son tour est liée à la MediaResource du NewsBroadcast à l'aide de la propriété hasSource.
+o Représentation de la segmentation : Les TimelineTracks sont préférés aux hasPart-properties, lorsqu'un récapitulatif est nécessaire, par exemple pour la diffusion."@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "Editorial object"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "Medieninhalt"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "Objet éditorial"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "an Asset in the form of content related information about a MediaResource that may or may not exist."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "ein Asset in Form von inhaltsbezogenen Informationen über eine MediaResource, die existieren kann oder auch nicht."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "un actif sous forme d'informations liées au contenu d'une MediaResource qui peut ou non exister."@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "- a group of EditorialObjects
+- a single \"work of the mind\", a piece
+- a segment of a \"work of the mind\""@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "- eine Gruppe von EditorialObjects
+- ein einzelnes \"Werk des Geistes\", ein Stück
+- ein Segment eines \"geistigen Werks\""@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> "- un groupe d'EditorialObjects
+- une \"œuvre de l'esprit\" unique, un morceau
+- un segment d'une \"œuvre de l'esprit\"."@fr)
+SubClassOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Asset>)
+SubClassOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> DataSomeValuesFrom(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#title> rdfs:Literal))
+
+# Class: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> (Œuvre)
+
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "Editorial work"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "Werk"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "Œuvre"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "an EditorialObject describing a \"work of the mind\", a piece."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "ein Medieninhalt, der ein geistiges Werk, ein \"Stück\" ist"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "un objet éditorial décrivant une \"œuvre de l'esprit\", une pièce."@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "- a film based on a playbook
+- a radio drama based on a playbook
+- a news programme with several items
+- an item in a news programme
+- an episode of a series"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "- ein Film nach einem Drehbuch
+- ein Hörspiel auf der Grundlage eines Spielbuchs
+- eine Nachrichtensendung mit mehreren Beiträgen
+- ein Beitrag in einer Nachrichtensendung
+- eine Folge einer Serie"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> "- un film basé sur un livret de jeu
+- un feuilleton radiophonique basé sur un livret de jeu
+- un journal télévisé avec plusieurs sujets
+- un article dans un journal télévisé
+- un épisode d'une série"@fr)
+SubClassOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialWork> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject>)
+
+# Class: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> (MedienResource)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "An audiovisual MediaResource, which can be composed of one or more Tracks. A MediaResource is defined by an EditorialObject (Editorial Domain), which can be realised in Essences in one or more Formats for different delivery medias or platforms."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "Eine audiovisuelle MedienResource, die aus einer oder mehreren Spuren bestehen kann. Die MedienResource ist durch einen Medieninhalt definiert und kann durch Essenzen in einem oder mehreren Formaten für verschiedene Medien oder Plattformen realisiert werden."@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "Une MediaResource audiovisuelle, qui peut être composée d'une ou plusieurs Pistes. une ressource multimédia, MediaResource est définie par un objet éditorial EditorialObject, (domaine éditorial), qui peut être réalisé dans des essences dans un ou plusieurs formats pour différents médias ou plateformes de diffusion."@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "Media resource"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "MedienResource"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "Resource médiatique"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "a Resource that comprises encoded audio, video, graphics, data or text"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "eine Resource, die aus kodierten Audio-, Video-, Grafik-, Daten- oder Textinhalten besteht"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "une ressource qui comprend du son, de la vidéo, des graphiques, des données ou du texte codés."@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "- an audio CD
+- an audio track on a CD
+- an audio file
+- a video file
+- a video DVD"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "- eine Audio-CD
+- ein Audiotitel auf einer CD
+- eine Audiodatei
+- eine Videodatei
+- eine Video-DVD"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> "- un CD audio
+- une piste audio sur un CD
+- un fichier audio
+- un fichier vidéo
+- un DVD vidéo"@fr)
+SubClassOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource>)
+SubClassOf(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#MediaResource> DataMaxCardinality(1 <http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> xsd:string))
+
+# Class: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> (Resource)
+
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "A resource used or referred to in the workflow (e.g. a document or image or any objects defined as sub-classes of Resource). It has a locator indicating from where the Resource can be retrieved."@en)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "Eine Resource, die in einem Arbeitsablauf genutzt oder referenziert wird, z.B. ein Dokument, ein Bild, oder ein beliebiges Objekt einer Sub-Klasse von Resource). Die Resource hat einen Locator, der angibt, wo auf die Resource zugegriffen werden kann."@de)
+AnnotationAssertion(<http://purl.org/dc/terms/description> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "une ressource utilisée ou à laquelle il est fait référence dans le workflow (par exemple, un document ou une image ou tout objet défini comme sous-classe de Resource). Elle possède un localisateur indiquant l'endroit où la ressource peut être récupérée."@fr)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "Resource"@de)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "Resource"@en)
+AnnotationAssertion(rdfs:label <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "Resource"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "a Thing that is created, published, distributed and consumed in a media related workflow"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "eine Sache, die in einem medienbezogenen Arbeitsablauf erstellt, veröffentlicht, verbreitet und konsumiert wird"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "une Chose qui est créée, publiée, distribuée et consommée dans un flux de travail lié aux médias"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "- a paper document
+- a digital document
+- a digital picture
+- a vinyl record
+- an audio CD
+- an audio tape
+- a video tape
+- a film dvd"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "- ein Papierdokument
+- ein digitales Dokument
+- ein digitales Bild
+- eine Schallplatte
+- eine Audio-CD
+- eine Audiokassette
+- eine Videokassette
+- eine Film-DVD"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#Resource> "- un document papier
+- un document numérique
+- une image numérique
+- un disque vynil
+- un CD audio
+- une bande audio
+- une cassette vidéo
+- un dvd de film"@fr)
+
+# Class: <http://www.w3.org/2004/02/skos/core#Concept> (Concept)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/2004/02/skos/core>)
+AnnotationAssertion(rdfs:label <http://www.w3.org/2004/02/skos/core#Concept> "Concept"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core#Concept> "An idea or notion; a unit of thought."@en)
+DisjointClasses(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/2004/02/skos/core#ConceptScheme>)
+
+# Class: <http://www.w3.org/2004/02/skos/core#ConceptScheme> (Concept Scheme)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/2004/02/skos/core>)
+AnnotationAssertion(rdfs:label <http://www.w3.org/2004/02/skos/core#ConceptScheme> "Concept Scheme"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core#ConceptScheme> "A set of concepts, optionally including statements about semantic relationships between those concepts."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <http://www.w3.org/2004/02/skos/core#ConceptScheme> "Thesauri, classification schemes, subject heading lists, taxonomies, 'folksonomies', and other types of controlled vocabulary are all examples of concept schemes. Concept schemes are also embedded in glossaries and terminologies."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <http://www.w3.org/2004/02/skos/core#ConceptScheme> "A concept scheme may be defined to include concepts from different sources."@en)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME>)
+
+ClassAssertion(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#EditorialObject> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME>)
+DataPropertyAssertion(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#aspectRatio> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME> "16:9")
+DataPropertyAssertion(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME> "Et merke"@nb)
+DataPropertyAssertion(<http://www.ebu.ch/metadata/ontologies/ebucoreplus#tag> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#SOMEPROGRAMME> "et annet merke (some tag)"@nb)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#abridgedTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#abridgedTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#abridgedTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#abridgedTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle>)
+
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle> "The original title used to identify the work."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#originalTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#serialTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#serialTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#serialTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#serialTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#seriesTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#seriesTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#seriesTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#seriesTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#subtitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#subtitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#subtitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#subtitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#translationTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#translationTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#translationTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#translationTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#versionTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#versionTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#versionTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#versionTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+# Individual: <http://www.ebu.ch/metadata/ontologies/ebucoreplus#workingTitle> (<http://www.ebu.ch/metadata/ontologies/ebucoreplus#workingTitle>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#workingTitle>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#workingTitle> <http://www.ebu.ch/metadata/ontologies/ebucoreplus#alternativeTitleTypes>)
+
+
+)

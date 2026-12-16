@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Image Movement -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofim">
+        <dc:title xml:lang="en">ROF Image Movement</dc:title>
+    <dc:description xml:lang="en">Concepts for the perceived presence or absence of movement in the image content of a resource.</dc:description>
+        <vann:preferredNamespacePrefix>rofim</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin kuvan liikkuvuus</dc:title>
+        <dc:description xml:lang="fi">Käsitteet aineiston kuvasisällössä havaittavalle liikkeelle tai sen puuttumiselle.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">حركة صور الإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم لوجود أو غياب مُدرك لحركة في محتوى صورة مصدر.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Bildbewegungen</dc:title>
+        <dc:description xml:lang="de">Begriffe für das wahrgenommene Vorhandensein beziehungsweise nicht Vorhandensein von Bewegung im Bildinhalt einer Ressource.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF图像运动</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于资源的图像内容是否有被感知的运动的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Mouvement de l’image CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant la présence ou l’absence perceptibles de mouvement dans le contenu visuel d’une ressource.</dc:description>
+        <dc:title xml:lang="hu">ROF-képmozgás</dc:title>
+        <dc:description xml:lang="hu">Fogalmak a mozgás érzékelhető jelenlétére vagy hiányára egy forrás képtartalmában.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Görüntü Hareketi</dc:title>
+        <dc:description xml:lang="tr">Bir kaynağın görüntü içeriğinde hareketin algılanan varlığı veya yokluğuna yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Movimiento de imagen ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos para la presencia o ausencia percibida de movimiento en el contenido de la imagen de un recurso.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: moving  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofim/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofim"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6949"/>
+      <skos:prefLabel xml:lang="en">moving</skos:prefLabel>
+      <skos:definition xml:lang="en">Image content that is perceived to be moving.</skos:definition>
+    <skos:definition xml:lang="nl">Beeldcontent die bedoeld is om bewegend waargenomen te worden.</skos:definition>
+        <skos:prefLabel xml:lang="nl">bewegend</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">liikkuva</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kuvasisältö, joka vastaanotetaan liikkuvana.</skos:definition>
+    <skos:prefLabel xml:lang="ar">متحرك</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى صورة يُدرك بأنه يتحرك.</skos:definition>
+        <skos:prefLabel xml:lang="de">bewegt</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Bildinhalt, der als Bewegung wahrgenommen wird.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">动态</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">被感知为运动的的图像内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">animé</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu visuel qui est perçu comme animé.</skos:definition>
+        <skos:prefLabel xml:lang="hu">mozgókép</skos:prefLabel>
+        <skos:definition xml:lang="hu">Mozgásnak érzékelt képtartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Hareketli</skos:prefLabel>
+        <skos:definition xml:lang="tr">hareketli</skos:definition>
+        <skos:prefLabel xml:lang="es">moviente</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido de imagen que se percibe en movimiento.</skos:definition>
+    </skos:Concept>
+<!-- Concept: not applicable  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofim/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofim"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6950"/>
+      <skos:prefLabel xml:lang="en">not applicable</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is not of Character image.</skos:definition>
+    <skos:definition xml:lang="nl">Content die niet van Karakter beeld is.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet van toepassing</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei sovellettavissa</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö, joka ei ole kuva merkistä.</skos:definition>
+    <skos:prefLabel xml:lang="ar">لا ينطبق</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى ليس لصورة شخصية.</skos:definition>
+        <skos:prefLabel xml:lang="de">nicht zutreffend</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der nicht dem Charakter Bild entspricht.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不适用</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">非“角色”图像的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">sans objet</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu dont le Caractère n’est pas image.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem alkalmazható</skos:prefLabel>
+        <skos:definition xml:lang="hu">Tartalom, amely nem képjellegű.</skos:definition>
+        <skos:prefLabel xml:lang="tr">uygulanamaz</skos:prefLabel>
+        <skos:definition xml:lang="tr">Karakter görüntüsü olmayan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">no aplicable</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido que no sea de imagen del personaje.</skos:definition>
+    </skos:Concept>
+<!-- Concept: still  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofim/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofim"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6948"/>
+      <skos:prefLabel xml:lang="en">still</skos:prefLabel>
+      <skos:definition xml:lang="en">Image content that is perceived to be static.</skos:definition>
+    <skos:definition xml:lang="nl">Beeldcontent die bedoeld is om statisch waargenomen te worden.</skos:definition>
+        <skos:prefLabel xml:lang="nl">stilstaand</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">still</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kuvasisältö, jonka vastaanotetaan staattisena.</skos:definition>
+    <skos:prefLabel xml:lang="ar">ثابت</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى صورة يُدرك بأنه ثابت.</skos:definition>
+        <skos:prefLabel xml:lang="de">unbewegt</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Bildinhalt, der als statisch empfunden wird.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">静态</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">被感知为静态的图像内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">fixe</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu visuel qui est perçu comme statique.</skos:definition>
+        <skos:prefLabel xml:lang="hu">állókép</skos:prefLabel>
+        <skos:definition xml:lang="hu">Mozdulatlannak érzékelt képtartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">durağan</skos:prefLabel>
+        <skos:definition xml:lang="tr">durağan</skos:definition>
+        <skos:prefLabel xml:lang="es">inmóvil</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido de imagen que se percibe como estático.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Intermediation Tool -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofit">
+        <dc:title xml:lang="en">ROF Intermediation Tool</dc:title>
+    <dc:description xml:lang="en">Concepts for a tool intended to be applied to the carrier to enable the content of the resource to be perceived.</dc:description>
+        <vann:preferredNamespacePrefix>rofit</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin välittävä laite</dc:title>
+        <dc:description xml:lang="fi">Käsitteet laite, joka on tarkoitettu tallenteen käyttöön aineiston sisällön vastaanottamiseksi.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">أداة وساطة للإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم للأداة المزمع تطبيقها على الناقل لكي يتسنى إدراك محتوى المصدر.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Vermittlungsgeräte</dc:title>
+        <dc:description xml:lang="de">Begriffe für ein Hilfsmittel, mit dem der Datenträger angewendet werden soll, damit der Inhalt der Ressource wahrgenommen werden kann.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF中介工具</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">设计应用于载体以使得资源的内容被感知的一种工具的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Outil de médiation CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant un outil destiné à être employé avec le support matériel pour permettre de percevoir le contenu de la ressource.</dc:description>
+        <dc:title xml:lang="hu">ROF-közvetítő eszköz</dc:title>
+        <dc:description xml:lang="hu">Fogalmak egy hordozóra alkalmazandó eszközhöz, amely lehetővé teszi a forrás tartalmának érzékelését.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Aracılık Aracı</dc:title>
+        <dc:description xml:lang="tr">Kaynağın içeriğinin algılanmasını sağlamak için taşıyıcıya uygulanması amaçlanan bir araca yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Herramienta de intermediación ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos de herramienta destinada a ser aplicada al soporte para permitir percibir el contenido del recurso.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: audio player  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1005" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6957"/>
+      <skos:prefLabel xml:lang="en">audio player</skos:prefLabel>
+      <skos:definition xml:lang="en">A device designed to play audio recordings.</skos:definition>
+    <skos:definition xml:lang="nl">Een apparaat ontworpen om geluidsopnames af te spelen.</skos:definition>
+        <skos:prefLabel xml:lang="nl">audiospeler</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">audio-soitin</skos:prefLabel>
+        <skos:definition xml:lang="fi">Laite, joka on suunniteltu äänitallenteiden soittamiseen.</skos:definition>
+    <skos:prefLabel xml:lang="ar">مشغل الصوت</skos:prefLabel>
+        <skos:definition xml:lang="ar">جهاز مصمم لتشغيل التسجيلات الصوتية.</skos:definition>
+        <skos:prefLabel xml:lang="de">Audioplayer</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Gerät zur Wiedergabe von Audioaufnahmen.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">音频播放器</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计用于播放录音的一种装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">lecteur audio</skos:prefLabel>
+        <skos:definition xml:lang="fr">Appareil conçu pour lire des enregistrements audio.</skos:definition>
+        <skos:prefLabel xml:lang="hu">hanglejátszó</skos:prefLabel>
+        <skos:definition xml:lang="hu">Hangfelvételek lejátszására tervezett eszköz.</skos:definition>
+        <skos:prefLabel xml:lang="tr">ses oynatıcısı</skos:prefLabel>
+        <skos:definition xml:lang="tr">Ses kayıtlarını oynatmak için tasarlanmış bir cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">reproductor de música</skos:prefLabel>
+        <skos:definition xml:lang="es">Un dispositivo diseñado para reproducir grabaciones de audio.</skos:definition>
+    </skos:Concept>
+<!-- Concept: audiovisual player  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1006" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6958"/>
+      <skos:prefLabel xml:lang="en">audiovisual player</skos:prefLabel>
+      <skos:definition xml:lang="en">A device designed to play audiovisual recordings.</skos:definition>
+    <skos:definition xml:lang="nl">Een apparaat ontworpen om audiovisuele opnames af te spelen.</skos:definition>
+        <skos:prefLabel xml:lang="nl">audiovisuele speler</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">audiovisuaalinen soitin</skos:prefLabel>
+        <skos:definition xml:lang="fi">Laite, joka on suunniteltu audiovisuaalisten tallenteiden toistamiseen.</skos:definition>
+    <skos:prefLabel xml:lang="ar">مشغل سمعي بصري</skos:prefLabel>
+        <skos:definition xml:lang="ar">جهاز مصمم لتشغيل التسجيلات السمعية البصرية.</skos:definition>
+        <skos:prefLabel xml:lang="de">Audiovisueller Player</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Gerät zur Wiedergabe audiovisueller Aufnahmen.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">视听播放器</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计用于播放视听录制品的一种装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">lecteur audiovisuel</skos:prefLabel>
+        <skos:definition xml:lang="fr">Appareil conçu pour lire des enregistrements audiovisuels.</skos:definition>
+        <skos:prefLabel xml:lang="hu">audiovizuális lejátszó</skos:prefLabel>
+        <skos:definition xml:lang="hu">Audiovizuális felvételek lejátszására tervezett eszköz.</skos:definition>
+        <skos:prefLabel xml:lang="tr">görsel-işitsel oynatıcı</skos:prefLabel>
+        <skos:definition xml:lang="tr">Görsel-işitsel kayıtları oynatmak için tasarlanmış bir cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">reproductor audiovisual</skos:prefLabel>
+        <skos:definition xml:lang="es">Dispositivo diseñado para reproducir grabaciones audiovisuales.</skos:definition>
+    </skos:Concept>
+<!-- Concept: computer  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1007" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6959"/>
+      <skos:prefLabel xml:lang="en">computer</skos:prefLabel>
+      <skos:definition xml:lang="en">A device designed to perform prescribed sequences of operations on electronic data.</skos:definition>
+    <skos:definition xml:lang="nl">Een apparaat ontworpen om voorgeschreven reeksen van taken uit te voeren op elektronische data.</skos:definition>
+        <skos:prefLabel xml:lang="nl">computer</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">tietokone</skos:prefLabel>
+        <skos:definition xml:lang="fi">Laite, joka on suunniteltu toteuttamaan toimenpiteitä elektroniselle datalle määrätyssä järjestyksessä.</skos:definition>
+    <skos:prefLabel xml:lang="ar">الحاسوب</skos:prefLabel>
+        <skos:definition xml:lang="ar">جهاز مصمم لأداء عمليات متتالية محددة على البيانات الإلكترونية.</skos:definition>
+        <skos:prefLabel xml:lang="de">Computer</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Gerät, das vorgeschriebene Abfolgen von Operationen an elektronischen Daten durchführt.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">计算机</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计用于对电子数据执行规定顺序操作的一种装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">ordinateur</skos:prefLabel>
+        <skos:definition xml:lang="fr">Appareil conçu pour effectuer des séquences déterminées d’opérations sur des données électroniques.</skos:definition>
+        <skos:prefLabel xml:lang="hu">számítógép</skos:prefLabel>
+        <skos:definition xml:lang="hu">Elektronikus adatokkal végzett, előre meghatározott sorrendű műveletek végrehajtására tervezett eszköz.</skos:definition>
+        <skos:prefLabel xml:lang="tr">bilgisayar</skos:prefLabel>
+        <skos:definition xml:lang="tr">Elektronik veriler üzerinde öngörülen işlem dizilerini gerçekleştirmek için tasarlanmış bir cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">computadora</skos:prefLabel>
+        <skos:definition xml:lang="es">Dispositivo diseñado para realizar secuencias prescritas de operaciones sobre datos electrónicos.</skos:definition>
+    </skos:Concept>
+<!-- Concept: microform reader  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6953"/>
+      <skos:prefLabel xml:lang="en">microform reader</skos:prefLabel>
+      <skos:definition xml:lang="en">A device that magnifies microforms for reading with the unaided eye.</skos:definition>
+    <skos:definition xml:lang="nl">Een apparaat dat microvormen vergroot om te lezen met het blote oog.</skos:definition>
+        <skos:prefLabel xml:lang="nl">microvormlezer</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">mikroaineiston lukija</skos:prefLabel>
+        <skos:definition xml:lang="fi">Laite, joka suurentaa ilman muuta apua luettavaa mikroaineisto.</skos:definition>
+    <skos:prefLabel xml:lang="ar">قارئ ميكروفورم</skos:prefLabel>
+        <skos:definition xml:lang="ar">جهاز يكبر الميكروفورم للقراءة بالعين المجردة.</skos:definition>
+        <skos:prefLabel xml:lang="de">Mikroform-Lesegerät</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Gerät, das Mikroformen zum Lesen mit bloßem Auge vergrößert.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">缩微品阅读器</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">放大缩微品供裸眼阅读的一种装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">lecteur de microformes</skos:prefLabel>
+        <skos:definition xml:lang="fr">Appareil qui agrandit les microformes pour les lire à l’œil nu.</skos:definition>
+        <skos:prefLabel xml:lang="hu">mikroforma-olvasó</skos:prefLabel>
+        <skos:definition xml:lang="hu">A mikroformákat a puszta szemnek olvasásra felnagyító eszköz.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Mikroform okuyucu</skos:prefLabel>
+        <skos:definition xml:lang="tr">Çıplak gözle okumak için mikro formları büyüten bir cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">lector de microformas</skos:prefLabel>
+        <skos:definition xml:lang="es">Un dispositivo que magnifica microformas para leerlas a simple vista.</skos:definition>
+    </skos:Concept>
+<!-- Concept: microscope  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6954"/>
+      <skos:prefLabel xml:lang="en">microscope</skos:prefLabel>
+      <skos:definition xml:lang="en">An instrument that magnifies objects by means of a lens or lenses so as to reveal details invisible to the naked eye.</skos:definition>
+    <skos:definition xml:lang="nl">Een instrument dat objecten vergroot door middel van een lens of lenzen om details zichtbaar te maken voor het blote oog.</skos:definition>
+        <skos:prefLabel xml:lang="nl">microscoop</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">mikroskooppi</skos:prefLabel>
+        <skos:definition xml:lang="fi">Laite, joka suurentaa linssien avulla paljaalle silmälle näkymättömät objektit.</skos:definition>
+    <skos:prefLabel xml:lang="ar">مجهر</skos:prefLabel>
+        <skos:definition xml:lang="ar">أداة تقوم بتكبير الأشياء بعدسة أو عدسات لتكشف تفاصيل غير مرئية للعين المجردة.</skos:definition>
+        <skos:prefLabel xml:lang="de">Mikroskop</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Gerät, das Objekte mit Hilfe einer Linse oder mehreren Linsen so vergrößert, dass für das bloße Auge unsichtbare Details sichtbar werden.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">显微镜</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">通过透镜放大物体揭示裸眼不可见细节的一种仪器</skos:definition>
+        <skos:prefLabel xml:lang="fr">microscope</skos:prefLabel>
+        <skos:definition xml:lang="fr">Instrument qui agrandit les objets à l’aide d’une ou plusieurs lentilles afin de révéler des détails invisibles à l’œil nu.</skos:definition>
+        <skos:prefLabel xml:lang="hu">Műszer, amely tárgyakat nagyít fel egy vagy több lencse segítségével, hogy a szabad szemmel nem látható részletek is láthatóvá váljanak.</skos:prefLabel>
+        <skos:definition xml:lang="hu">mikroszkóp</skos:definition>
+        <skos:prefLabel xml:lang="tr">Mikroskop</skos:prefLabel>
+        <skos:definition xml:lang="tr">Bir lens veya lensler aracılığıyla nesneleri büyüten ve çıplak gözle görülmeyen detayları ortaya çıkaran bir alet.</skos:definition>
+        <skos:prefLabel xml:lang="es">microscopio</skos:prefLabel>
+        <skos:definition xml:lang="es">Instrumento que magnifica objetos por medio de una lente o lentes para revelar detalles invisibles a simple vista.</skos:definition>
+    </skos:Concept>
+<!-- Concept: not required  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1008" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6960"/>
+      <skos:prefLabel xml:lang="en">not required</skos:prefLabel>
+      <skos:definition xml:lang="en">No intermediation tool is required (i.e., the content of the resource is directly and adequately perceivable through one or more of the human senses).</skos:definition>
+    <skos:definition xml:lang="nl">Geen bemiddelingshulpmiddel is vereist (d.w.z. de content van de resource is direct en naar behoren waar te nemen door één of meer van de menselijke lenzen.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet vereist</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei edellytetty</skos:prefLabel>
+        <skos:definition xml:lang="fi">Välittävää laitetta ei edellytetä (aineiston sisältö on vastaanotettavissa suoraan ja riittävällä tasolla yhdellä tai useammalla ihmisaistilla).</skos:definition>
+    <skos:prefLabel xml:lang="ar">غير مطلوب</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">nicht erforderlich</skos:prefLabel>
+        <skos:definition xml:lang="de">Es wird kein Vermittlungsgerät benötigt (das heißt, der Inhalt der Ressource ist direkt und angemessen durch einen menschlichen Sinn oder mehrere menschliche Sinne wahrnehmbar).</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不要求</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">不要求中介工具（亦即，资源的内容通过一个或多个人类感官被直接并恰当感知）</skos:definition>
+        <skos:prefLabel xml:lang="fr">non requis</skos:prefLabel>
+        <skos:definition xml:lang="fr">Aucun outil de médiation n’est nécessaire (c’est-à-dire que le contenu de la ressource est directement et adéquatement perceptible par un ou plusieurs sens humains).</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem szükséges</skos:prefLabel>
+        <skos:definition xml:lang="hu">Közvetítő eszközt nem igényel (vagyis a forrás tartalma közvetlenül és megfelelő módon érzékelhető egy vagy több emberi érzékszervvel).</skos:definition>
+        <skos:prefLabel xml:lang="tr">gerekli değildir</skos:prefLabel>
+        <skos:definition xml:lang="tr">Herhangi bir aracı araca gerek yoktur (yani, kaynağın içeriği bir veya daha fazla insan duyusu aracılığıyla doğrudan ve yeterince algılanabilir).</skos:definition>
+        <skos:prefLabel xml:lang="es">no requerido</skos:prefLabel>
+        <skos:definition xml:lang="es">No se requiere ninguna herramienta de intermediación (es decir, el contenido del recurso es directa y adecuadamente perceptible a través de uno o más de los sentidos humanos).</skos:definition>
+    </skos:Concept>
+<!-- Concept: projector  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6955"/>
+      <skos:prefLabel xml:lang="en">projector</skos:prefLabel>
+      <skos:definition xml:lang="en">An optical device containing a light source and lens system for projecting an image on a screen or other surface.</skos:definition>
+    <skos:definition xml:lang="nl">Een optisch apparaat dat een lichtbron bevat en lenssysteem voor het projecteren van een beeld op een scherm of ander oppervlak.</skos:definition>
+        <skos:prefLabel xml:lang="nl">projector</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">projektori</skos:prefLabel>
+        <skos:definition xml:lang="fi">Optinen laite, joka sisältää valon lähteen ja linssit, jotka projisoivat kuvan valkokankaalletai muulle pinnalle.</skos:definition>
+    <skos:prefLabel xml:lang="ar">كشاف ضوئي</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">Projektor</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein optisches Gerät mit einer Lichtquelle und einem Linsensystem zur Projektion eines Bilds auf einen Bildschirm oder eine andere Oberfläche.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">投影仪</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">包含光源和透镜系统以将图像投射到屏幕或其他表面的一种光学装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">projecteur</skos:prefLabel>
+        <skos:definition xml:lang="fr">Appareil optique, doté d’une source lumineuse et d’un système de lentilles, servant à projeter une image sur un écran ou une autre surface.</skos:definition>
+        <skos:prefLabel xml:lang="hu">vetítőgép</skos:prefLabel>
+        <skos:definition xml:lang="hu">Fényforrással és lencserendszerrel rendelkező optikai eszköz, amely képet vetít egy vászonra vagy egyéb felületre.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Projektör</skos:prefLabel>
+        <skos:definition xml:lang="tr">Bir görüntüyü bir ekrana veya başka bir yüzeye yansıtmak için bir ışık kaynağı ve mercek sistemi içeren bir optik cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">proyector</skos:prefLabel>
+        <skos:definition xml:lang="es">Dispositivo óptico que contiene una fuente de luz y un sistema de lentes para proyectar una imagen en una pantalla u otra superficie.</skos:definition>
+    </skos:Concept>
+<!-- Concept: stereoscope  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofit/T1004" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofit"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6956"/>
+      <skos:prefLabel xml:lang="en">stereoscope</skos:prefLabel>
+      <skos:definition xml:lang="en">An optical device with two lenses enabling each eye to see a separate image of essentially the same content to give the effect of three-dimensions.</skos:definition>
+    <skos:definition xml:lang="nl">Een optisch apparaat met twee lenzen die elk oog in staat stellen een afzonderlijk beeld te zien met in wezen dezelfde content om een driedimensionaal effect te geven.</skos:definition>
+        <skos:prefLabel xml:lang="nl">stereoscoop</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">stereoskooppi</skos:prefLabel>
+        <skos:definition xml:lang="fi">Optinen laite, joka kahden linssin avulla antaa silmille erilliset kuvat samasta sisällöstä ja luo kolmiulotteisen vaikutelman.</skos:definition>
+    <skos:prefLabel xml:lang="ar">مجسم</skos:prefLabel>
+        <skos:definition xml:lang="ar">جهاز بصري ذو عدستين يتيح لكل عين رؤية صورة منفصلة للمحتوى نفسه بشكل أساسي لإعطاء تأثير ثلاثي الأبعاد.</skos:definition>
+        <skos:prefLabel xml:lang="de">Stereoskop</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein optisches Gerät mit zwei Linsen, das es jedem Auge ermöglicht, ein separates Bild mit im Wesentlichen demselben Inhalt zu sehen, um den Eindruck von Dreidimensionalität zu vermitteln.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">立体镜</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">带有两个透镜使得两只眼睛能看到基本上同样内容的独立图像以产生三维效果的一种光学装置</skos:definition>
+        <skos:prefLabel xml:lang="fr">stéréoscope</skos:prefLabel>
+        <skos:definition xml:lang="fr">Dispositif optique à deux lentilles permettant à chaque œil de voir une image distincte mais ayant essentiellement le même contenu pour donner l’effet de trois dimensions.</skos:definition>
+        <skos:prefLabel xml:lang="hu">sztereoszkóp</skos:prefLabel>
+        <skos:definition xml:lang="hu">Kétlencsés optikai eszköz, amely, mindkét szemnek ugyanazon tartalom egy-egy különálló képével, háromdimenziós térhatást kelt.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Stereoskop</skos:prefLabel>
+        <skos:definition xml:lang="tr">Üç boyutlu bir etki vermek için her bir gözün temelde aynı içeriğe sahip ayrı bir görüntüyü görmesini sağlayan iki merceği olan bir optik cihaz.</skos:definition>
+        <skos:prefLabel xml:lang="es">estereoscopio</skos:prefLabel>
+        <skos:definition xml:lang="es">Dispositivo óptico con dos lentes que permite a cada ojo ver una imagen separada de esencialmente el mismo contenido para dar el efecto de tres dimensiones.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

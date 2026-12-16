@@ -1,0 +1,9 @@
+http://purl.org/dc/terms/description
+http://www.europeana.eu/schemas/edm/Agent
+http://www.europeana.eu/schemas/edm/Event
+http://www.europeana.eu/schemas/edm/PhysicalThing
+http://www.europeana.eu/schemas/edm/Place
+http://www.europeana.eu/schemas/edm/TimeSpan
+http://www.europeana.eu/schemas/edm/WebResource
+http://www.europeana.eu/schemas/edm/currentLocation
+http://www.europeana.eu/schemas/edm/occurredAt

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Revision Mode -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofrm">
+        <dc:title xml:lang="en">ROF Revision Mode</dc:title>
+    <dc:description xml:lang="en">Concepts for a means by which the content of the resource is expected to be revised after initial release.</dc:description>
+        <vann:preferredNamespacePrefix>rofrm</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin uudistumisen tapa</dc:title>
+        <dc:description xml:lang="fi">Käsitteet tavalle, jolla aineiston sisällön odotetaan uudistuvan alkuperäisen julkaisemisen jälkeen.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">وضع مراجعة /معاينة نظام تصنيف المصادر أونكس/وصف المصادر وإتاحتها لـ "وام"</dc:title>
+        <dc:description xml:lang="ar">مفاهيم للوسائل التي يتوقع من خلالها مراجعة محتوى المصدر بعد الإصدار الأولي.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Überarbeitungsmodi</dc:title>
+        <dc:description xml:lang="de">Begriffe für eine Angabe, wie der Inhalt der Ressource nach der Erstveröffentlichung voraussichtlich überarbeitet wird.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF修订模式</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于资源初次发布后其内容预期修订的方式的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Mode de révision CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant un moyen par lequel il est prévu que le contenu de la ressource soit révisé après sa mise à disposition initiale.</dc:description>
+        <dc:title xml:lang="hu">ROF-átdolgozásmód</dc:title>
+        <dc:description xml:lang="hu">A forrástartalom az első közzétételt követő várható átdolgozásának módszereire vonatkozó fogalmak.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Gözden Geçirme Modu</dc:title>
+        <dc:description xml:lang="tr">Bir kaynağın içeriğinin ilk yayımdan sonra revize edilmesi beklenen bir yönteme yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Modo de revisión ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos de los medios por los cuales se espera que se revise el contenido del recurso después de su publicación inicial.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: correction  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofrm/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofrm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6961"/>
+      <skos:prefLabel xml:lang="en">correction</skos:prefLabel>
+      <skos:definition xml:lang="en">Revision through the release of notices of errors, corrections, addenda, etc.</skos:definition>
+    <skos:definition xml:lang="nl">Herziening door het uitbrengen van kennisgevingen over fouten, verbeteringen, toevoegingen etc.</skos:definition>
+        <skos:prefLabel xml:lang="nl">correctie</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">korjaaminen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Uudistaminen virhehavaintojen, korjausten, lisäysten tms. julkaisemisen kautta</skos:definition>
+    <skos:prefLabel xml:lang="ar">التصويب</skos:prefLabel>
+        <skos:definition xml:lang="ar">المراجعة من خلال إصدار إشعار الأخطاء والتصويبات، والإضافات، إلخ.</skos:definition>
+        <skos:prefLabel xml:lang="de">Korrektur</skos:prefLabel>
+        <skos:definition xml:lang="de">Eine Überarbeitung indem Fehler korrigiert werden, Nachbesserungen beziehungsweise Richtigstellungen erfolgen, Nachträge ergänzt werden und so weiter.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">更正</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">通过发布勘误、更正、补遗等的修订</skos:definition>
+        <skos:prefLabel xml:lang="fr">correction</skos:prefLabel>
+        <skos:definition xml:lang="fr">Révision par la mise à disposition d’avis d’erreurs, de corrections, d’addenda, etc.</skos:definition>
+        <skos:prefLabel xml:lang="hu">javítás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Átdolgozás hibajegyzékek, korrektúra, pótlás, stb. közzétételével.</skos:definition>
+        <skos:prefLabel xml:lang="tr">düzeltme</skos:prefLabel>
+        <skos:definition xml:lang="tr">Hataların, düzeltmelerin, eklemelerin vb. yayınlanması yoluyla gözden geçirme.</skos:definition>
+        <skos:prefLabel xml:lang="es">corrección</skos:prefLabel>
+        <skos:definition xml:lang="es">Revisión mediante la publicación de avisos de errores, correcciones, adendas, etc.</skos:definition>
+    </skos:Concept>
+<!-- Concept: not applicable  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofrm/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofrm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6962"/>
+      <skos:prefLabel xml:lang="en">not applicable</skos:prefLabel>
+      <skos:definition xml:lang="en">The content is not expected to be revised after initial release.</skos:definition>
+    <skos:definition xml:lang="nl">De content is niet verwacht om herzien te worden na initiële uitgave.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet van toepassing</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei sovellettavissa</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisällön oletetaan uudistuvan alkuperäisen julkaisemisen jälkeen.</skos:definition>
+    <skos:prefLabel xml:lang="ar">لا ينطبق</skos:prefLabel>
+        <skos:definition xml:lang="ar">من غير المتوقع مراجعة المحتوى بعد الإصدار الأولي.</skos:definition>
+        <skos:prefLabel xml:lang="de">nicht zutreffend</skos:prefLabel>
+        <skos:definition xml:lang="de">Es ist nicht davon auszugehen, dass der Inhalt nach der Erstveröffentlichung überarbeitet wird.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不适用</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">初次发布后内容不预期修订。</skos:definition>
+        <skos:prefLabel xml:lang="fr">sans objet</skos:prefLabel>
+        <skos:definition xml:lang="fr">Il n’est pas prévu que le contenu soit révisé après sa mise à disposition initiale.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem alkalmazható</skos:prefLabel>
+        <skos:definition xml:lang="hu">A tartalmat várhatóan nem dolgozzák át az első közzétételt követően.</skos:definition>
+        <skos:prefLabel xml:lang="tr">uygulanamaz</skos:prefLabel>
+        <skos:definition xml:lang="tr">İlk sürümden sonra içeriğin gözden geçirilmesi beklenmemektedir.</skos:definition>
+        <skos:prefLabel xml:lang="es">no aplicable</skos:prefLabel>
+        <skos:definition xml:lang="es">No se espera que el contenido sea revisado después del lanzamiento inicial.</skos:definition>
+    </skos:Concept>
+<!-- Concept: substitution  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofrm/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofrm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6963"/>
+      <skos:prefLabel xml:lang="en">substitution</skos:prefLabel>
+      <skos:definition xml:lang="en">Revision through the release of pages, chapters, parts, volumes, etc., directly to replace previously released counterparts, including the replacement of the entire resource with a new version.</skos:definition>
+    <skos:definition xml:lang="nl">Herziening door het uitbrengen van pagina's, hoofdstukken, delen, banden etc. die hun voorgangers rechtstreeks vervangen, inclusief het vervangen van een complete resource door een nieuwe versie.</skos:definition>
+        <skos:prefLabel xml:lang="nl">substitutie</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">korvaaminen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Uudistaminen julkaisemalla aiemmin julkaistut sivut, kappaleet, osat, niteet tms. korvaavat vastineet, mukaan lukien koko aineiston korvaamisen uudella versiolla.</skos:definition>
+    <skos:prefLabel xml:lang="ar">الاستبدال</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">Austausch</skos:prefLabel>
+        <skos:definition xml:lang="de">Eine Überarbeitung durch die Freigabe von Seiten, Kapiteln, Teilen, Bänden und so weiter, die unmittelbar an die Stelle der zuvor freigegebenen Gegenstücke treten. Darunter fällt auch der Austausch der gesamten Ressource durch eine neue Version.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">替代</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">通过发布页、章、部分、卷等直接取代先前发布的相应内容，也包括用新版本取代整个资源。</skos:definition>
+        <skos:prefLabel xml:lang="fr">substitution</skos:prefLabel>
+        <skos:definition xml:lang="fr">Révision par la mise à disposition de pages, de chapitres, de parties, de volumes, etc. remplaçant directement les équivalents précédemment mis à disposition, y compris le remplacement de l’ensemble de la ressource par une nouvelle version.</skos:definition>
+        <skos:prefLabel xml:lang="hu">helyettesítés</skos:prefLabel>
+        <skos:definition xml:lang="hu">Átdolgozás a korábban közzétett részegységek lecserélésére szánt oldalak, fejezetek, részek, kötetek, stb. közzétételével, beleértve a forrás egészének leváltását új változatra.</skos:definition>
+        <skos:prefLabel xml:lang="tr">yer değiştirme</skos:prefLabel>
+        <skos:definition xml:lang="tr">Tüm kaynağın yeni bir sürümle değiştirilmesi de dahil olmak üzere, doğrudan daha önce yayınlanmış benzerlerinin yerini almak üzere sayfaların, bölümlerin, kısımların, ciltlerin vb. yayınlanması yoluyla yapılan gözden geçirme.</skos:definition>
+        <skos:prefLabel xml:lang="es">sustitución</skos:prefLabel>
+        <skos:definition xml:lang="es">Revisión mediante la publicación de páginas, capítulos, partes, volúmenes, etc., directamente para reemplazar las contrapartes publicadas anteriormente, incluido el reemplazo de todo el recurso por una nueva versión.</skos:definition>
+    </skos:Concept>
+<!-- Concept: transformation  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofrm/T1004" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofrm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6964"/>
+      <skos:prefLabel xml:lang="en">transformation</skos:prefLabel>
+      <skos:definition xml:lang="en">Revision through the incorporation of changes (including deletions) directly into the previously released content.</skos:definition>
+    <skos:definition xml:lang="nl">Herziening door het doorvoeren van veranderingen (inclusief verwijderingen) rechtstreeks in de eerder uitgebrachte content.</skos:definition>
+        <skos:prefLabel xml:lang="nl">transformatie</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">muunnos</skos:prefLabel>
+        <skos:definition xml:lang="fi">Uudistaminen yhdistämällä muutokset (mukaan lukien poistot) aiemmin julkaistuun sisältöön.</skos:definition>
+    <skos:prefLabel xml:lang="ar">التحول</skos:prefLabel>
+        <skos:definition xml:lang="ar">المراجعة من خلال دمج التغييرات مباشرة في المحتوى الذي سبق اصداره (ويشمل ذلك الحذف).</skos:definition>
+        <skos:prefLabel xml:lang="de">Transformation</skos:prefLabel>
+        <skos:definition xml:lang="de">Eine Überarbeitung indem Änderungen (einschließlich Streichungen) direkt in den zuvor veröffentlichten Inhalt eingefügt werden.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">转换</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">通过将变化（包括删除）直接纳入先前发布的内容的修订</skos:definition>
+        <skos:prefLabel xml:lang="fr">transformation</skos:prefLabel>
+        <skos:definition xml:lang="fr">Révision par l’incorporation de modifications (y compris des suppressions) directement dans le contenu précédemment mis à disposition.</skos:definition>
+        <skos:prefLabel xml:lang="hu">átalakítás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Átdolgozás a változtatások (beleértve a törléseket is) közvetlenül a korában közzétett tartalomba beépítésével.</skos:definition>
+        <skos:prefLabel xml:lang="tr">dönüşüm</skos:prefLabel>
+        <skos:definition xml:lang="tr">Değişikliklerin (çıkarmalar dahil) doğrudan önceki yayınlanmış içeriğe dahil edilmesi yoluyla gözden geçirme.</skos:definition>
+        <skos:prefLabel xml:lang="es">transformación</skos:prefLabel>
+        <skos:definition xml:lang="es">Revisión mediante la incorporación de cambios (incluidas eliminaciones) directamente en el contenido publicado anteriormente.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

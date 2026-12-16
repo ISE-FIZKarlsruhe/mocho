@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:rdakit="http://metadataregistry.org/uri/profile/rdakit/" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod">
+        <dc:title xml:lang="en">RDA Collection Accrual Method</dc:title>
+        <dc:description xml:lang="en">Concepts for a method of transfer of custodianship of the items that are added to a manifestation of a collection work.</dc:description>
+        <vann:preferredNamespacePrefix>rdacam</vann:preferredNamespacePrefix>
+        <dc:rights xml:lang="en">Copyright © 2021 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-11-09</dc:issued>
+        
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">RDA:n kokoelman kartuttamisen menetelmä</dc:title>
+        <dc:description xml:lang="fi">Kokoelmateoksen manifestaatioon lisättävien kappaleiden haltijuuden siirron menetelmä.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2021 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">RDA收藏增加方法</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于被增加到一种收藏作品的一种载体表现中去的单件的保管权转移的方法的概念。</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Méthode d’enrichissement d’une collection de ressources RDA</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant une méthode de transfert de la garde des items ajoutés à une manifestation d’une œuvre de collection de ressources.</dc:description>
+        <dc:rights xml:lang="fr">Copyright © 2021 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">RDAKoleksiyon Tahakkuk Yöntemi</dc:title>
+        <dc:description xml:lang="tr">Bir koleksiyon çalışmasının gösterimine eklenen kopyaların sorumluluğunun devredilmesine ilişkin bir yönteme yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Método de Acumulación de Colección RDA</dc:title>
+        <dc:description xml:lang="es">Los conceptos para un método de transferencia de custodia de los ítems que son añadidos a una manifestación de una obra de colección.</dc:description>
+        <dc:rights xml:lang="es">Derechos Reservados © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    </skos:ConceptScheme>
+
+    <!-- Concept: loan  -->
+
+<skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod/1001">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualMethod"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">loan</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">loan</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual method that adds items to a collection for a fixed or open-ended timespan with no transfer of ownership or financial transaction.</rdakit:toolkitDefinition>
+        
+        <skos:notation>1001</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual method that adds items to a collection for a fixed or open-ended timespan with no transfer of ownership or financial transaction.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan määrätyksi tai avoimeksi ajanjaksoksi ilman omistusoikeuden siirtoa tai maksutapahtumaa.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">laina</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">laina</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan määrätyksi tai avoimeksi ajanjaksoksi ilman omistusoikeuden siirtoa tai maksutapahtumaa.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">借用</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">借用</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">在一个固定时间段内或无期限地将单件加入一种收藏中而不转移所有权或没有财务交易的一种收藏增加方法</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">在一个固定时间段内或无期限地将单件加入一种收藏中而不转移所有权或没有财务交易的一种收藏增加方法</skos:definition>
+        <skos:prefLabel xml:lang="ca">préstec</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">préstec</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció per un interval de temps fix o de finalització oberta sense cap transferència de propietat ni transacció financera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció per un interval de temps fix o de finalització oberta sense cap transferència de propietat ni transacció financera.</skos:definition>
+        <skos:prefLabel xml:lang="fr">prêt</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">prêt</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources, durant un laps de temps défini ou non, sans qu’il y ait de transfert de propriété ni de transaction financière.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources, durant un laps de temps défini ou non, sans qu’il y ait de transfert de propriété ni de transaction financière.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Borç</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">Borç</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Herhangi bir mülkiyet devri veya mali işlem olmaksızın sabit veya açık uçlu bir zaman aralığı için koleksiyona kopya ekleyen bir koleksiyon tahakkuk yöntemi.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Herhangi bir mülkiyet devri veya mali işlem olmaksızın sabit veya açık uçlu bir zaman aralığı için koleksiyona kopya ekleyen bir koleksiyon tahakkuk yöntemi.</skos:definition>
+        <skos:prefLabel xml:lang="es">préstamo</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">préstamo</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección durante un espacio de tiempo fijo o abierto sin transferencia de propiedad o transacción financiera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección durante un espacio de tiempo fijo o abierto sin transferencia de propiedad o transacción financiera.</skos:definition>
+        <skos:prefLabel xml:lang="nl">leen - uitleen ?</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">leen ?</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanwasmethode die items toevoegt aan een collectie voor een bepaalde of onbepaalde tijdspanne met geen overdracht van eigenaarschap of financiële transactie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+
+    <!-- Concept: deposit  -->
+
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod/1002">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualMethod"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">deposit</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">deposit</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual method that adds items to a collection permanently with no transfer of ownership or financial transaction.</rdakit:toolkitDefinition>
+        
+        <skos:notation>1002</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual method that adds items to a collection permanently with no transfer of ownership or financial transaction.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi ilman omistusoikeuden siirtoa tai maksutapahtumaa.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">talletus</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">talletus</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi ilman omistusoikeuden siirtoa tai maksutapahtumaa.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">托存</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">托存</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中而不转移所有权或没有财务交易的一种收藏增加方法</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中而不转移所有权或没有财务交易的一种收藏增加方法</skos:definition>
+        <skos:prefLabel xml:lang="ca">dipòsit</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">dipòsit</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment sense cap transferència de propietat ni transacció financera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment sense cap transferència de propietat ni transacció financera.</skos:definition>
+        <skos:prefLabel xml:lang="fr">dépôt</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">dépôt</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente sans qu’il y ait de transfert de propriété ni de transaction financière.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente sans qu’il y ait de transfert de propriété ni de transaction financière.</skos:definition>
+        <skos:prefLabel xml:lang="tr">depozito</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">depozito</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Mülkiyet devri veya mali işlem olmaksızın kopyaları koleksiyona kalıcı olarak ekleyen bir koleksiyon tahakkuk yöntemi.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Mülkiyet devri veya mali işlem olmaksızın kopyaları koleksiyona kalıcı olarak ekleyen bir koleksiyon tahakkuk yöntemi.</skos:definition>
+        <skos:prefLabel xml:lang="es">depósito</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">depósito</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente sin transferencia de propiedad o transacción financiera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente sin transferencia de propiedad o transacción financiera.</skos:definition>
+        <skos:prefLabel xml:lang="nl">bruikleen</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">bruikleen</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanwasmethode die items toevoegt aan een collectie permanent met geen overdracht van eigenaarschap of financiële transactie.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="nl">nog te vertalen</skos:definition>
+    </skos:Concept>
+    <!-- Concept: donation  -->
+
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod/1003">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualMethod"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">donation</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">donation</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual method that adds items to a collection permanently with a transfer of ownership but no financial transaction.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1003</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual method that adds items to a collection permanently with a transfer of ownership but no financial transaction.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi omistusoikeuden siirrolla mutta ilman maksutapahtumaa.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">lahjoitus</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">lahjoitus</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi omistusoikeuden siirrolla mutta ilman maksutapahtumaa.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">捐赠</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">捐赠</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中且转移所有权但没有财务交易的一种收藏增加方法</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中且转移所有权但没有财务交易的一种收藏增加方法</skos:definition>
+        <skos:prefLabel xml:lang="ca">donació</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">donació</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment amb una transferència de propietat però sense transacció financera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment amb una transferència de propietat però sense transacció financera.</skos:definition>
+        <skos:prefLabel xml:lang="fr">don</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">don</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente par le biais d’un transfert de propriété sans qu’il y ait de transaction financière.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente par le biais d’un transfert de propriété sans qu’il y ait de transaction financière.</skos:definition>
+        <skos:prefLabel xml:lang="tr">bağış</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">bağış</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Mülkiyetin devredildiği ancak herhangi bir mali işlemin yapılmadığı bir koleksiyonda kopyaları kalıcı olarak ekleyen bir tahsilat koleksiyon yöntemi.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Mülkiyetin devredildiği ancak herhangi bir mali işlemin yapılmadığı bir koleksiyonda kopyaları kalıcı olarak ekleyen bir tahsilat koleksiyon yöntemi.</skos:definition>
+        <skos:prefLabel xml:lang="es">donación</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">donación</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente con una transferencia de propiedad pero sin transacción financiera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente con una transferencia de propiedad pero sin transacción financiera.</skos:definition>
+        <skos:prefLabel xml:lang="nl">donatie</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">donatie</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanwasmethode die items toevoegt aan een collectie permanent met overdracht van eigenaarschap maar zonder financiële transactie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Concept: licence  -->
+
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod/1004">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualMethod"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">license</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">license</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual method that adds items to a collection for a fixed or open-ended timespan with no transfer of ownership but with a financial transaction.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1004</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual method that adds items to a collection for a fixed or open-ended timespan with no transfer of ownership but with a financial transaction.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan määrätyksi tai avoimeksi ajanjaksoksi ilman omistusoikeuden siirtoa mutta maksutapahtumalla.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">lisenssi</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">lisenssi</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan määrätyksi tai avoimeksi ajanjaksoksi ilman omistusoikeuden siirtoa mutta maksutapahtumalla.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">许可</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">许可</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">在一个固定时间段内或无期限地将单件加入一种收藏中而不转移所有权但有财务交易的一种收藏增加方法</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">在一个固定时间段内或无期限地将单件加入一种收藏中而不转移所有权但有财务交易的一种收藏增加方法</skos:definition>
+        <skos:prefLabel xml:lang="ca">llicència</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">llicència</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció per un interval de temps fix o de finalització oberta sense cap transferència de propietat però amb una transacció financera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció per un interval de temps fix o de finalització oberta sense cap transferència de propietat però amb una transacció financera.</skos:definition>
+        <skos:prefLabel xml:lang="fr">licence</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">licence</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources, durant un laps de temps défini ou non, par le biais d’une transaction financière sans qu’il y ait de transfert de propriété.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources, durant un laps de temps défini ou non, par le biais d’une transaction financière sans qu’il y ait de transfert de propriété.</skos:definition>
+        <skos:prefLabel xml:lang="tr">lisans</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">lisans</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Mülkiyet devri olmaksızın, ancak bir finansal işlemle, sabit veya belirsiz bir zaman dilimi boyunca bir koleksiyona kopya ekleyen bir koleksiyon edinim yöntemi.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Mülkiyet devri olmaksızın, ancak bir finansal işlemle, sabit veya belirsiz bir zaman dilimi boyunca bir koleksiyona kopya ekleyen bir koleksiyon tahakkuk yöntemi.</skos:definition>
+        <skos:prefLabel xml:lang="es">licencia</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">licencia</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección durante un espacio de tiempo fijo o abierto sin transferencia de propiedad pero con una transacción financiera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección durante un espacio de tiempo fijo o abierto sin transferencia de propiedad pero con una transacción financiera.</skos:definition>
+        <skos:prefLabel xml:lang="nl">licentie</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">licentie</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanwasmethode die items toevoegt aan een collectie voor een bepaalde of onbepaalde tijdspanne met geen overdracht van eigenaarschap maar met een financiële transactie.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="nl">nog te vertalen</skos:definition>
+    </skos:Concept>
+    <!-- Concept: purchase  -->
+
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualMethod/1005">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualMethod"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">purchase</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">purchase</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual method that adds items to a collection permanently with a transfer of ownership and a financial transaction.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1005</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual method that adds items to a collection permanently with a transfer of ownership and a financial transaction.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi omistusoikeuden siirrolla ja maksutapahtumalla.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">osto</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">osto</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen menetelmä, jossa lisätään kappaleita kokoelmaan pysyvästi omistusoikeuden siirrolla ja maksutapahtumalla.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">购买</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">购买</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中并转移所有权且有财务交易的一种收藏增加方法</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">将单件永久加入一种收藏中并转移所有权且有财务交易的一种收藏增加方法</skos:definition>
+        <skos:prefLabel xml:lang="ca">compra</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">compra</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment amb una transferència de propietat i una transacció financera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Mètode d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció permanentment amb una transferència de propietat i una transacció financera.</skos:definition>
+        <skos:prefLabel xml:lang="fr">achat</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">achat</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente par le biais d’un transfert de propriété et d’une transaction financière.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Méthode d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources de manière permanente par le biais d’un transfert de propriété et d’une transaction financière.</skos:definition>
+        <skos:prefLabel xml:lang="tr">satın alma</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">satın alma</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Mülkiyet devri ve mali bir işlemle koleksiyona kalıcı olarak kopya ekleyen bir tahsilat tahakkuk yöntemi.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Mülkiyet devri ve mali bir işlemle koleksiyona kalıcı olarak kopya ekleyen bir tahsilat tahakkuk yöntemi.</skos:definition>
+        <skos:prefLabel xml:lang="es">compra</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">compra</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente con una transferencia de propiedad y una transacción financiera.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Un método de acumulación de colección que añade ítems a una colección permanentemente con una transferencia de propiedad y una transacción financiera.</skos:definition>
+        <skos:prefLabel xml:lang="nl">aanschaf</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">aanschaf</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanwasmethode die items toevoegt aan een collectie permanent met een overdracht van eigenaarschap en een financiële transactie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Status properties used in this document  -->
+        <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+            <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+        </skos:Concept>
+</rdf:RDF>

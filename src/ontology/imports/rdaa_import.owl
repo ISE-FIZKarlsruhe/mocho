@@ -1,0 +1,77 @@
+Prefix(:=<https://w3id.org/mocho/imports/rdaa_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/rdaa_import.owl>
+<https://w3id.org/mocho/releases/2.0/imports/rdaa_import.owl>
+Annotation(owl:versionInfo "2026-03-19")
+
+Declaration(Class(<http://www.w3.org/2004/02/skos/core#Concept>))
+Declaration(NamedIndividual(<http://metadataregistry.org/uri/RegStatus/1001>))
+Declaration(NamedIndividual(<http://metadataregistry.org/uri/RegStatus/1008>))
+Declaration(AnnotationProperty(<http://rdaregistry.info/Elements/a/P50039>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://rdaregistry.info/Elements/a/P50039> (hat Datum einer Konferenz)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/a/P50039> <http://rdaregistry.info/Elements/a/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "a pour date de congrès"@fr)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "ha come data di conferenza"@it)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "har dato for konference"@da)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "har tid för konferens"@sv)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "har tidspunkt for konferanse "@no)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "has date of conference"@en)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "hat Datum einer Konferenz"@de)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "heeft datum van conferentie"@nl)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "konferans tarihi ile ilişkilidir"@tr)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "konferencia időpontja a következő:"@hu)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "konferenssin ajankohta"@fi)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "konverentsi toimumisaeg"@et)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "pasākuma datējums"@lv)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "tiene fecha de conferencia"@es)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "té com a data de congrés"@ca)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "έχει χρονολογία του συνεδρίου "@el)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "لها تاريخ مؤتمر"@ar)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/P50039> "有会议的日期"@zh-hans-cn)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Bir tüzel kişiyi, bir konferans, sergi veya resmi olarak adlandırılmış ve toplanmış diğer etkinliklerin düzenlendiği bir zaman aralığı ile ilişkilendirir."@tr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Correla un ente a un arco di tempo nel quale una conferenza, mostra, o un altro evento formalmente denominato e indetto che ha generato un lavoro si è tenuto"@it)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Hozzákapcsol egy testületet egy időtartamhoz, amely alatt konferenciát, kiállítást vagy más hivatalos névvel rendelkező és szervezett eseményt tartanak."@hu)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Liittää yhteisön ajanjaksoon, jolloin konferenssi, näyttely tai muu nimetty ja kokoontunut tapahtuma järjestettiin."@fi)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Met une collectivité en relation avec un laps de temps pendant lequel se tient un congrès, une exposition ou un autre événement formellement nommé et convoqué."@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relaciona un organismo corporativo con un espacio de tiempo durante el cual se lleva a cabo una conferencia, exhibición u otro evento formalmente nombrado y convocado."@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relaciona una entitat corporativa amb un interval de temps durant el qual se celebra un congrés, una exposició o qualsevol altre esdeveniment formalment esmentat i convocat."@ca)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relateert een corporatie aan een tijdspanne gedurende welke een conferentie, tentoonstelling of andere formeel benoemde en samengekomen gebeurtenis is gehouden."@nl)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relaterer en korporasjon til et tidsrom hvor en konferanse, kongress eller annet formelt navngitt arrangement som inspirerer til et verk er avholdt."@no)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relaterer en korporation til en tidsperiode, hvorunder en konference, udstilling eller anden formelt navngivet og indkaldt begivenhed er afholdt."@da)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Relates a corporate body to a timespan during which a conference, exhibition, or other formally named and convened event is held."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Sasaista institūciju ar laikposmu, kurā notikusi konference, izstāde vai cits pasākums."@lv)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Seostab asutuse ajavahemikuga, millal on peetud teosele aluse pannud konverents, näitus või muu vormiliselt nimetatud ja kokku kutsutud üritus. "@et)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Setzt eine Körperschaft in Beziehung zu einem Zeitraum, in dem eine Konferenz, eine Ausstellung oder eine andere formal benannte und einberufene Veranstaltung stattfindet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "Συνδέει ένα συλλογικό όργανο με ένα χρονικό διάστημα κατά το οποίο ένα συνέδριο,μια έκθεση ή άλλλο επίσημα κατονομαζόμενο και συγκαλούμενο συμβάν το οποίο δίνει έναυσμα για ένα έργο, λαμβάνει χώρα. "@el)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "يربط هيئة بفترة زمنية تحدد أو عُقد خلالها رسمياً مؤتمر، أو معرض، أو أي فعالية أخرى، وأسفرت عن عمل."@ar)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <http://rdaregistry.info/Elements/a/P50039> "将一个团体与会议、展览或其他正式命名并举办的活动的时间跨度关联起来。"@zh-hans-cn)
+
+
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://metadataregistry.org/uri/RegStatus/1001> (<http://metadataregistry.org/uri/RegStatus/1001>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://metadataregistry.org/uri/RegStatus/1001>)
+
+# Individual: <http://metadataregistry.org/uri/RegStatus/1008> (<http://metadataregistry.org/uri/RegStatus/1008>)
+
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <http://metadataregistry.org/uri/RegStatus/1008>)
+
+
+)

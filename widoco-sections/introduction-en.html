@@ -1,0 +1,338 @@
+<h2 id="intro" class="list">Introduction <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+
+<style>
+  .mocho-fig { margin: 2em 0; text-align: center; }
+  .mocho-fig img { max-width: 100%; height: auto; border: 1px solid #e0e0e0; padding: 4px; }
+  .mocho-fig figcaption, .mocho-tab figcaption { font-size: 0.9em; color: #444; margin-top: 0.6em; text-align: left; }
+  .mocho-tab { margin: 2em 0; }
+  .mocho-tab table { border-collapse: collapse; font-size: 0.85em; width: 100%; }
+  .mocho-tab th, .mocho-tab td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+  .mocho-tab thead tr, .mocho-tab tr.mocho-top { background: #f5f5f5; }
+  .mocho-tab tr.mocho-hub { background: #e3f1f0; }
+  .mocho-listing { background: #f8f8f8; border: 1px solid #ddd; border-radius: 3px; padding: 1em; font-size: 0.85em; overflow-x: auto; }
+</style>
+
+<p>
+  The Deutsche Digitale Bibliothek (DDB) aggregates objects from archives, libraries, museums, media
+  libraries and other cultural institutions, and represents every object as an
+  <code>edm:ProvidedCHO</code> of the Europeana Data Model (EDM) <a href="#ref-1">[1]</a>.
+  This uniform typing supports cross-domain indexing, but it hides what each sector's own standard
+  distinguishes: a printed edition of a play, a film still and an opera recording based on the same
+  work are typed alike, with no node to state that they derive from that work.
+</p>
+
+<p>
+  MOCHO adds that node, between EDM and the standards the DDB sectors already use:
+  RiC-O <a href="#ref-5">[5]</a> for archives (DDB sector 1), RDA <a href="#ref-3">[3]</a> for libraries (sector 2),
+  CIDOC CRM <a href="#ref-4">[4]</a> with LRMoo <a href="#ref-10">[10]</a> for monument preservation and museums (sectors 3 and 6),
+  and EBUCore Plus <a href="#ref-8">[8]</a>, the Music Ontology <a href="#ref-6">[6]</a> and the
+  Audio Commons Ontology (ACO) <a href="#ref-7">[7]</a> for media libraries (sector 5).
+  Records of sectors 4 (Research) and 7 (Other) have no sector standard and are typed by the media-type dispatch.
+  Each source class or property sits below a MOCHO hub, and each hub sits below a generic top:
+  OpenWEMI <a href="#ref-9">[9]</a> for the WEMI levels, Dublin Core for properties, and FRBR Core and DCMI
+  classes for agents, places, events and concepts.
+  The GEMEA /ɡəˈmeɪ.jə/ knowledge graph uses MOCHO for 27.5 million DDB objects.
+</p>
+
+<h3 id="intro-goal">Goal</h3>
+
+<p>
+  Figure 1 shows the goal with seven DDB records from five sectors whose titles contain "Faust".
+  Each record sits at its WEMI level, and MOCHO's link properties connect six of them to Goethe's
+  Work <em>Faust</em> or to a work derived from it. The zones follow Tillett <a href="#ref-15">[15]</a>:
+  copies of the same Work and Expression (equivalent), new expressions and new works based on it
+  (derivative), and works about it or depicting it (descriptive). The seventh, the figure vessel
+  ex07, has "Faust" (German for "fist") in its title but no link to the work.
+</p>
+
+<figure class="mocho-fig">
+  <img src="images/faust-wemi-goal.svg" alt="Seven Faust records at their WEMI levels in three zones (equivalent, derivative, descriptive), connected to the Work Faust by MOCHO link properties such as :expresses, :embodies, :manifests, :adaptedBy, :isSubjectOf and :depictedBy; the vessel ex07 stands apart">
+  <figcaption>
+    <strong>Figure 1.</strong> <em>Faust</em> in WEMI across sectors. Solid links are stated in the
+    DDB record, dashed links are not. Property names without prefix are MOCHO properties.
+  </figcaption>
+</figure>
+
+<p>The seven records in the DDB portal:</p>
+<ul>
+  <li>ex01: <a href="https://www.deutsche-digitale-bibliothek.de/item/NEL6FUWBOR4IGNBIWEITW63XM7TWO46L" target="_blank"><em>Goethe's sämmtliche Werke : in vierzig Bänden, 12. Faust, 2. Theil</em></a> (Library; equivalent)</li>
+  <li>ex02: <a href="https://www.deutsche-digitale-bibliothek.de/item/P5QFMJZ33ZZ2NSSRBAH2LJOCHXRN6PCW" target="_blank"><em>Paralipomena aus Johann Wolfgang von Goethes "Faust II"</em></a> (Archive; derivative, same Work)</li>
+  <li>ex03: <a href="https://www.deutsche-digitale-bibliothek.de/item/GJAFP4CEYCQ6MSM54ENC67MHRC44JRLW" target="_blank"><em>Faust : Jewel song / (Gounod)</em></a> (Media Library; derivative, new Work)</li>
+  <li>ex04: <a href="https://www.deutsche-digitale-bibliothek.de/item/KV77BQLXSZIHTQQ7XI7HBYF3TCAX2GXF" target="_blank"><em>Faust (1925/1926) - Filmanfang</em></a> (Media Library; derivative, new Work)</li>
+  <li>ex05: <a href="https://www.deutsche-digitale-bibliothek.de/item/P7ETLZKG7UFBRFPMJY3ILURO4TDGMPCO" target="_blank"><em>Ueber Goethe's Faust : Vorlesungen</em></a> (Library; descriptive)</li>
+  <li>ex06: <a href="https://www.deutsche-digitale-bibliothek.de/item/YUHB35CBB6X6EQECCN2MY2P3SG5XRSBK" target="_blank"><em>Faust und Gretchen.</em></a> (Research; descriptive)</li>
+  <li>ex07: <a href="https://www.deutsche-digitale-bibliothek.de/item/7NBEMRVLI5TBCFODES5X22QRYHRTO6AI" target="_blank"><em>Hand/Faust</em></a> (Museum; no relation)</li>
+</ul>
+
+<h3 id="intro-wemi">WEMI levels</h3>
+
+<p>
+  Table 1 lists the class each standard offers at each WEMI level. RDA, LRMoo and the Music Ontology
+  have a class at every level. RiC-O shares one class between two levels, EBUCore Plus has no
+  Expression and no Item class, and ACO has no Work class.
+  A source class gets a level axiom (e.g. <code>rdac:C10007</code> "Manifestation"
+  &sqsube; <code>mocho:Manifestation</code>) only if its own source defines it at that level.
+  CIDOC CRM defines none of its classes at a WEMI level, and its classes are broader than any one level:
+  in LRMoo, <code>crm:E73_Information_Object</code> is the superclass of both
+  <code>lrmoo:F2_Expression</code> and <code>lrmoo:F3_Manifestation</code>, and
+  <code>crm:E24_Physical_Human-Made_Thing</code> also holds buildings.
+  CIDOC CRM therefore reaches the WEMI levels only through LRMoo.
+</p>
+
+<figure class="mocho-tab">
+  <figcaption>
+    <strong>Table 1.</strong> WEMI classes per standard (revised from Table 3 of <a href="#ref-13">[13]</a>).
+    [W/E], [M/I]: one class shared by two levels. &mdash;: no class at that level.
+  </figcaption>
+  <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr><th>Ontology</th><th>Work</th><th>Expression</th><th>Manifestation</th><th>Item</th></tr>
+      </thead>
+      <tbody>
+        <tr class="mocho-top"><td>OpenWEMI (top)</td><td><code>openwemi:Work</code></td><td><code>openwemi:Expression</code></td><td><code>openwemi:Manifestation</code></td><td><code>openwemi:Item</code></td></tr>
+        <tr class="mocho-hub"><td><strong>MOCHO</strong> (hub)</td><td><code>mocho:Work</code></td><td><code>mocho:Expression</code></td><td><code>mocho:Manifestation</code></td><td><code>mocho:Item</code></td></tr>
+        <tr><td>RDA 5.4.9</td><td><code>rdac:C10001</code> "Work"</td><td><code>rdac:C10006</code> "Expression"</td><td><code>rdac:C10007</code> "Manifestation"</td><td><code>rdac:C10003</code> "Item"</td></tr>
+        <tr><td>RiC-O 1.1</td><td colspan="2"><code>rico:RecordResource</code> [W/E]</td><td colspan="2"><code>rico:Instantiation</code> [M/I]</td></tr>
+        <tr><td>LRMoo 1.1.1</td><td><code>lrmoo:F1_Work</code></td><td><code>lrmoo:F2_Expression</code></td><td><code>lrmoo:F3_Manifestation</code></td><td><code>lrmoo:F5_Item</code></td></tr>
+        <tr><td>CIDOC CRM 7.1.3</td><td colspan="4">No level axiom: <code>E89</code>, <code>E73</code> and <code>E24</code> span the levels; LRMoo places <code>F1</code> under <code>E89</code>, <code>F2</code> and <code>F3</code> under <code>E73</code>, <code>F5</code> under <code>E24</code></td></tr>
+        <tr><td>EBUCore Plus</td><td><code>ec:EditorialWork</code></td><td>&mdash;</td><td><code>ec:MediaResource</code></td><td>&mdash;</td></tr>
+        <tr><td>Music Ontology</td><td><code>mo:MusicalWork</code></td><td><code>mo:MusicalExpression</code></td><td><code>mo:MusicalManifestation</code>, <code>mo:Record</code></td><td><code>mo:MusicalItem</code></td></tr>
+        <tr><td>ACO</td><td>&mdash;</td><td><code>aco:AudioExpression</code></td><td><code>aco:AudioManifestation</code></td><td><code>aco:AudioItem</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+</figure>
+
+<h3 id="intro-hub">MOCHO as a hub</h3>
+
+<p>
+  Figure 2 shows the hub of the Manifestation level. The Manifestation classes of RDA, RiC-O, LRMoo
+  and the media-library standards sit below <code>mocho:Manifestation</code>, which sits below
+  <code>openwemi:Manifestation</code>. Every edge is <code>rdfs:subClassOf</code>; no source class is
+  equivalent to a hub. OpenWEMI declares no disjointness between the levels, which RiC-O needs:
+  under disjoint levels, a class that spans two of them would be unsatisfiable.
+  A record with sparse metadata still lands at a hub, and a record with good metadata lands at the
+  source class below it.
+</p>
+
+<figure class="mocho-fig">
+  <img src="images/mocho-hub.svg" alt="openwemi:Manifestation above mocho:Manifestation above the Manifestation classes of RDA, RiC-O, LRMoo, MO, ACO and EBUCore Plus" style="max-width:45%">
+  <figcaption>
+    <strong>Figure 2.</strong> The Manifestation hub. All arrows: <code>rdfs:subClassOf</code>.
+    * <code>rico:Instantiation</code> is also a subclass of <code>mocho:Item</code>, since it spans both levels.
+  </figcaption>
+</figure>
+
+<p>
+  Hub properties carry no <code>rdfs:domain</code> and no <code>rdfs:range</code>, like RDA's
+  unconstrained properties. Each hub property has an inverse, so a range would act as a domain and
+  type the subject of the inverse. A domain on a hub would also type the subjects of all its members:
+  in MOCHO 1.1, the domain <code>mocho:Work</code> of <code>mocho:hasRealization</code> typed every
+  <code>mo:Score</code> as a Work through its member <code>mo:performed_in</code>.
+  The level of a subject comes from the domain of the source property instead.
+  MOCHO gives the expected classes as <code>schema:domainIncludes</code> and
+  <code>schema:rangeIncludes</code> hints, which entail nothing; checks are left to SHACL.
+</p>
+
+<h3 id="intro-structure">Class structure</h3>
+
+<p>
+  MOCHO has two class trees (Figure 3). The WEMI hubs sit below OpenWEMI. The heritage hubs follow
+  UNESCO's division of cultural heritage, as ArCo <a href="#ref-11">[11]</a> models it:
+  <code>mocho:CulturalHeritage</code> is tangible or intangible, and tangible heritage is movable or
+  immovable; both pairs are disjoint. <code>mocho:TangibleHeritage</code> is also an
+  <code>edm:PhysicalThing</code> and a <code>crm:E18_Physical_Thing</code>;
+  <code>mocho:MovableHeritage</code> sits below <code>crm:E19_Physical_Object</code> and
+  <code>mocho:ImmovableHeritage</code> below <code>crm:E26_Physical_Feature</code>.
+  The heritage tree is not under WEMI, since tangible heritage is physical and a Work is abstract.
+  SHACL connects the two trees: tangible heritage must also be a <code>mocho:Item</code>, and
+  intangible heritage a <code>mocho:Work</code>.
+  Agents, places, events, time spans and concepts are context classes below the FRBR Core
+  <a href="#ref-14">[14]</a> and DCMI classes, which MOCHO declares by IRI without importing FRBR Core.
+</p>
+
+<figure class="mocho-fig">
+  <img src="images/mocho-class-structure.svg" alt="The WEMI hubs under OpenWEMI, and the heritage hubs under mocho:CulturalHeritage with EDM and CIDOC CRM superclasses; the Hand/Faust vessel is both mocho:Item and mocho:MovableHeritage">
+  <figcaption>
+    <strong>Figure 3.</strong> The two class trees of MOCHO. Arrows: <code>rdfs:subClassOf</code>;
+    &perp;: disjoint; grey: superclasses from OpenWEMI, EDM and CIDOC CRM.
+    * Every piece of tangible heritage is a physical thing, but not every physical thing is heritage.
+    Dashed: the museum object ex07 is an instance of both <code>mocho:Item</code> and
+    <code>mocho:MovableHeritage</code> (Listing 1; image from the
+    <a href="https://www.deutsche-digitale-bibliothek.de/item/7NBEMRVLI5TBCFODES5X22QRYHRTO6AI" target="_blank">DDB record</a>,
+    <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>).
+  </figcaption>
+</figure>
+
+<p>
+  Listing 1 shows a museum object as MOCHO types it, with GEMEA's IRIs: the clay figure vessel <em>Hand/Faust</em>, in the shape
+  of a fist. Its MOCHO node is a <code>mocho:Item</code> and a <code>mocho:MovableHeritage</code>,
+  linked to its own Work by <code>mocho:exemplifiesWork</code> and to the DDB-EDM record by
+  <code>prov:wasDerivedFrom</code>. Its title contains "Faust", but no WEMI link connects it to
+  Goethe's work.
+</p>
+
+<pre class="mocho-listing"><code># Listing 1. A museum object (DDB sector 6) in MOCHO.
+&lt;https://gemea.ise.fiz-karlsruhe.de/mocho/7NBEMRVLI5TBCFODES5X22QRYHRTO6AI&gt;
+    a mocho:Item , mocho:MovableHeritage ;      # WEMI level and kind of heritage
+    rdfs:label "Hand/Faust" ;
+    mocho:exemplifiesWork [ a mocho:Work ] ;    # its own conception, not Goethe's Faust
+    prov:wasDerivedFrom &lt;http://www.deutsche-digitale-bibliothek.de/item/7NBEMRVLI5TBCFODES5X22QRYHRTO6AI&gt; .</code></pre>
+
+<h3 id="intro-properties">Property hubs</h3>
+
+<p>
+  Properties follow the same pattern (Figure 4). The agent hubs form a chain:
+  <code>mocho:hasPhotographer</code> &sqsube; <code>mocho:hasCreator</code> &sqsube;
+  <code>mocho:hasContributor</code> &sqsube; <code>mocho:hasRelatedAgent</code>.
+  Above them sit the Dublin Core terms, with DCMI's own link: <code>dcterms:creator</code>
+  &sqsube; <code>dcterms:contributor</code>.
+  Source properties sit below the hubs: <code>rdaw:P10056</code> "has photographer agent of work"
+  below <code>mocho:hasPhotographer</code>, and <code>rico:hasCreator</code> below
+  <code>mocho:hasRelatedAgent</code>, since RiC-O's creator also covers contributors to instantiations.
+  Event-centric properties such as <code>mo:composer</code> and <code>crm:P11_had_participant</code>
+  start from an event; the hubs have no domain, so an event subject is allowed.
+  Under RDFS entailment, a query on <code>mocho:hasCreator</code> returns the creators recorded with
+  any of its member properties.
+</p>
+
+<figure class="mocho-fig">
+  <img src="images/mocho-agent-hubs.svg" alt="Agent property hubs: rdaw:P10056 under mocho:hasPhotographer under mocho:hasCreator under mocho:hasContributor under mocho:hasRelatedAgent, with the Dublin Core creator and contributor terms above" style="max-width:75%">
+  <figcaption>
+    <strong>Figure 4.</strong> Agent property hubs. Arrows: <code>rdfs:subPropertyOf</code>.
+  </figcaption>
+</figure>
+
+<h3 id="intro-typing">How a record gets its class</h3>
+
+<figure class="mocho-fig">
+  <div style="display:flex; flex-wrap:wrap; gap:1em; justify-content:center; align-items:flex-start">
+    <figure style="flex:1 1 300px; margin:0">
+      <img src="images/ddb-htype.png" alt="Bar charts of the five most frequent hierarchy types in archives (mostly File) and libraries (mostly Issue, Article, Chapter)">
+      <figcaption>(a) <code>ddb:hierarchyType</code>: archives and libraries</figcaption>
+    </figure>
+    <figure style="flex:1 1 300px; margin:0">
+      <img src="images/ddb-mediatype.png" alt="Stacked bars of the media type of digitised records per sector; photo dominates everywhere except libraries, which are mostly text">
+      <figcaption>(b) Media type of digitised records, per sector</figcaption>
+    </figure>
+    <figure style="flex:1 1 300px; margin:0">
+      <img src="images/ddb-hastype.svg" alt="Stacked bars per sector: share of records whose edm:hasType is an outside IRI or only an internal DDB concept">
+      <figcaption>(c) <code>edm:hasType</code>: outside IRI or internal concept, per sector</figcaption>
+    </figure>
+  </div>
+  <figcaption>
+    <strong>Figure 5.</strong> DDB-EDM uses several properties to convey "type".
+    Data: the DDB corpus of 27.5 million records, shares per sector.
+  </figcaption>
+</figure>
+
+<figure class="mocho-fig">
+  <img src="images/mocho-dispatch.svg" alt="Five steps in order: sector, hierarchy type (archives, libraries), media type, edm:hasType, dc:subject (audio only), otherwise mocho:Manifestation; each with the class it gives">
+  <figcaption>
+    <strong>Figure 6.</strong> The order in which a record's type signals are read; the first that applies sets the class.
+  </figcaption>
+</figure>
+
+<p>
+  A DDB record does not state its class in one place. Three DDB-EDM properties say what kind of
+  object a record describes, and each sector fills them differently (Figure 5): the hierarchy type,
+  used mainly by archives and libraries and never by monuments, media libraries or museums; the media type, which names the carrier of the digitised
+  object; and <code>edm:hasType</code>, DDB's normalised type. MOCHO's typing rules read these
+  signals, with the sector, in a fixed order (Figure 6):
+</p>
+<ol>
+  <li><strong>Sector</strong> selects the rules. Archive and library records go by hierarchy type;
+    a monument or museum record describes the object itself, an Item with its own Work.</li>
+  <li><strong>Hierarchy type</strong> gives an archival record <code>rico:RecordResource</code> and a
+    library record <code>rdac:C10007</code> "Manifestation", with a Work for linking to the GND.</li>
+  <li><strong>Media type</strong> gives the carrier class: audio, video or text; an image becomes an
+    Item with its own Work.</li>
+  <li><strong><code>edm:hasType</code></strong> tells music recordings
+    (<code>mo:MusicalManifestation</code>) from other audio, and makes single sheets such as
+    photographs, postcards and posters an Item with its own Work.</li>
+  <li><strong><code>dc:subject</code></strong> counts only for audio: a speech term on a music carrier gives
+    <code>aco:AudioManifestation</code>.</li>
+</ol>
+<p>
+  A record that none of the signals types stays at the hub <code>mocho:Manifestation</code>.
+</p>
+
+<h3 id="intro-changes">Changes from 1.x</h3>
+
+<p>
+  MOCHO 2.0 is not backward compatible with 1.x. The term namespace moved from
+  <code>https://ise-fizkarlsruhe.github.io/ddbkg/mocho#</code> to <code>https://w3id.org/mocho#</code>,
+  properties were renamed, and five source ontologies were retired.
+  The SSSOM <a href="#ref-12">[12]</a> mapping
+  <a href="https://w3id.org/mocho/mappings/v1-to-v2.sssom.tsv" target="_blank">v1-to-v2.sssom.tsv</a>
+  maps each 1.x term to its 2.0 term. Versions
+  <a href="https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.0/" target="_blank">1.0</a> and
+  <a href="https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/" target="_blank">1.1</a>
+  stay online, and their term IRIs stay valid.
+</p>
+
+<p>
+  MOCHO 1.0 defined each WEMI hub by a covering axiom, e.g. <code>mocho:Work</code> &sqsube;
+  <code>mo:MusicalWork</code> &sqcup; <code>frbr:Work</code> &sqcup; <code>crm:E89_Propositional_Object</code> &sqcup; &hellip;
+  A covering axiom constrains the hub, not its members: a reasoner does not infer that an
+  <code>rdac:C10007</code> "Manifestation" is a <code>mocho:Manifestation</code>, and the axiom does
+  not flag records typed only with the hub. Version 1.1 reversed the direction (source class &sqsube; hub).
+  Applied to every member, this exposed two faults. First, the general CIDOC CRM classes landed at
+  several levels: with <code>E89</code> &sqsube; Work, <code>E73</code> &sqsube; Expression and
+  &sqsube; Manifestation, and CIDOC CRM's own <code>E73</code> &sqsube; <code>E89</code>, a reasoner
+  typed every information object, LRMoo's <code>F2</code> and <code>F3</code> included, as a Work,
+  an Expression and a Manifestation at once. Second, FRBR Core <a href="#ref-14">[14]</a> could not
+  serve as the top of the hubs: its four levels are pairwise disjoint, and RiC-O's classes that span
+  two levels cannot sit under disjoint levels. Before its release, 1.1 therefore stated level axioms
+  only for classes their source defines at a level, connected CIDOC CRM through LRMoo, and put the
+  hubs under OpenWEMI. Version 2.0 retires the ontologies that no longer fit this design (Table 2)
+  and makes every MOCHO term a hub.
+</p>
+
+<figure class="mocho-tab">
+  <figcaption><strong>Table 2.</strong> Ontologies retired in MOCHO 2.0.</figcaption>
+  <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr><th>Retired</th><th>Reason</th><th>In 2.0</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>FRBR Core</td>
+          <td>Its four levels are pairwise disjoint, so it cannot be the top for RiC-O's two-level classes; OpenWEMI took over the levels in 1.1.</td>
+          <td>Not imported. Six classes (<code>frbr:ResponsibleEntity</code>, <code>Person</code>, <code>CorporateBody</code>, <code>Place</code>, <code>Concept</code>, <code>Event</code>) are declared by IRI as tops of MOCHO's context classes; FRBR Core properties map to MOCHO in SSSOM, without axioms.</td>
+        </tr>
+        <tr>
+          <td>FaBiO</td>
+          <td>Builds on FRBR Core: its Expression&ndash;Manifestation link is <code>frbr:embodiment</code>.</td>
+          <td>SSSOM rows only.</td>
+        </tr>
+        <tr>
+          <td>VRA Core</td>
+          <td>The museum object side had moved to CIDOC CRM; its remaining level axioms (<code>vra:Work</code>, <code>vra:Image</code>, <code>vra:Collection</code>, <code>vra:Inscription</code>) broke the 1.1 level rule.</td>
+          <td><code>crm:P62_depicts</code> below the hub <code>mocho:depicts</code>; records typed <code>vra:Work</code> become <code>mocho:Work</code>.</td>
+        </tr>
+        <tr>
+          <td>DoCO</td>
+          <td>RDA already models the parts of a library resource as Manifestations with whole-part links.</td>
+          <td>Parts are <code>rdac:C10007</code> "Manifestation", linked by <code>rdam:P30020</code> "is part of manifestation" and <code>rdam:P30033</code> "has part manifestation"; the kind of part (chapter, volume, issue) is the DDB hierarchy-type concept, as a value of <code>mocho:hierarchyType</code>.</td>
+        </tr>
+        <tr>
+          <td>LIO</td>
+          <td>No longer maintained, and its levels of representation cannot express a chain of reproduction and derivation (a photo of a postcard of a painting of a scene).</td>
+          <td>Depiction through <code>mocho:depicts</code>; reproduction through <code>mocho:hasReproduction</code>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</figure>
+
+<p>
+  The Music Ontology and ACO stay, but their FRBR Core links are removed, and their WEMI link
+  properties sit below the MOCHO link hubs. The WEMI link properties follow OpenWEMI's naming: a verb
+  and its inverse ending in "By" (e.g. <code>mocho:manifests</code> / <code>mocho:manifestedBy</code>,
+  formerly <code>mocho:isManifestationOf</code> / <code>mocho:hasManifestation</code>).
+  The full list of changes is in the
+  <a href="https://github.com/ISE-FIZKarlsruhe/mocho/blob/main/CHANGELOG.md" target="_blank">CHANGELOG</a>.
+</p>

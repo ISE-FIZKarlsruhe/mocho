@@ -1,0 +1,2393 @@
+Prefix(:=<https://w3id.org/mocho#>)
+Prefix(dc:=<http://purl.org/dc/elements/1.1/>)
+Prefix(ec:=<http://www.ebu.ch/metadata/ontologies/ebucoreplus#>)
+Prefix(mo:=<http://purl.org/ontology/mo/>)
+Prefix(aco:=<https://w3id.org/ac-ontology/aco#>)
+Prefix(crm:=<http://www.cidoc-crm.org/cidoc-crm/>)
+Prefix(ddb:=<http://www.deutsche-digitale-bibliothek.de/edm/>)
+Prefix(edm:=<http://www.europeana.eu/schemas/edm/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdac:=<http://rdaregistry.info/Elements/c/>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(foaf:=<http://xmlns.com/foaf/0.1/>)
+Prefix(frbr:=<http://purl.org/vocab/frbr/core#>)
+Prefix(rdae:=<http://rdaregistry.info/Elements/e/>)
+Prefix(rdai:=<http://rdaregistry.info/Elements/i/>)
+Prefix(rdam:=<http://rdaregistry.info/Elements/m/>)
+Prefix(rdaw:=<http://rdaregistry.info/Elements/w/>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(rico:=<https://www.ica.org/standards/RiC/ontology#>)
+Prefix(dcterms:=<http://purl.org/dc/terms/>)
+Prefix(vocnet-sparte:=<http://ddb.vocnet.org/sparte/>)
+Prefix(vocnet-mtype:=<http://ddb.vocnet.org/medientyp/>)
+Prefix(vocnet-htype:=<http://ddb.vocnet.org/hierarchietyp/>)
+Prefix(lrmoo:=<http://iflastandards.info/ns/lrm/lrmoo/>)
+Prefix(openwemi:=<https://ns.dublincore.org/openwemi/>)
+Prefix(schema:=<https://schema.org/>)
+Prefix(mocho:=<https://w3id.org/mocho#>)
+Prefix(ric-rst:=<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#>)
+Prefix(wdt:=<http://www.wikidata.org/prop/direct/>)
+Prefix(skos:=<http://www.w3.org/2004/02/skos/core#>)
+Prefix(event:=<http://purl.org/NET/c4dm/event.owl#>)
+Prefix(gndo:=<https://d-nb.info/standards/elementset/gnd#>)
+
+
+Ontology(<https://w3id.org/mocho/mocho.owl>
+Import(<https://w3id.org/mocho/imports/aco_import.owl>)
+Import(<https://w3id.org/mocho/imports/ddbedm_import.owl>)
+Import(<https://w3id.org/mocho/imports/ebucoreplus_import.owl>)
+Import(<https://w3id.org/mocho/imports/mo_import.owl>)
+Import(<https://w3id.org/mocho/imports/openwemi_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdaa_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdac_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdae_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdai_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdam_import.owl>)
+Import(<https://w3id.org/mocho/imports/rdaw_import.owl>)
+Import(<https://w3id.org/mocho/imports/rico_import.owl>)
+Annotation(dcterms:description "An extension of the Europeana Data Model (EDM) that links the records of the Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA, Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology, Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each source class or property sits below a mocho hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level.")
+Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/deed.en>)
+Annotation(dcterms:title "Middle Ontology for Cultural Heritage Objects")
+Annotation(rdfs:comment "frbr:ResponsibleEntity, frbr:Person, frbr:CorporateBody, frbr:Place, frbr:Concept and frbr:Event are declared by IRI, without the FRBR Core import, as superclasses of MOCHO classes. Imported, FRBR Core's disjointness axioms (Work, Expression, Manifestation and Item pairwise; Person and Corporate Body; Concept, Event, Object and Place) would become part of MOCHO, where they make classes placed at two WEMI levels unsatisfiable and a resource typed both mocho:Concept and mocho:Place inconsistent. A consumer who loads FRBR Core gets these axioms back (cls-D04 FRBR Core retired)."@en)
+Annotation(owl:priorVersion <https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/mocho-full.owl>)
+
+Declaration(Class(lrmoo:F1_Work))
+Declaration(Class(lrmoo:F2_Expression))
+Declaration(Class(lrmoo:F31_Performance))
+Declaration(Class(lrmoo:F3_Manifestation))
+Declaration(Class(lrmoo:F5_Item))
+Declaration(Class(dcterms:Agent))
+Declaration(Class(dcterms:PeriodOfTime))
+Declaration(Class(frbr:Concept))
+Declaration(Class(frbr:CorporateBody))
+Declaration(Class(frbr:Event))
+Declaration(Class(frbr:Person))
+Declaration(Class(frbr:Place))
+Declaration(Class(frbr:ResponsibleEntity))
+Declaration(Class(rdac:C10010))
+Declaration(Class(crm:E12_Production))
+Declaration(Class(crm:E18_Physical_Thing))
+Declaration(Class(crm:E19_Physical_Object))
+Declaration(Class(crm:E22_Human-Made_Object))
+Declaration(Class(crm:E24_Physical_Human-Made_Thing))
+Declaration(Class(crm:E26_Physical_Feature))
+Declaration(Class(crm:E27_Site))
+Declaration(Class(crm:E39_Actor))
+Declaration(Class(crm:E52_Time-Span))
+Declaration(Class(crm:E53_Place))
+Declaration(Class(crm:E55_Type))
+Declaration(Class(crm:E5_Event))
+Declaration(Class(crm:E78_Curated_Holding))
+Declaration(Class(gndo:ConferenceOrEvent))
+Declaration(Class(openwemi:Expression))
+Declaration(Class(openwemi:Item))
+Declaration(Class(openwemi:Manifestation))
+Declaration(Class(openwemi:Work))
+Declaration(Class(mocho:Agent))
+Declaration(Class(mocho:CollectiveAgent))
+Declaration(Class(mocho:Concept))
+Declaration(Class(mocho:Conference))
+Declaration(Class(mocho:CorporateBody))
+Declaration(Class(mocho:CulturalHeritage))
+Declaration(Class(mocho:Event))
+Declaration(Class(mocho:Expression))
+Declaration(Class(mocho:Family))
+Declaration(Class(mocho:ImmovableHeritage))
+Declaration(Class(mocho:IntangibleHeritage))
+Declaration(Class(mocho:Item))
+Declaration(Class(mocho:Manifestation))
+Declaration(Class(mocho:MovableHeritage))
+Declaration(Class(mocho:Person))
+Declaration(Class(mocho:Place))
+Declaration(Class(mocho:TangibleHeritage))
+Declaration(Class(mocho:TimeSpan))
+Declaration(Class(mocho:Work))
+Declaration(Class(rico:CorporateBody))
+Declaration(ObjectProperty(lrmoo:R80_performed))
+Declaration(ObjectProperty(dcterms:contributor))
+Declaration(ObjectProperty(dcterms:creator))
+Declaration(ObjectProperty(dcterms:hasFormat))
+Declaration(ObjectProperty(dcterms:hasPart))
+Declaration(ObjectProperty(dcterms:isFormatOf))
+Declaration(ObjectProperty(dcterms:isPartOf))
+Declaration(ObjectProperty(dcterms:publisher))
+Declaration(ObjectProperty(dcterms:relation))
+Declaration(ObjectProperty(dcterms:subject))
+Declaration(ObjectProperty(mo:available_as))
+Declaration(ObjectProperty(mo:composer))
+Declaration(ObjectProperty(mo:published_as))
+Declaration(ObjectProperty(mo:translation_of))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20004>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20039>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20059>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20218>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20231>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/e/object/P20330>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40019>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40021>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40025>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40049>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40088>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40089>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/i/object/P40162>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30001>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30009>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30010>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30011>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30016>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30020>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30070>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30078>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30081>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30082>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30083>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30086>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30087>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30088>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30103>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30135>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30139>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/m/object/P30299>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10046>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10048>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10051>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10052>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10056>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10058>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10061>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10062>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10065>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10069>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10072>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10078>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10202>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10218>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10219>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10256>))
+Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10287>))
+Declaration(ObjectProperty(crm:P109_has_current_or_former_curator))
+Declaration(ObjectProperty(crm:P11_had_participant))
+Declaration(ObjectProperty(crm:P62_depicts))
+Declaration(ObjectProperty(crm:P70_documents))
+Declaration(ObjectProperty(crm:P94_has_created))
+Declaration(ObjectProperty(edm:currentLocation))
+Declaration(ObjectProperty(edm:occurredAt))
+Declaration(ObjectProperty(openwemi:expressedBy))
+Declaration(ObjectProperty(openwemi:expresses))
+Declaration(ObjectProperty(openwemi:instantiatedBy))
+Declaration(ObjectProperty(openwemi:instantiates))
+Declaration(ObjectProperty(openwemi:manifestedBy))
+Declaration(ObjectProperty(openwemi:manifests))
+Declaration(ObjectProperty(openwemi:relatedExpression))
+Declaration(ObjectProperty(aco:author))
+Declaration(ObjectProperty(aco:availableAs))
+Declaration(ObjectProperty(aco:availableItemOf))
+Declaration(ObjectProperty(aco:publicationOf))
+Declaration(ObjectProperty(aco:publishedAs))
+Declaration(ObjectProperty(mocho:adaptedBy))
+Declaration(ObjectProperty(mocho:adapts))
+Declaration(ObjectProperty(mocho:depictedBy))
+Declaration(ObjectProperty(mocho:depicts))
+Declaration(ObjectProperty(mocho:embodiedBy))
+Declaration(ObjectProperty(mocho:embodies))
+Declaration(ObjectProperty(mocho:exemplifiedBy))
+Declaration(ObjectProperty(mocho:exemplifies))
+Declaration(ObjectProperty(mocho:exemplifiesWork))
+Declaration(ObjectProperty(mocho:expressedBy))
+Declaration(ObjectProperty(mocho:expresses))
+Declaration(ObjectProperty(mocho:hasArchitect))
+Declaration(ObjectProperty(mocho:hasArtist))
+Declaration(ObjectProperty(mocho:hasAuthor))
+Declaration(ObjectProperty(mocho:hasCommissioner))
+Declaration(ObjectProperty(mocho:hasContributor))
+Declaration(ObjectProperty(mocho:hasCreator))
+Declaration(ObjectProperty(mocho:hasDedicatee))
+Declaration(ObjectProperty(mocho:hasDedicator))
+Declaration(ObjectProperty(mocho:hasDesigner))
+Declaration(ObjectProperty(mocho:hasFormerOwner))
+Declaration(ObjectProperty(mocho:hasIssuer))
+Declaration(ObjectProperty(mocho:hasOwner))
+Declaration(ObjectProperty(mocho:hasPart))
+Declaration(ObjectProperty(mocho:hasPerformer))
+Declaration(ObjectProperty(mocho:hasPhotographer))
+Declaration(ObjectProperty(mocho:hasPlace))
+Declaration(ObjectProperty(mocho:hasPublisher))
+Declaration(ObjectProperty(mocho:hasRelatedAgent))
+Declaration(ObjectProperty(mocho:hasReproduction))
+Declaration(ObjectProperty(mocho:hasSculptor))
+Declaration(ObjectProperty(mocho:hasSubject))
+Declaration(ObjectProperty(mocho:hasTimeSpan))
+Declaration(ObjectProperty(mocho:hierarchyType))
+Declaration(ObjectProperty(mocho:isArchitectOf))
+Declaration(ObjectProperty(mocho:isArtistOf))
+Declaration(ObjectProperty(mocho:isAuthorOf))
+Declaration(ObjectProperty(mocho:isCommissionerOf))
+Declaration(ObjectProperty(mocho:isContributorOf))
+Declaration(ObjectProperty(mocho:isCreatorOf))
+Declaration(ObjectProperty(mocho:isDedicateeOf))
+Declaration(ObjectProperty(mocho:isDedicatorOf))
+Declaration(ObjectProperty(mocho:isDesignerOf))
+Declaration(ObjectProperty(mocho:isFormerOwnerOf))
+Declaration(ObjectProperty(mocho:isIssuerOf))
+Declaration(ObjectProperty(mocho:isOwnerOf))
+Declaration(ObjectProperty(mocho:isPartOf))
+Declaration(ObjectProperty(mocho:isPerformerOf))
+Declaration(ObjectProperty(mocho:isPhotographerOf))
+Declaration(ObjectProperty(mocho:isPlaceOf))
+Declaration(ObjectProperty(mocho:isPublisherOf))
+Declaration(ObjectProperty(mocho:isRelatedAgentOf))
+Declaration(ObjectProperty(mocho:isReproductionOf))
+Declaration(ObjectProperty(mocho:isSculptorOf))
+Declaration(ObjectProperty(mocho:isSubjectOf))
+Declaration(ObjectProperty(mocho:isTimeSpanOf))
+Declaration(ObjectProperty(mocho:manifestedBy))
+Declaration(ObjectProperty(mocho:manifests))
+Declaration(ObjectProperty(mocho:mediaType))
+Declaration(ObjectProperty(mocho:relatedEndeavor))
+Declaration(ObjectProperty(mocho:representedBy))
+Declaration(ObjectProperty(mocho:represents))
+Declaration(ObjectProperty(mocho:sector))
+Declaration(ObjectProperty(mocho:workExemplifiedBy))
+Declaration(ObjectProperty(rico:directlyIncludes))
+Declaration(ObjectProperty(rico:hasCreator))
+Declaration(ObjectProperty(rico:hasRecordSetType))
+Declaration(ObjectProperty(rico:isDirectlyIncludedIn))
+Declaration(DataProperty(dc:contributor))
+Declaration(DataProperty(dc:creator))
+Declaration(DataProperty(dc:identifier))
+Declaration(DataProperty(dc:publisher))
+Declaration(DataProperty(dc:title))
+Declaration(DataProperty(dcterms:alternative))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/a/datatype/P50006>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40162>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30020>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30107>))
+Declaration(DataProperty(edm:begin))
+Declaration(DataProperty(edm:end))
+Declaration(DataProperty(wdt:P791))
+Declaration(DataProperty(mocho:hasIdentifier))
+Declaration(DataProperty(mocho:mimeType))
+Declaration(DataProperty(rico:identifier))
+Declaration(DataProperty(rico:title))
+Declaration(NamedIndividual(vocnet-htype:ht001))
+Declaration(NamedIndividual(vocnet-htype:ht002))
+Declaration(NamedIndividual(vocnet-htype:ht003))
+Declaration(NamedIndividual(vocnet-htype:ht004))
+Declaration(NamedIndividual(vocnet-htype:ht005))
+Declaration(NamedIndividual(vocnet-htype:ht006))
+Declaration(NamedIndividual(vocnet-htype:ht007))
+Declaration(NamedIndividual(vocnet-htype:ht008))
+Declaration(NamedIndividual(vocnet-htype:ht009))
+Declaration(NamedIndividual(vocnet-htype:ht010))
+Declaration(NamedIndividual(vocnet-htype:ht011))
+Declaration(NamedIndividual(vocnet-htype:ht012))
+Declaration(NamedIndividual(vocnet-htype:ht013))
+Declaration(NamedIndividual(vocnet-htype:ht014))
+Declaration(NamedIndividual(vocnet-htype:ht015))
+Declaration(NamedIndividual(vocnet-htype:ht016))
+Declaration(NamedIndividual(vocnet-htype:ht017))
+Declaration(NamedIndividual(vocnet-htype:ht018))
+Declaration(NamedIndividual(vocnet-htype:ht019))
+Declaration(NamedIndividual(vocnet-htype:ht020))
+Declaration(NamedIndividual(vocnet-htype:ht021))
+Declaration(NamedIndividual(vocnet-htype:ht022))
+Declaration(NamedIndividual(vocnet-htype:ht023))
+Declaration(NamedIndividual(vocnet-htype:ht024))
+Declaration(NamedIndividual(vocnet-htype:ht025))
+Declaration(NamedIndividual(vocnet-htype:ht026))
+Declaration(NamedIndividual(vocnet-htype:ht027))
+Declaration(NamedIndividual(vocnet-htype:ht028))
+Declaration(NamedIndividual(vocnet-htype:ht029))
+Declaration(NamedIndividual(vocnet-htype:ht030))
+Declaration(NamedIndividual(vocnet-htype:ht031))
+Declaration(NamedIndividual(vocnet-htype:ht032))
+Declaration(NamedIndividual(vocnet-htype:ht033))
+Declaration(NamedIndividual(vocnet-htype:ht034))
+Declaration(NamedIndividual(vocnet-htype:ht035))
+Declaration(NamedIndividual(vocnet-htype:ht036))
+Declaration(NamedIndividual(vocnet-htype:ht037))
+Declaration(NamedIndividual(vocnet-htype:ht038))
+Declaration(NamedIndividual(vocnet-htype:ht039))
+Declaration(NamedIndividual(vocnet-htype:ht040))
+Declaration(NamedIndividual(vocnet-htype:ht041))
+Declaration(NamedIndividual(vocnet-htype:ht042))
+Declaration(NamedIndividual(vocnet-htype:ht044))
+Declaration(NamedIndividual(vocnet-htype:ht045))
+Declaration(NamedIndividual(vocnet-htype:ht046))
+Declaration(NamedIndividual(vocnet-htype:ht047))
+Declaration(NamedIndividual(vocnet-htype:ht048))
+Declaration(NamedIndividual(vocnet-htype:ht049))
+Declaration(NamedIndividual(vocnet-htype:ht050))
+Declaration(NamedIndividual(vocnet-htype:ht051))
+Declaration(NamedIndividual(vocnet-htype:ht052))
+Declaration(NamedIndividual(vocnet-htype:ht053))
+Declaration(NamedIndividual(vocnet-htype:ht054))
+Declaration(NamedIndividual(vocnet-htype:ht055))
+Declaration(NamedIndividual(vocnet-htype:ht056))
+Declaration(NamedIndividual(vocnet-mtype:mt001))
+Declaration(NamedIndividual(vocnet-mtype:mt002))
+Declaration(NamedIndividual(vocnet-mtype:mt003))
+Declaration(NamedIndividual(vocnet-mtype:mt004))
+Declaration(NamedIndividual(vocnet-mtype:mt005))
+Declaration(NamedIndividual(vocnet-mtype:mt006))
+Declaration(NamedIndividual(vocnet-mtype:mt007))
+Declaration(NamedIndividual(vocnet-mtype:mt008))
+Declaration(NamedIndividual(vocnet-mtype:mt009))
+Declaration(NamedIndividual(vocnet-mtype:mt010))
+Declaration(NamedIndividual(vocnet-sparte:sparte001))
+Declaration(NamedIndividual(vocnet-sparte:sparte002))
+Declaration(NamedIndividual(vocnet-sparte:sparte003))
+Declaration(NamedIndividual(vocnet-sparte:sparte004))
+Declaration(NamedIndividual(vocnet-sparte:sparte005))
+Declaration(NamedIndividual(vocnet-sparte:sparte006))
+Declaration(NamedIndividual(vocnet-sparte:sparte007))
+Declaration(NamedIndividual(ric-rst:File))
+Declaration(NamedIndividual(ric-rst:Fonds))
+Declaration(NamedIndividual(ric-rst:Series))
+Declaration(AnnotationProperty(dcterms:description))
+Declaration(AnnotationProperty(dcterms:license))
+Declaration(AnnotationProperty(dcterms:source))
+Declaration(AnnotationProperty(dcterms:title))
+Declaration(AnnotationProperty(skos:altLabel))
+Declaration(AnnotationProperty(schema:domainIncludes))
+Declaration(AnnotationProperty(schema:rangeIncludes))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: dcterms:description (description)
+
+AnnotationAssertion(rdfs:label dcterms:description "description")
+
+# Annotation Property: dcterms:license (license)
+
+AnnotationAssertion(rdfs:label dcterms:license "license")
+
+# Annotation Property: dcterms:title (title)
+
+AnnotationAssertion(rdfs:label dcterms:title "title")
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: lrmoo:R80_performed (performed)
+
+AnnotationAssertion(rdfs:label lrmoo:R80_performed "performed"@en)
+
+# Object Property: dcterms:contributor (Contributor)
+
+AnnotationAssertion(rdfs:comment dcterms:contributor "An entity responsible for making contributions to the resource."@en)
+AnnotationAssertion(rdfs:label dcterms:contributor "Contributor"@en)
+
+# Object Property: dcterms:creator (Creator)
+
+AnnotationAssertion(rdfs:comment dcterms:creator "An entity responsible for making the resource."@en)
+AnnotationAssertion(rdfs:label dcterms:creator "Creator"@en)
+SubObjectPropertyOf(dcterms:creator dcterms:contributor)
+
+# Object Property: dcterms:hasFormat (Has Format)
+
+AnnotationAssertion(rdfs:comment dcterms:hasFormat "A related resource that is substantially the same as the pre-existing described resource, but in another format."@en)
+AnnotationAssertion(rdfs:label dcterms:hasFormat "Has Format"@en)
+
+# Object Property: dcterms:hasPart (Has Part)
+
+AnnotationAssertion(rdfs:comment dcterms:hasPart "A related resource that is included either physically or logically in the described resource."@en)
+AnnotationAssertion(rdfs:label dcterms:hasPart "Has Part"@en)
+SubObjectPropertyOf(dcterms:hasPart dcterms:relation)
+
+# Object Property: dcterms:isFormatOf (Is Format Of)
+
+AnnotationAssertion(rdfs:comment dcterms:isFormatOf "A pre-existing related resource that is substantially the same as the described resource, but in another format."@en)
+AnnotationAssertion(rdfs:label dcterms:isFormatOf "Is Format Of"@en)
+
+# Object Property: dcterms:isPartOf (Is Part Of)
+
+AnnotationAssertion(rdfs:comment dcterms:isPartOf "A related resource in which the described resource is physically or logically included."@en)
+AnnotationAssertion(rdfs:label dcterms:isPartOf "Is Part Of"@en)
+SubObjectPropertyOf(dcterms:isPartOf dcterms:relation)
+
+# Object Property: dcterms:publisher (Publisher)
+
+AnnotationAssertion(rdfs:comment dcterms:publisher "An entity responsible for making the resource available."@en)
+AnnotationAssertion(rdfs:label dcterms:publisher "Publisher"@en)
+
+# Object Property: dcterms:relation (Relation)
+
+AnnotationAssertion(rdfs:comment dcterms:relation "A related resource."@en)
+AnnotationAssertion(rdfs:label dcterms:relation "Relation"@en)
+
+# Object Property: dcterms:subject (Subject)
+
+AnnotationAssertion(rdfs:comment dcterms:subject "A topic of the resource."@en)
+AnnotationAssertion(rdfs:label dcterms:subject "Subject"@en)
+
+# Object Property: mo:available_as (mo:available_as)
+
+SubObjectPropertyOf(mo:available_as mocho:exemplifiedBy)
+
+# Object Property: mo:composer (composer)
+
+SubObjectPropertyOf(mo:composer mocho:hasCreator)
+
+# Object Property: mo:published_as (published as)
+
+SubObjectPropertyOf(mo:published_as mocho:embodiedBy)
+
+# Object Property: mo:translation_of (translation_of)
+
+SubObjectPropertyOf(mo:translation_of openwemi:relatedExpression)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20004> (has date of capture)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20004> "RDA 5.4.9 object variant of rdae:P20004 \"has date of capture\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20004> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20004> "has date of capture"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20004> mocho:hasTimeSpan)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20039> (has performer agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20039> "RDA 5.4.9 object variant of rdae:P20039 \"has performer agent\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20039> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20039> "has performer agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20039> mocho:hasPerformer)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20059> (has manifestation of expression)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20059> "RDA 5.4.9 object variant of rdae:P20059 \"has manifestation of expression\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20059> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20059> "has manifestation of expression"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20059> mocho:embodiedBy)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20218> (has place of capture)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20218> "RDA 5.4.9 object variant of rdae:P20218 \"has place of capture\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20218> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20218> "has place of capture"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20218> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20231> (has work expressed)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20231> "RDA 5.4.9 object variant of rdae:P20231 \"has work expressed\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20231> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20231> "has work expressed"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20231> mocho:expresses)
+
+# Object Property: <http://rdaregistry.info/Elements/e/object/P20330> (has editor agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/e/object/P20330> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/e/object/P20330> <http://rdaregistry.info/Elements/e/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/e/object/P20330> "has editor agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/e/object/P20330> mocho:hasContributor)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40019> (has former owner agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40019> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40019> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40019> "has former owner agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40019> mocho:hasFormerOwner)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40021> (has owner agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40021> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40021> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40021> "has owner agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40021> mocho:hasOwner)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40025> (has dedicatee agent of item)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40025> "RDA 5.4.9 object variant of rdai:P40025 \"has dedicatee agent of item\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40025> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40025> "has dedicatee agent of item"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40025> mocho:hasDedicatee)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40049> (has manifestation exemplified)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40049> "RDA 5.4.9 object variant of rdai:P40049 \"has manifestation exemplified\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40049> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40049> "has manifestation exemplified"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40049> mocho:exemplifies)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40088> (has electronic reproduction of item)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40088> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40088> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40088> "has electronic reproduction of item"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40088> mocho:hasReproduction)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40089> (has facsimile of item)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40089> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40089> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40089> "has facsimile of item"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40089> mocho:hasReproduction)
+
+# Object Property: <http://rdaregistry.info/Elements/i/object/P40162> (has location of item)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/i/object/P40162> "RDA 5.4.9 object variant of rdai:P40162 \"has location of item\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/object/P40162> <http://rdaregistry.info/Elements/i/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/object/P40162> "has location of item"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/i/object/P40162> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30001> (has carrier type)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30001> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30001> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30001> "has carrier type"@en)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30009> (has date of production)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30009> "RDA 5.4.9 object variant of rdam:P30009 \"has date of production\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30009> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30009> "has date of production"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30009> mocho:hasTimeSpan)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30010> (has date of manufacture)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30010> "RDA 5.4.9 object variant of rdam:P30010 \"has date of manufacture\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30010> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30010> "has date of manufacture"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30010> mocho:hasTimeSpan)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30011> (has date of publication)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30011> "RDA 5.4.9 object variant of rdam:P30011 \"has date of publication\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30011> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30011> "has date of publication"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30011> mocho:hasTimeSpan)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30016> (has electronic reproduction of manifestation)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30016> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30016> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30016> "has electronic reproduction of manifestation"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30016> mocho:hasReproduction)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30020> (is part of manifestation)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30020> "RDA 5.4.9 object variant of rdam:P30020 \"is part of manifestation\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30020> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30020> "is part of manifestation"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30020> mocho:isPartOf)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30070> (has engraver agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30070> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30070> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30070> "has engraver agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30070> mocho:hasContributor)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30078> (has printer agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30078> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30078> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30078> "has printer agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30078> mocho:hasContributor)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30081> (has producer agent of unpublished manifestation)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30081> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30081> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30081> "has producer agent of unpublished manifestation"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30081> mocho:hasContributor)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30082> (has manufacturer agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30082> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30082> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30082> "has manufacturer agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30082> mocho:hasContributor)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30083> (has publisher agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30083> "RDA 5.4.9 object variant of rdam:P30083 \"has publisher agent\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30083> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30083> "has publisher agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30083> mocho:hasPublisher)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30086> (has place of production)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30086> "RDA 5.4.9 object variant of rdam:P30086 \"has place of production\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30086> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30086> "has place of production"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30086> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30087> (has place of manufacture)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30087> "RDA 5.4.9 object variant of rdam:P30087 \"has place of manufacture\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30087> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30087> "has place of manufacture"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30087> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30088> (has place of publication)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30088> "RDA 5.4.9 object variant of rdam:P30088 \"has place of publication\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30088> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30088> "has place of publication"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30088> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30103> (has exemplar of manifestation)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30103> "RDA 5.4.9 object variant of rdam:P30103 \"has exemplar of manifestation\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30103> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30103> "has exemplar of manifestation"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30103> mocho:exemplifiedBy)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30135> (has work manifested)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30135> "RDA 5.4.9 object variant of rdam:P30135 \"has work manifested\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30135> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30135> "has work manifested"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30135> mocho:manifests)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30139> (has expression manifested)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30139> "RDA 5.4.9 object variant of rdam:P30139 \"has expression manifested\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30139> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30139> "has expression manifested"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30139> mocho:embodies)
+
+# Object Property: <http://rdaregistry.info/Elements/m/object/P30299> (is electronic reproduction of item of)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/m/object/P30299> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/object/P30299> <http://rdaregistry.info/Elements/m/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/object/P30299> "is electronic reproduction of item of"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/m/object/P30299> mocho:isReproductionOf)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10046> (has issuing agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10046> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10046> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10046> "has issuing agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10046> mocho:hasIssuer)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10048> (has dedicator agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10048> "RDA 5.4.9 object variant of rdaw:P10048 \"has dedicator agent\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10048> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10048> "has dedicator agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10048> mocho:hasDedicator)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10051> (has designer agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10051> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10051> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10051> "has designer agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10051> mocho:hasDesigner)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10052> (has cartographer agent of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10052> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10052> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10052> "has cartographer agent of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10052> mocho:hasCreator)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10056> (has photographer agent of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10056> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10056> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10056> "has photographer agent of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10056> mocho:hasPhotographer)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10058> (has artist agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10058> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10058> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10058> "has artist agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10058> mocho:hasArtist)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10061> (has author agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10061> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10061> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10061> "has author agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10061> mocho:hasAuthor)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10062> (has architect agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10062> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10062> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10062> "has architect agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10062> mocho:hasArchitect)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10065> (has creator agent of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10065> "RDA 5.4.9 object variant of rdaw:P10065 \"has creator agent of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10065> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10065> "has creator agent of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10065> mocho:hasCreator)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10069> (has dedicatee agent of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10069> "RDA 5.4.9 object variant of rdaw:P10069 \"has dedicatee agent of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10069> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10069> "has dedicatee agent of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10069> mocho:hasDedicatee)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10072> (has manifestation of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10072> "RDA 5.4.9 object variant of rdaw:P10072 \"has manifestation of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10072> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10072> "has manifestation of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10072> mocho:manifestedBy)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10078> (has expression of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10078> "RDA 5.4.9 object variant of rdaw:P10078 \"has expression of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10078> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10078> "has expression of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10078> mocho:expressedBy)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10202> (has sculptor agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10202> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10202> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10202> "has sculptor agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10202> mocho:hasSculptor)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10218> (has place of origin of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10218> "RDA 5.4.9 object variant of rdaw:P10218 \"has place of origin of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10218> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10218> "has place of origin of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10218> mocho:hasPlace)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10219> (has date of work)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10219> "RDA 5.4.9 object variant of rdaw:P10219 \"has date of work\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10219> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10219> "has date of work"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10219> mocho:hasTimeSpan)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10256> (has subject)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10256> "RDA 5.4.9 object variant of rdaw:P10256 \"has subject\" (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10256> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10256> "has subject"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10256> mocho:hasSubject)
+
+# Object Property: <http://rdaregistry.info/Elements/w/object/P10287> (has commissioning agent)
+
+AnnotationAssertion(rdfs:comment <http://rdaregistry.info/Elements/w/object/P10287> "RDA 5.4.9 object variant (rdf:Property in RDA, with a class as range). Label copied verbatim from RDA (Elements/<set>/object.xml). mocho declares it an object property so that it can sit under a mocho hub property; the canonical element stays as imported (tgdk-D19 RDA object variant, 2026-11-28)."@en)
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/w/object/P10287> <http://rdaregistry.info/Elements/w/object/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/w/object/P10287> "has commissioning agent"@en)
+SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10287> mocho:hasCommissioner)
+
+# Object Property: crm:P109_has_current_or_former_curator (crm:P109 "has current or former curator")
+
+AnnotationAssertion(rdfs:label crm:P109_has_current_or_former_curator "crm:P109 \"has current or former curator\""@en)
+SubObjectPropertyOf(crm:P109_has_current_or_former_curator mocho:hasRelatedAgent)
+
+# Object Property: crm:P11_had_participant (crm:P11_had_participant)
+
+SubObjectPropertyOf(crm:P11_had_participant mocho:hasRelatedAgent)
+
+# Object Property: crm:P62_depicts (crm:P62_depicts)
+
+SubObjectPropertyOf(crm:P62_depicts mocho:depicts)
+
+# Object Property: crm:P70_documents (P70 documents)
+
+AnnotationAssertion(rdfs:label crm:P70_documents "P70 documents"@en)
+
+# Object Property: edm:currentLocation (edm:currentLocation)
+
+AnnotationAssertion(rdfs:label edm:currentLocation "edm:currentLocation \"currentLocation\""@en)
+SubObjectPropertyOf(edm:currentLocation mocho:hasPlace)
+
+# Object Property: edm:occurredAt (edm:occurredAt)
+
+AnnotationAssertion(rdfs:label edm:occurredAt "edm:occurredAt \"occurredAt\""@en)
+SubObjectPropertyOf(edm:occurredAt mocho:hasTimeSpan)
+
+# Object Property: aco:author (author)
+
+SubObjectPropertyOf(aco:author mocho:isCreatorOf)
+
+# Object Property: aco:availableAs (available as)
+
+SubObjectPropertyOf(aco:availableAs mocho:exemplifiedBy)
+
+# Object Property: aco:availableItemOf (available item of)
+
+SubObjectPropertyOf(aco:availableItemOf mocho:exemplifies)
+
+# Object Property: aco:publicationOf (publication of)
+
+SubObjectPropertyOf(aco:publicationOf mocho:embodies)
+
+# Object Property: aco:publishedAs (published as)
+
+SubObjectPropertyOf(aco:publishedAs mocho:embodiedBy)
+
+# Object Property: mocho:adaptedBy (mocho:adaptedBy)
+
+AnnotationAssertion(rdfs:comment mocho:adaptedBy "A work/expression adapted in another one.
+
+This property describe the modification of an original work that is sufficient in degree to warrant their being considered as new works, rather than simply different expressions of the same work. If there exists a relation of this kind among two different expressions, they always refer to different works."@en)
+AnnotationAssertion(rdfs:label mocho:adaptedBy "mocho:adaptedBy"@en)
+SubObjectPropertyOf(mocho:adaptedBy dcterms:relation)
+InverseObjectProperties(mocho:adaptedBy mocho:adapts)
+
+# Object Property: mocho:adapts (mocho:adapts)
+
+AnnotationAssertion(rdfs:comment mocho:adapts "It identifies the work/expression of an adapted one."@en)
+AnnotationAssertion(rdfs:label mocho:adapts "mocho:adapts"@en)
+SubObjectPropertyOf(mocho:adapts dcterms:relation)
+
+# Object Property: mocho:depictedBy (mocho:depictedBy)
+
+AnnotationAssertion(rdfs:label mocho:depictedBy "mocho:depictedBy"@en)
+InverseObjectProperties(mocho:depictedBy mocho:depicts)
+
+# Object Property: mocho:depicts (mocho:depicts)
+
+AnnotationAssertion(rdfs:label mocho:depicts "mocho:depicts"@en)
+
+# Object Property: mocho:embodiedBy (mocho:embodiedBy)
+
+AnnotationAssertion(rdfs:label mocho:embodiedBy "mocho:embodiedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:embodiedBy mocho:Expression)
+AnnotationAssertion(schema:rangeIncludes mocho:embodiedBy mocho:Manifestation)
+SubObjectPropertyOf(mocho:embodiedBy openwemi:manifestedBy)
+InverseObjectProperties(mocho:embodiedBy mocho:embodies)
+
+# Object Property: mocho:embodies (mocho:embodies)
+
+AnnotationAssertion(rdfs:label mocho:embodies "mocho:embodies"@en)
+AnnotationAssertion(schema:domainIncludes mocho:embodies mocho:Manifestation)
+AnnotationAssertion(schema:rangeIncludes mocho:embodies mocho:Expression)
+SubObjectPropertyOf(mocho:embodies openwemi:manifests)
+
+# Object Property: mocho:exemplifiedBy (mocho:exemplifiedBy)
+
+AnnotationAssertion(rdfs:label mocho:exemplifiedBy "mocho:exemplifiedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:exemplifiedBy mocho:Manifestation)
+AnnotationAssertion(schema:rangeIncludes mocho:exemplifiedBy mocho:Item)
+SubObjectPropertyOf(mocho:exemplifiedBy openwemi:instantiatedBy)
+InverseObjectProperties(mocho:exemplifiedBy mocho:exemplifies)
+
+# Object Property: mocho:exemplifies (mocho:exemplifies)
+
+AnnotationAssertion(rdfs:label mocho:exemplifies "mocho:exemplifies"@en)
+AnnotationAssertion(schema:domainIncludes mocho:exemplifies mocho:Item)
+AnnotationAssertion(schema:rangeIncludes mocho:exemplifies mocho:Manifestation)
+SubObjectPropertyOf(mocho:exemplifies openwemi:instantiates)
+
+# Object Property: mocho:exemplifiesWork (mocho:exemplifiesWork)
+
+AnnotationAssertion(rdfs:label mocho:exemplifiesWork "mocho:exemplifiesWork"@en)
+AnnotationAssertion(skos:definition mocho:exemplifiesWork "An item linked to the work of which it is an exemplar."@en)
+AnnotationAssertion(schema:domainIncludes mocho:exemplifiesWork mocho:Item)
+AnnotationAssertion(schema:rangeIncludes mocho:exemplifiesWork mocho:Work)
+SubObjectPropertyOf(mocho:exemplifiesWork openwemi:instantiates)
+InverseObjectProperties(mocho:exemplifiesWork mocho:workExemplifiedBy)
+
+# Object Property: mocho:expressedBy (mocho:expressedBy)
+
+AnnotationAssertion(rdfs:label mocho:expressedBy "mocho:expressedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:expressedBy mocho:Work)
+AnnotationAssertion(schema:rangeIncludes mocho:expressedBy mocho:Expression)
+SubObjectPropertyOf(mocho:expressedBy openwemi:expressedBy)
+InverseObjectProperties(mocho:expressedBy mocho:expresses)
+
+# Object Property: mocho:expresses (mocho:expresses)
+
+AnnotationAssertion(rdfs:label mocho:expresses "mocho:expresses"@en)
+AnnotationAssertion(schema:domainIncludes mocho:expresses mocho:Expression)
+AnnotationAssertion(schema:rangeIncludes mocho:expresses mocho:Work)
+SubObjectPropertyOf(mocho:expresses openwemi:expresses)
+
+# Object Property: mocho:hasArchitect (mocho:hasArchitect)
+
+AnnotationAssertion(dcterms:source mocho:hasArchitect rdaw:P10062)
+AnnotationAssertion(rdfs:label mocho:hasArchitect "mocho:hasArchitect"@en)
+AnnotationAssertion(skos:definition mocho:hasArchitect "A work linked to an agent responsible for creating an architectural design."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasArchitect mocho:Agent)
+SubObjectPropertyOf(mocho:hasArchitect mocho:hasCreator)
+InverseObjectProperties(mocho:hasArchitect mocho:isArchitectOf)
+
+# Object Property: mocho:hasArtist (mocho:hasArtist)
+
+AnnotationAssertion(dcterms:source mocho:hasArtist rdaw:P10058)
+AnnotationAssertion(rdfs:label mocho:hasArtist "mocho:hasArtist"@en)
+AnnotationAssertion(skos:definition mocho:hasArtist "A work linked to an agent responsible for creating an original graphic design, drawing, painting or similar work."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasArtist mocho:Agent)
+SubObjectPropertyOf(mocho:hasArtist mocho:hasCreator)
+InverseObjectProperties(mocho:hasArtist mocho:isArtistOf)
+
+# Object Property: mocho:hasAuthor (mocho:hasAuthor)
+
+AnnotationAssertion(dcterms:source mocho:hasAuthor rdaw:P10061)
+AnnotationAssertion(rdfs:label mocho:hasAuthor "mocho:hasAuthor"@en)
+AnnotationAssertion(skos:definition mocho:hasAuthor "A work linked to an agent responsible for creating it as a textual work."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasAuthor mocho:Agent)
+SubObjectPropertyOf(mocho:hasAuthor mocho:hasCreator)
+InverseObjectProperties(mocho:hasAuthor mocho:isAuthorOf)
+
+# Object Property: mocho:hasCommissioner (mocho:hasCommissioner)
+
+AnnotationAssertion(dcterms:source mocho:hasCommissioner rdaw:P10287)
+AnnotationAssertion(rdfs:label mocho:hasCommissioner "mocho:hasCommissioner"@en)
+AnnotationAssertion(skos:definition mocho:hasCommissioner "A work linked to an agent responsible for commissioning it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasCommissioner mocho:Agent)
+SubObjectPropertyOf(mocho:hasCommissioner mocho:hasRelatedAgent)
+InverseObjectProperties(mocho:hasCommissioner mocho:isCommissionerOf)
+
+# Object Property: mocho:hasContributor (mocho:hasContributor)
+
+AnnotationAssertion(dcterms:source mocho:hasContributor dcterms:contributor)
+AnnotationAssertion(rdfs:comment mocho:hasContributor "Hub for properties that link a resource to an agent who contributes to it; mocho:hasCreator, mocho:hasPublisher and mocho:hasPerformer sit below it, the source contribution properties below those or below it directly (cls-D03 hub rule, cls-D11, cls-D14). No domain and no range; schema:rangeIncludes names mocho:Agent."@en)
+AnnotationAssertion(rdfs:label mocho:hasContributor "mocho:hasContributor"@en)
+AnnotationAssertion(skos:definition mocho:hasContributor "An agent responsible for making contributions to the resource."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasContributor mocho:Agent)
+SubObjectPropertyOf(mocho:hasContributor dcterms:contributor)
+SubObjectPropertyOf(mocho:hasContributor mocho:hasRelatedAgent)
+InverseObjectProperties(mocho:hasContributor mocho:isContributorOf)
+
+# Object Property: mocho:hasCreator (mocho:hasCreator)
+
+AnnotationAssertion(dcterms:source mocho:hasCreator frbr:creator)
+AnnotationAssertion(dcterms:source mocho:hasCreator rdaw:P10065)
+AnnotationAssertion(rdfs:label mocho:hasCreator "mocho:hasCreator"@en)
+AnnotationAssertion(skos:definition mocho:hasCreator "A work, expression or manifestation linked to an agent responsible for creating it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasCreator mocho:Agent)
+SubObjectPropertyOf(mocho:hasCreator dcterms:creator)
+SubObjectPropertyOf(mocho:hasCreator mocho:hasContributor)
+SubObjectPropertyOf(mocho:hasCreator mocho:hasRelatedAgent)
+InverseObjectProperties(mocho:hasCreator mocho:isCreatorOf)
+
+# Object Property: mocho:hasDedicatee (mocho:hasDedicatee)
+
+AnnotationAssertion(dcterms:source mocho:hasDedicatee rdai:P40025)
+AnnotationAssertion(dcterms:source mocho:hasDedicatee rdaw:P10069)
+AnnotationAssertion(rdfs:label mocho:hasDedicatee "mocho:hasDedicatee"@en)
+AnnotationAssertion(skos:definition mocho:hasDedicatee "A work or item linked to an agent to whom it is dedicated, in acknowledgement of that agent's inspiration or support."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasDedicatee mocho:Agent)
+SubObjectPropertyOf(mocho:hasDedicatee dcterms:relation)
+InverseObjectProperties(mocho:hasDedicatee mocho:isDedicateeOf)
+
+# Object Property: mocho:hasDedicator (mocho:hasDedicator)
+
+AnnotationAssertion(dcterms:source mocho:hasDedicator rdaw:P10048)
+AnnotationAssertion(rdfs:label mocho:hasDedicator "mocho:hasDedicator"@en)
+AnnotationAssertion(skos:definition mocho:hasDedicator "A work linked to an agent who dedicates it to another agent, in acknowledgement of that agent's inspiration or support."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasDedicator mocho:Agent)
+SubObjectPropertyOf(mocho:hasDedicator dcterms:relation)
+InverseObjectProperties(mocho:hasDedicator mocho:isDedicatorOf)
+
+# Object Property: mocho:hasDesigner (mocho:hasDesigner)
+
+AnnotationAssertion(dcterms:source mocho:hasDesigner rdaw:P10051)
+AnnotationAssertion(rdfs:label mocho:hasDesigner "mocho:hasDesigner"@en)
+AnnotationAssertion(skos:definition mocho:hasDesigner "A work linked to an agent responsible for creating a design for an object."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasDesigner mocho:Agent)
+SubObjectPropertyOf(mocho:hasDesigner mocho:hasCreator)
+InverseObjectProperties(mocho:hasDesigner mocho:isDesignerOf)
+
+# Object Property: mocho:hasFormerOwner (mocho:hasFormerOwner)
+
+AnnotationAssertion(dcterms:source mocho:hasFormerOwner rdai:P40019)
+AnnotationAssertion(rdfs:label mocho:hasFormerOwner "mocho:hasFormerOwner"@en)
+AnnotationAssertion(skos:definition mocho:hasFormerOwner "An item or object linked to an agent who had former legal possession of it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasFormerOwner mocho:Agent)
+SubObjectPropertyOf(mocho:hasFormerOwner mocho:hasOwner)
+InverseObjectProperties(mocho:hasFormerOwner mocho:isFormerOwnerOf)
+
+# Object Property: mocho:hasIssuer (mocho:hasIssuer)
+
+AnnotationAssertion(dcterms:source mocho:hasIssuer rdaw:P10046)
+AnnotationAssertion(rdfs:label mocho:hasIssuer "mocho:hasIssuer"@en)
+AnnotationAssertion(skos:definition mocho:hasIssuer "A work linked to an agent who issues it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasIssuer mocho:Agent)
+SubObjectPropertyOf(mocho:hasIssuer mocho:hasRelatedAgent)
+InverseObjectProperties(mocho:hasIssuer mocho:isIssuerOf)
+
+# Object Property: mocho:hasOwner (mocho:hasOwner)
+
+AnnotationAssertion(dcterms:source mocho:hasOwner rdai:P40021)
+AnnotationAssertion(rdfs:label mocho:hasOwner "mocho:hasOwner"@en)
+AnnotationAssertion(skos:definition mocho:hasOwner "An item or object linked to an agent who has current or former legal possession of it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasOwner mocho:Agent)
+SubObjectPropertyOf(mocho:hasOwner mocho:hasRelatedAgent)
+InverseObjectProperties(mocho:hasOwner mocho:isOwnerOf)
+
+# Object Property: mocho:hasPart (mocho:hasPart)
+
+AnnotationAssertion(dcterms:source mocho:hasPart dcterms:hasPart)
+AnnotationAssertion(rdfs:label mocho:hasPart "mocho:hasPart"@en)
+AnnotationAssertion(skos:definition mocho:hasPart "A related resource that is included either physically or logically in the described resource."@en)
+SubObjectPropertyOf(mocho:hasPart dcterms:hasPart)
+InverseObjectProperties(mocho:hasPart mocho:isPartOf)
+
+# Object Property: mocho:hasPerformer (mocho:hasPerformer)
+
+AnnotationAssertion(dcterms:source mocho:hasPerformer rdae:P20039)
+AnnotationAssertion(rdfs:label mocho:hasPerformer "mocho:hasPerformer"@en)
+AnnotationAssertion(skos:definition mocho:hasPerformer "An expression linked to an agent who contributes to it by performing music, acting, dancing, speaking or another role."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasPerformer mocho:Agent)
+SubObjectPropertyOf(mocho:hasPerformer mocho:hasContributor)
+InverseObjectProperties(mocho:hasPerformer mocho:isPerformerOf)
+
+# Object Property: mocho:hasPhotographer (mocho:hasPhotographer)
+
+AnnotationAssertion(dcterms:source mocho:hasPhotographer rdaw:P10056)
+AnnotationAssertion(rdfs:label mocho:hasPhotographer "mocho:hasPhotographer"@en)
+AnnotationAssertion(skos:definition mocho:hasPhotographer "A work linked to an agent responsible for creating it as a photographic work."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasPhotographer mocho:Agent)
+SubObjectPropertyOf(mocho:hasPhotographer mocho:hasCreator)
+InverseObjectProperties(mocho:hasPhotographer mocho:isPhotographerOf)
+
+# Object Property: mocho:hasPlace (mocho:hasPlace)
+
+AnnotationAssertion(dcterms:source mocho:hasPlace rdae:P20218)
+AnnotationAssertion(dcterms:source mocho:hasPlace rdai:P40162)
+AnnotationAssertion(dcterms:source mocho:hasPlace rdam:P30086)
+AnnotationAssertion(dcterms:source mocho:hasPlace rdam:P30087)
+AnnotationAssertion(dcterms:source mocho:hasPlace rdam:P30088)
+AnnotationAssertion(dcterms:source mocho:hasPlace rdaw:P10218)
+AnnotationAssertion(rdfs:label mocho:hasPlace "mocho:hasPlace"@en)
+AnnotationAssertion(skos:definition mocho:hasPlace "A work, expression, manifestation or item linked to a place from which it originated, where it was recorded, produced, manufactured or published, or where it is held."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasPlace mocho:Place)
+SubObjectPropertyOf(mocho:hasPlace dcterms:relation)
+InverseObjectProperties(mocho:hasPlace mocho:isPlaceOf)
+
+# Object Property: mocho:hasPublisher (mocho:hasPublisher)
+
+AnnotationAssertion(dcterms:source mocho:hasPublisher rdam:P30083)
+AnnotationAssertion(rdfs:label mocho:hasPublisher "mocho:hasPublisher"@en)
+AnnotationAssertion(skos:definition mocho:hasPublisher "A manifestation linked to an agent responsible for publishing, releasing or issuing it."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasPublisher mocho:Agent)
+SubObjectPropertyOf(mocho:hasPublisher mocho:hasContributor)
+InverseObjectProperties(mocho:hasPublisher mocho:isPublisherOf)
+
+# Object Property: mocho:hasRelatedAgent (mocho:hasRelatedAgent)
+
+AnnotationAssertion(dcterms:source mocho:hasRelatedAgent <http://rdaregistry.info/Elements/x/P00006>)
+AnnotationAssertion(rdfs:label mocho:hasRelatedAgent "mocho:hasRelatedAgent"@en)
+AnnotationAssertion(skos:definition mocho:hasRelatedAgent "A resource linked to an agent who is associated with it in any role."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasRelatedAgent mocho:Agent)
+InverseObjectProperties(mocho:hasRelatedAgent mocho:isRelatedAgentOf)
+
+# Object Property: mocho:hasReproduction (mocho:hasReproduction)
+
+AnnotationAssertion(rdfs:label mocho:hasReproduction "mocho:hasReproduction"@en)
+AnnotationAssertion(skos:definition mocho:hasReproduction "An item or manifestation linked to a manifestation that reproduces its content in another format, such as a full digitisation."@en)
+AnnotationAssertion(schema:domainIncludes mocho:hasReproduction mocho:Item)
+AnnotationAssertion(schema:domainIncludes mocho:hasReproduction mocho:Manifestation)
+AnnotationAssertion(schema:rangeIncludes mocho:hasReproduction mocho:Manifestation)
+SubObjectPropertyOf(mocho:hasReproduction dcterms:hasFormat)
+InverseObjectProperties(mocho:hasReproduction mocho:isReproductionOf)
+
+# Object Property: mocho:hasSculptor (mocho:hasSculptor)
+
+AnnotationAssertion(dcterms:source mocho:hasSculptor rdaw:P10202)
+AnnotationAssertion(rdfs:label mocho:hasSculptor "mocho:hasSculptor"@en)
+AnnotationAssertion(skos:definition mocho:hasSculptor "A work linked to an artist responsible for creating it as a three-dimensional work by modelling, carving or a similar technique."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasSculptor mocho:Agent)
+SubObjectPropertyOf(mocho:hasSculptor mocho:hasArtist)
+InverseObjectProperties(mocho:hasSculptor mocho:isSculptorOf)
+
+# Object Property: mocho:hasSubject (mocho:hasSubject)
+
+AnnotationAssertion(dcterms:source mocho:hasSubject frbr:subject)
+AnnotationAssertion(rdfs:label mocho:hasSubject "mocho:hasSubject"@en)
+AnnotationAssertion(skos:definition mocho:hasSubject "A resource linked to something it is about: a topic, agent, place, time span, event or work."@en)
+SubObjectPropertyOf(mocho:hasSubject dcterms:subject)
+InverseObjectProperties(mocho:hasSubject mocho:isSubjectOf)
+
+# Object Property: mocho:hasTimeSpan (mocho:hasTimeSpan)
+
+AnnotationAssertion(dcterms:source mocho:hasTimeSpan rdae:P20004)
+AnnotationAssertion(dcterms:source mocho:hasTimeSpan rdam:P30009)
+AnnotationAssertion(dcterms:source mocho:hasTimeSpan rdam:P30010)
+AnnotationAssertion(dcterms:source mocho:hasTimeSpan rdam:P30011)
+AnnotationAssertion(dcterms:source mocho:hasTimeSpan rdaw:P10219)
+AnnotationAssertion(rdfs:label mocho:hasTimeSpan "mocho:hasTimeSpan"@en)
+AnnotationAssertion(skos:definition mocho:hasTimeSpan "A work, expression, manifestation or event linked to a time span in which it originated, was recorded, produced, manufactured or published, or in which it took place."@en)
+AnnotationAssertion(schema:rangeIncludes mocho:hasTimeSpan mocho:TimeSpan)
+SubObjectPropertyOf(mocho:hasTimeSpan dcterms:relation)
+InverseObjectProperties(mocho:hasTimeSpan mocho:isTimeSpanOf)
+
+# Object Property: mocho:hierarchyType (mocho:hierarchyType)
+
+AnnotationAssertion(rdfs:comment mocho:hierarchyType "Links a DDB ProvidedCHO to its DDB hierarchy type concept (vocnet hierarchietyp, http://ddb.vocnet.org/hierarchietyp/). Replaces ddb:hierarchyType, which DDB-EDM declares a datatype property although the transform writes concept IRIs as its values."@en)
+AnnotationAssertion(rdfs:label mocho:hierarchyType "mocho:hierarchyType"@en)
+ObjectPropertyRange(mocho:hierarchyType skos:Concept)
+
+# Object Property: mocho:isArchitectOf (mocho:isArchitectOf)
+
+AnnotationAssertion(rdfs:label mocho:isArchitectOf "mocho:isArchitectOf"@en)
+AnnotationAssertion(skos:definition mocho:isArchitectOf "An agent linked to a work for which it created an architectural design."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isArchitectOf mocho:Agent)
+
+# Object Property: mocho:isArtistOf (mocho:isArtistOf)
+
+AnnotationAssertion(rdfs:label mocho:isArtistOf "mocho:isArtistOf"@en)
+AnnotationAssertion(skos:definition mocho:isArtistOf "An agent linked to a work for which it created an original graphic design, drawing, painting or similar work."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isArtistOf mocho:Agent)
+
+# Object Property: mocho:isAuthorOf (mocho:isAuthorOf)
+
+AnnotationAssertion(rdfs:label mocho:isAuthorOf "mocho:isAuthorOf"@en)
+AnnotationAssertion(skos:definition mocho:isAuthorOf "An agent linked to a work that it created as a textual work."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isAuthorOf mocho:Agent)
+
+# Object Property: mocho:isCommissionerOf (mocho:isCommissionerOf)
+
+AnnotationAssertion(rdfs:label mocho:isCommissionerOf "mocho:isCommissionerOf"@en)
+AnnotationAssertion(skos:definition mocho:isCommissionerOf "An agent linked to a work that it commissioned."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isCommissionerOf mocho:Agent)
+
+# Object Property: mocho:isContributorOf (mocho:isContributorOf)
+
+AnnotationAssertion(rdfs:label mocho:isContributorOf "mocho:isContributorOf"@en)
+AnnotationAssertion(schema:domainIncludes mocho:isContributorOf mocho:Agent)
+
+# Object Property: mocho:isCreatorOf (mocho:isCreatorOf)
+
+AnnotationAssertion(dcterms:source mocho:isCreatorOf rdaw:P10065)
+AnnotationAssertion(rdfs:label mocho:isCreatorOf "mocho:isCreatorOf"@en)
+AnnotationAssertion(skos:definition mocho:isCreatorOf "An agent linked to a work, expression or manifestation that it is responsible for creating."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isCreatorOf mocho:Agent)
+
+# Object Property: mocho:isDedicateeOf (mocho:isDedicateeOf)
+
+AnnotationAssertion(rdfs:label mocho:isDedicateeOf "mocho:isDedicateeOf"@en)
+AnnotationAssertion(schema:domainIncludes mocho:isDedicateeOf mocho:Agent)
+
+# Object Property: mocho:isDedicatorOf (mocho:isDedicatorOf)
+
+AnnotationAssertion(dcterms:source mocho:isDedicatorOf rdaw:P10048)
+AnnotationAssertion(rdfs:label mocho:isDedicatorOf "mocho:isDedicatorOf"@en)
+AnnotationAssertion(skos:definition mocho:isDedicatorOf "An agent linked to a work that it dedicates to another agent."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isDedicatorOf mocho:Agent)
+
+# Object Property: mocho:isDesignerOf (mocho:isDesignerOf)
+
+AnnotationAssertion(rdfs:label mocho:isDesignerOf "mocho:isDesignerOf"@en)
+AnnotationAssertion(skos:definition mocho:isDesignerOf "An agent linked to a work for which it created a design for an object."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isDesignerOf mocho:Agent)
+
+# Object Property: mocho:isFormerOwnerOf (mocho:isFormerOwnerOf)
+
+AnnotationAssertion(rdfs:label mocho:isFormerOwnerOf "mocho:isFormerOwnerOf"@en)
+AnnotationAssertion(skos:definition mocho:isFormerOwnerOf "An agent linked to an item or object of which it had former legal possession."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isFormerOwnerOf mocho:Agent)
+
+# Object Property: mocho:isIssuerOf (mocho:isIssuerOf)
+
+AnnotationAssertion(rdfs:label mocho:isIssuerOf "mocho:isIssuerOf"@en)
+AnnotationAssertion(skos:definition mocho:isIssuerOf "An agent linked to a work that it issues."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isIssuerOf mocho:Agent)
+
+# Object Property: mocho:isOwnerOf (mocho:isOwnerOf)
+
+AnnotationAssertion(rdfs:label mocho:isOwnerOf "mocho:isOwnerOf"@en)
+AnnotationAssertion(skos:definition mocho:isOwnerOf "An agent linked to an item or object of which it has current or former legal possession."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isOwnerOf mocho:Agent)
+
+# Object Property: mocho:isPartOf (mocho:isPartOf)
+
+AnnotationAssertion(dcterms:source mocho:isPartOf dcterms:isPartOf)
+AnnotationAssertion(rdfs:label mocho:isPartOf "mocho:isPartOf"@en)
+AnnotationAssertion(skos:definition mocho:isPartOf "A related resource in which the described resource is physically or logically included."@en)
+SubObjectPropertyOf(mocho:isPartOf dcterms:isPartOf)
+
+# Object Property: mocho:isPerformerOf (mocho:isPerformerOf)
+
+AnnotationAssertion(dcterms:source mocho:isPerformerOf rdae:P20039)
+AnnotationAssertion(rdfs:label mocho:isPerformerOf "mocho:isPerformerOf"@en)
+AnnotationAssertion(skos:definition mocho:isPerformerOf "An agent linked to an expression to which it contributes by performing."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isPerformerOf mocho:Agent)
+
+# Object Property: mocho:isPhotographerOf (mocho:isPhotographerOf)
+
+AnnotationAssertion(rdfs:label mocho:isPhotographerOf "mocho:isPhotographerOf"@en)
+AnnotationAssertion(skos:definition mocho:isPhotographerOf "An agent linked to a work that it created as a photographic work."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isPhotographerOf mocho:Agent)
+
+# Object Property: mocho:isPlaceOf (mocho:isPlaceOf)
+
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdae:P20218)
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdai:P40162)
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdam:P30086)
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdam:P30087)
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdam:P30088)
+AnnotationAssertion(dcterms:source mocho:isPlaceOf rdaw:P10218)
+AnnotationAssertion(rdfs:label mocho:isPlaceOf "mocho:isPlaceOf"@en)
+AnnotationAssertion(skos:definition mocho:isPlaceOf "A place linked to a work, expression, manifestation or item that originated, was recorded, produced, manufactured or published there, or is held there."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isPlaceOf mocho:Place)
+
+# Object Property: mocho:isPublisherOf (mocho:isPublisherOf)
+
+AnnotationAssertion(dcterms:source mocho:isPublisherOf rdam:P30083)
+AnnotationAssertion(rdfs:label mocho:isPublisherOf "mocho:isPublisherOf"@en)
+AnnotationAssertion(skos:definition mocho:isPublisherOf "An agent linked to a manifestation that it published, released or issued."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isPublisherOf mocho:Agent)
+
+# Object Property: mocho:isRelatedAgentOf (mocho:isRelatedAgentOf)
+
+AnnotationAssertion(rdfs:label mocho:isRelatedAgentOf "mocho:isRelatedAgentOf"@en)
+AnnotationAssertion(skos:definition mocho:isRelatedAgentOf "An agent linked to a resource with which it is associated in any role."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isRelatedAgentOf mocho:Agent)
+
+# Object Property: mocho:isReproductionOf (mocho:isReproductionOf)
+
+AnnotationAssertion(rdfs:label mocho:isReproductionOf "mocho:isReproductionOf"@en)
+AnnotationAssertion(schema:domainIncludes mocho:isReproductionOf mocho:Manifestation)
+SubObjectPropertyOf(mocho:isReproductionOf dcterms:isFormatOf)
+
+# Object Property: mocho:isSculptorOf (mocho:isSculptorOf)
+
+AnnotationAssertion(rdfs:label mocho:isSculptorOf "mocho:isSculptorOf"@en)
+AnnotationAssertion(skos:definition mocho:isSculptorOf "An artist linked to a work that it created as a three-dimensional work by modelling, carving or a similar technique."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isSculptorOf mocho:Agent)
+
+# Object Property: mocho:isSubjectOf (mocho:isSubjectOf)
+
+AnnotationAssertion(dcterms:source mocho:isSubjectOf frbr:subject)
+AnnotationAssertion(rdfs:label mocho:isSubjectOf "mocho:isSubjectOf"@en)
+AnnotationAssertion(skos:definition mocho:isSubjectOf "Something linked to a resource that is about it."@en)
+
+# Object Property: mocho:isTimeSpanOf (mocho:isTimeSpanOf)
+
+AnnotationAssertion(dcterms:source mocho:isTimeSpanOf rdae:P20004)
+AnnotationAssertion(dcterms:source mocho:isTimeSpanOf rdam:P30009)
+AnnotationAssertion(dcterms:source mocho:isTimeSpanOf rdam:P30010)
+AnnotationAssertion(dcterms:source mocho:isTimeSpanOf rdam:P30011)
+AnnotationAssertion(dcterms:source mocho:isTimeSpanOf rdaw:P10219)
+AnnotationAssertion(rdfs:label mocho:isTimeSpanOf "mocho:isTimeSpanOf"@en)
+AnnotationAssertion(skos:definition mocho:isTimeSpanOf "A time span linked to a work, expression, manifestation or event that originated, was recorded, produced, manufactured or published in it, or took place in it."@en)
+AnnotationAssertion(schema:domainIncludes mocho:isTimeSpanOf mocho:TimeSpan)
+
+# Object Property: mocho:manifestedBy (mocho:manifestedBy)
+
+AnnotationAssertion(rdfs:label mocho:manifestedBy "mocho:manifestedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:manifestedBy mocho:Work)
+AnnotationAssertion(schema:rangeIncludes mocho:manifestedBy mocho:Manifestation)
+SubObjectPropertyOf(mocho:manifestedBy openwemi:manifestedBy)
+InverseObjectProperties(mocho:manifestedBy mocho:manifests)
+
+# Object Property: mocho:manifests (mocho:manifests)
+
+AnnotationAssertion(rdfs:label mocho:manifests "mocho:manifests"@en)
+AnnotationAssertion(schema:domainIncludes mocho:manifests mocho:Manifestation)
+AnnotationAssertion(schema:rangeIncludes mocho:manifests mocho:Work)
+SubObjectPropertyOf(mocho:manifests openwemi:manifests)
+
+# Object Property: mocho:mediaType (mocho:mediaType)
+
+AnnotationAssertion(rdfs:comment mocho:mediaType "Links a DDB ProvidedCHO to its mediatype (DDB medientyp) concept. Mediatype values: mt001 Audio, mt002 Image, mt003 Text, mt004 Full Text, mt005 Video, mt006 Other, mt007 No Digital Representation, mt008 Institution, mt009 Public View (xTree.public), mt010 3D Model (English labels per the cls-D23 label rules); only mt001, mt002, mt003, mt005, mt007 and mt010 occur in the DDB data."@en)
+AnnotationAssertion(rdfs:label mocho:mediaType "mocho:mediaType"@en)
+AnnotationAssertion(skos:definition mocho:mediaType "A resource linked to the DDB media type (vocnet medientyp) of its digital representation. In the DDB cortex record the value is the medientyp concept given as the type of the record's web resources (edm:WebResource type, declared as an edm:Concept); a record without a digital representation has a web resource typed mt007 No Digital Representation. A few records carry two media types."@en)
+ObjectPropertyRange(mocho:mediaType skos:Concept)
+
+# Object Property: mocho:relatedEndeavor (mocho:relatedEndeavor)
+
+AnnotationAssertion(rdfs:label mocho:relatedEndeavor "mocho:relatedEndeavor"@en)
+SubObjectPropertyOf(mocho:relatedEndeavor dcterms:relation)
+SymmetricObjectProperty(mocho:relatedEndeavor)
+
+# Object Property: mocho:representedBy (mocho:representedBy)
+
+AnnotationAssertion(rdfs:label mocho:representedBy "mocho:representedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:representedBy mocho:Expression)
+AnnotationAssertion(schema:rangeIncludes mocho:representedBy mocho:Item)
+SubObjectPropertyOf(mocho:representedBy openwemi:instantiatedBy)
+InverseObjectProperties(mocho:representedBy mocho:represents)
+
+# Object Property: mocho:represents (mocho:represents)
+
+AnnotationAssertion(rdfs:label mocho:represents "mocho:represents"@en)
+AnnotationAssertion(schema:domainIncludes mocho:represents mocho:Item)
+AnnotationAssertion(schema:rangeIncludes mocho:represents mocho:Expression)
+SubObjectPropertyOf(mocho:represents openwemi:instantiates)
+
+# Object Property: mocho:sector (mocho:sector)
+
+AnnotationAssertion(rdfs:comment mocho:sector "Links a DDB ProvidedCHO to its institutional sector (DDB sparte) concept. Sector values: sparte001 Archive, sparte002 Library, sparte003 Monument Preservation, sparte004 Research, sparte005 Media Library, sparte006 Museum, sparte007 Other (ddb.vocnet.org skos:prefLabel, except sectors 3 and 5, which use the preferred labels of gemea data/reference/ddb-sectors-preferred.csv)."@en)
+AnnotationAssertion(rdfs:label mocho:sector "mocho:sector"@en)
+AnnotationAssertion(skos:definition mocho:sector "A resource linked to the DDB sector (vocnet sparte) of the institution that provided its record. In the DDB cortex record the value is the sparte concept given as the type of the data-providing agent (edm:Agent type, declared as an edm:Concept); it describes the provider, not the object."@en)
+ObjectPropertyRange(mocho:sector skos:Concept)
+
+# Object Property: mocho:workExemplifiedBy (mocho:workExemplifiedBy)
+
+AnnotationAssertion(rdfs:label mocho:workExemplifiedBy "mocho:workExemplifiedBy"@en)
+AnnotationAssertion(schema:domainIncludes mocho:workExemplifiedBy mocho:Work)
+AnnotationAssertion(schema:rangeIncludes mocho:workExemplifiedBy mocho:Item)
+SubObjectPropertyOf(mocho:workExemplifiedBy openwemi:instantiatedBy)
+
+# Object Property: rico:directlyIncludes (directly includes)
+
+SubObjectPropertyOf(rico:directlyIncludes mocho:hasPart)
+
+# Object Property: rico:hasCreator (tiene como creador a)
+
+AnnotationAssertion(rdfs:label rico:hasCreator "rico:hasCreator \"has creator\""@en)
+SubObjectPropertyOf(rico:hasCreator mocho:hasRelatedAgent)
+
+# Object Property: rico:isDirectlyIncludedIn (is directly included in)
+
+SubObjectPropertyOf(rico:isDirectlyIncludedIn mocho:isPartOf)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: dc:contributor (Contributor)
+
+AnnotationAssertion(rdfs:comment dc:contributor "An entity responsible for making contributions to the resource."@en)
+AnnotationAssertion(rdfs:label dc:contributor "Contributor"@en)
+
+# Data Property: dc:creator (Creator)
+
+AnnotationAssertion(rdfs:comment dc:creator "An entity primarily responsible for making the resource."@en)
+AnnotationAssertion(rdfs:label dc:creator "Creator"@en)
+
+# Data Property: dc:identifier (Identifier)
+
+AnnotationAssertion(rdfs:comment dc:identifier "An unambiguous reference to the resource within a given context."@en)
+AnnotationAssertion(rdfs:label dc:identifier "Identifier"@en)
+
+# Data Property: dc:publisher (Publisher)
+
+AnnotationAssertion(rdfs:comment dc:publisher "An entity responsible for making the resource available."@en)
+AnnotationAssertion(rdfs:label dc:publisher "Publisher"@en)
+
+# Data Property: dc:title (Title)
+
+AnnotationAssertion(rdfs:comment dc:title "A name given to the resource."@en)
+AnnotationAssertion(rdfs:label dc:title "Title"@en)
+
+# Data Property: dcterms:alternative (Alternative Title)
+
+AnnotationAssertion(rdfs:comment dcterms:alternative "An alternative name for the resource."@en)
+AnnotationAssertion(rdfs:label dcterms:alternative "Alternative Title"@en)
+SubDataPropertyOf(dcterms:alternative dc:title)
+
+# Data Property: <http://rdaregistry.info/Elements/a/datatype/P50006> (has identifier for corporate body)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/a/datatype/P50006> <http://rdaregistry.info/Elements/a/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/datatype/P50006> "has identifier for corporate body"@en)
+SubDataPropertyOf(<http://rdaregistry.info/Elements/a/datatype/P50006> mocho:hasIdentifier)
+
+# Data Property: <http://rdaregistry.info/Elements/i/datatype/P40162> (has location of item)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/datatype/P40162> <http://rdaregistry.info/Elements/i/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P40162> "has location of item"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/m/datatype/P30020> (is part of manifestation)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/datatype/P30020> <http://rdaregistry.info/Elements/m/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/datatype/P30020> "is part of manifestation"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/m/datatype/P30107> (has edition statement)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/datatype/P30107> <http://rdaregistry.info/Elements/m/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/datatype/P30107> "has edition statement"@en)
+
+# Data Property: edm:begin (edm:begin)
+
+AnnotationAssertion(rdfs:label edm:begin "edm:begin"@en)
+
+# Data Property: edm:end (edm:end)
+
+AnnotationAssertion(rdfs:label edm:end "edm:end"@en)
+
+# Data Property: wdt:P791 (wdt:P791)
+
+SubDataPropertyOf(wdt:P791 mocho:hasIdentifier)
+
+# Data Property: mocho:hasIdentifier (mocho:hasIdentifier)
+
+AnnotationAssertion(rdfs:comment mocho:hasIdentifier "Generic hub for identifier strings of a resource or agent, e.g. the ISIL of a data provider (wdt:P791). A datatype property: its values are literals."@en)
+AnnotationAssertion(rdfs:label mocho:hasIdentifier "mocho:hasIdentifier"@en)
+
+# Data Property: mocho:mimeType (mocho:mimeType)
+
+AnnotationAssertion(rdfs:comment mocho:mimeType "MIME type of the digital binary associated with this WebResource. Sourced from binaries.binary[].mimetype in the DDB JSON API response (non-EDM field). Example: \"image/jpeg\"."@en)
+AnnotationAssertion(rdfs:label mocho:mimeType "mocho:mimeType"@en)
+DataPropertyDomain(mocho:mimeType edm:WebResource)
+DataPropertyRange(mocho:mimeType xsd:string)
+
+# Data Property: rico:identifier (identifier)
+
+SubDataPropertyOf(rico:identifier dc:identifier)
+
+# Data Property: rico:title (título)
+
+SubDataPropertyOf(rico:title dc:title)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: lrmoo:F1_Work (lrmoo:F1 "Work")
+
+AnnotationAssertion(rdfs:label lrmoo:F1_Work "lrmoo:F1 \"Work\""@en)
+SubClassOf(lrmoo:F1_Work mocho:Work)
+
+# Class: lrmoo:F2_Expression (lrmoo:F2 "Expression")
+
+AnnotationAssertion(rdfs:label lrmoo:F2_Expression "lrmoo:F2 \"Expression\""@en)
+SubClassOf(lrmoo:F2_Expression mocho:Expression)
+
+# Class: lrmoo:F31_Performance (Performance)
+
+AnnotationAssertion(rdfs:label lrmoo:F31_Performance "Performance"@en)
+
+# Class: lrmoo:F3_Manifestation (lrmoo:F3 "Manifestation")
+
+AnnotationAssertion(rdfs:label lrmoo:F3_Manifestation "lrmoo:F3 \"Manifestation\""@en)
+SubClassOf(lrmoo:F3_Manifestation mocho:Manifestation)
+
+# Class: lrmoo:F5_Item (lrmoo:F5 "Item")
+
+AnnotationAssertion(rdfs:label lrmoo:F5_Item "lrmoo:F5 \"Item\""@en)
+SubClassOf(lrmoo:F5_Item mocho:Item)
+
+# Class: event:Event (event:Event "Event")
+
+AnnotationAssertion(rdfs:label event:Event "event:Event \"Event\""@en)
+SubClassOf(event:Event mocho:Event)
+
+# Class: dcterms:Agent (Agent)
+
+AnnotationAssertion(rdfs:comment dcterms:Agent "A resource that acts or has the power to act."@en)
+AnnotationAssertion(rdfs:label dcterms:Agent "Agent"@en)
+AnnotationAssertion(rdfs:label dcterms:Agent "dcterms:Agent \"Agent\""@en)
+
+# Class: dcterms:PeriodOfTime (Period of Time)
+
+AnnotationAssertion(rdfs:comment dcterms:PeriodOfTime "An interval of time that is named or defined by its start and end dates."@en)
+AnnotationAssertion(rdfs:label dcterms:PeriodOfTime "Period of Time"@en)
+AnnotationAssertion(rdfs:label dcterms:PeriodOfTime "dcterms:PeriodOfTime \"Period of Time\""@en)
+
+# Class: mo:MusicalExpression (musical expression)
+
+AnnotationAssertion(rdfs:label mo:MusicalExpression "mo:MusicalExpression \"musical expression\""@en)
+SubClassOf(mo:MusicalExpression mocho:Expression)
+
+# Class: mo:MusicalItem (MusicalItem)
+
+AnnotationAssertion(rdfs:label mo:MusicalItem "mo:MusicalItem \"MusicalItem\""@en)
+SubClassOf(mo:MusicalItem mocho:Item)
+
+# Class: mo:MusicalManifestation (musical manifestation)
+
+AnnotationAssertion(rdfs:label mo:MusicalManifestation "mo:MusicalManifestation \"musical manifestation\""@en)
+SubClassOf(mo:MusicalManifestation mocho:Manifestation)
+
+# Class: mo:MusicalWork (musical work)
+
+AnnotationAssertion(rdfs:label mo:MusicalWork "mo:MusicalWork \"musical work\""@en)
+SubClassOf(mo:MusicalWork mocho:Work)
+
+# Class: mo:Record (record)
+
+AnnotationAssertion(rdfs:label mo:Record "mo:Record \"record\""@en)
+SubClassOf(mo:Record mocho:Manifestation)
+
+# Class: mo:ReleaseType (Release type)
+
+AnnotationAssertion(rdfs:label mo:ReleaseType "mo:ReleaseType \"Release type\""@en)
+SubClassOf(mo:ReleaseType mocho:Concept)
+
+# Class: frbr:Concept (concept)
+
+AnnotationAssertion(rdfs:comment frbr:Concept "An abstract notion or idea.
+
+The entity defined as concept encompasses a comprehensive range of abstractions that may be the subject of a work: fields of knowledge, disciplines, schools of thought (philosophies, religions, political ideologies, etc.), theories, processes, techniques, practices, etc.  A concept may be broad in nature or narrowly defined and precise. "@en)
+AnnotationAssertion(rdfs:label frbr:Concept "concept"@en)
+AnnotationAssertion(rdfs:label frbr:Concept "frbr:Concept \"concept\""@en)
+
+# Class: frbr:CorporateBody (frbr:CorporateBody "corporate body")
+
+AnnotationAssertion(rdfs:comment frbr:CorporateBody "An organization or group of individuals and/or organizations acting as a unit.
+
+The entity defined as corporate body encompasses organizations and groups of individuals and/or organizations that are identified by a particular name, including occasional groups and groups that are constituted as meetings, conferences, congresses, expeditions, exhibitions, festivals, fairs, etc."@en)
+AnnotationAssertion(rdfs:label frbr:CorporateBody "corporate body"@en)
+AnnotationAssertion(rdfs:label frbr:CorporateBody "frbr:CorporateBody \"corporate body\""@en)
+
+# Class: frbr:Event (frbr:Event "event")
+
+AnnotationAssertion(rdfs:comment frbr:Event "An action or occurrence.
+
+The entity defined as event encompasses a comprehensive range of actions and occurrences that may be the subject of a work: historical events, epochs, periods of time, etc. "@en)
+AnnotationAssertion(rdfs:label frbr:Event "event"@en)
+AnnotationAssertion(rdfs:label frbr:Event "frbr:Event \"event\""@en)
+
+# Class: frbr:Person (person)
+
+AnnotationAssertion(rdfs:comment frbr:Person "An individual. The entity defined as person encompasses individuals that are deceased as well as those that are living."@en)
+AnnotationAssertion(rdfs:label frbr:Person "frbr:Person \"person\""@en)
+AnnotationAssertion(rdfs:label frbr:Person "person"@en)
+
+# Class: frbr:Place (place)
+
+AnnotationAssertion(rdfs:comment frbr:Place "A location.
+
+The entity defined as place encompasses a comprehensive range of locations: terrestrial and extra-terrestrial; historical and contemporary; geographic features and geo-political jurisdictions. "@en)
+AnnotationAssertion(rdfs:label frbr:Place "frbr:Place \"place\""@en)
+AnnotationAssertion(rdfs:label frbr:Place "place"@en)
+
+# Class: frbr:ResponsibleEntity (responsible entity)
+
+AnnotationAssertion(rdfs:comment frbr:ResponsibleEntity "It represents those responsible for the intellectual or artistic content, the physical production and dissemination, or the custodianship of any endeavour."@en)
+AnnotationAssertion(rdfs:label frbr:ResponsibleEntity "frbr:ResponsibleEntity \"responsible entity\""@en)
+AnnotationAssertion(rdfs:label frbr:ResponsibleEntity "responsible entity"@en)
+
+# Class: rdac:C10001 (Werk)
+
+AnnotationAssertion(rdfs:label rdac:C10001 "rdac:C10001 \"Work\""@en)
+SubClassOf(rdac:C10001 mocho:Work)
+
+# Class: rdac:C10002 (toimija)
+
+AnnotationAssertion(rdfs:label rdac:C10002 "rdac:C10002 \"Agent\""@en)
+SubClassOf(rdac:C10002 mocho:Agent)
+
+# Class: rdac:C10003 (مفردة)
+
+AnnotationAssertion(rdfs:label rdac:C10003 "rdac:C10003 \"Item\""@en)
+SubClassOf(rdac:C10003 mocho:Item)
+
+# Class: rdac:C10004 (Kişi)
+
+AnnotationAssertion(rdfs:label rdac:C10004 "rdac:C10004 \"Person\""@en)
+SubClassOf(rdac:C10004 mocho:Person)
+
+# Class: rdac:C10005 (Körperschaft)
+
+AnnotationAssertion(rdfs:label rdac:C10005 "rdac:C10005 \"Corporate Body\""@en)
+SubClassOf(rdac:C10005 mocho:CorporateBody)
+
+# Class: rdac:C10006 (内容表达)
+
+AnnotationAssertion(rdfs:label rdac:C10006 "rdac:C10006 \"Expression\""@en)
+SubClassOf(rdac:C10006 mocho:Expression)
+
+# Class: rdac:C10007 (megjelenési forma)
+
+AnnotationAssertion(rdfs:label rdac:C10007 "rdac:C10007 \"Manifestation\""@en)
+SubClassOf(rdac:C10007 mocho:Manifestation)
+
+# Class: rdac:C10008 (család)
+
+AnnotationAssertion(rdfs:label rdac:C10008 "rdac:C10008 \"Family\""@en)
+SubClassOf(rdac:C10008 mocho:Family)
+
+# Class: rdac:C10010 (rdac:C10010 "Timespan")
+
+AnnotationAssertion(rdfs:label rdac:C10010 "rdac:C10010 \"Timespan\""@en)
+SubClassOf(rdac:C10010 mocho:TimeSpan)
+
+# Class: rdac:C10011 (agente colectivo)
+
+AnnotationAssertion(rdfs:label rdac:C10011 "rdac:C10011 \"Collective Agent\""@en)
+SubClassOf(rdac:C10011 mocho:CollectiveAgent)
+
+# Class: crm:E12_Production (crm:E12 "Production")
+
+AnnotationAssertion(rdfs:label crm:E12_Production "crm:E12 \"Production\""@en)
+SubClassOf(crm:E12_Production mocho:Event)
+
+# Class: crm:E18_Physical_Thing (crm:E18 "Physical Thing")
+
+AnnotationAssertion(rdfs:label crm:E18_Physical_Thing "crm:E18 \"Physical Thing\""@en)
+
+# Class: crm:E19_Physical_Object (crm:E19 "Physical Object")
+
+AnnotationAssertion(rdfs:label crm:E19_Physical_Object "crm:E19 \"Physical Object\""@en)
+
+# Class: crm:E22_Human-Made_Object (crm:E22 "Human-Made Object")
+
+AnnotationAssertion(rdfs:label crm:E22_Human-Made_Object "crm:E22 \"Human-Made Object\""@en)
+
+# Class: crm:E24_Physical_Human-Made_Thing (crm:E24 "Physical Human-Made Thing")
+
+AnnotationAssertion(rdfs:label crm:E24_Physical_Human-Made_Thing "crm:E24 \"Physical Human-Made Thing\""@en)
+
+# Class: crm:E26_Physical_Feature (crm:E26 "Physical Feature")
+
+AnnotationAssertion(rdfs:label crm:E26_Physical_Feature "crm:E26 \"Physical Feature\""@en)
+
+# Class: crm:E27_Site (crm:E27 "Site")
+
+AnnotationAssertion(rdfs:label crm:E27_Site "crm:E27 \"Site\""@en)
+
+# Class: crm:E39_Actor (crm:E39 "Actor")
+
+AnnotationAssertion(rdfs:label crm:E39_Actor "crm:E39 \"Actor\""@en)
+SubClassOf(crm:E39_Actor mocho:Agent)
+
+# Class: crm:E52_Time-Span (crm:E52 "Time-Span")
+
+AnnotationAssertion(rdfs:label crm:E52_Time-Span "crm:E52 \"Time-Span\""@en)
+SubClassOf(crm:E52_Time-Span mocho:TimeSpan)
+
+# Class: crm:E53_Place (crm:E53 "Place")
+
+AnnotationAssertion(rdfs:label crm:E53_Place "crm:E53 \"Place\""@en)
+SubClassOf(crm:E53_Place mocho:Place)
+
+# Class: crm:E55_Type (crm:E55 "Type")
+
+AnnotationAssertion(rdfs:label crm:E55_Type "crm:E55 \"Type\""@en)
+SubClassOf(crm:E55_Type mocho:Concept)
+
+# Class: crm:E5_Event (crm:E5 "Event")
+
+AnnotationAssertion(rdfs:label crm:E5_Event "crm:E5 \"Event\""@en)
+SubClassOf(crm:E5_Event mocho:Event)
+
+# Class: crm:E78_Curated_Holding (crm:E78 "Curated Holding")
+
+AnnotationAssertion(rdfs:label crm:E78_Curated_Holding "crm:E78 \"Curated Holding\""@en)
+
+# Class: ec:EditorialWork (Werk)
+
+AnnotationAssertion(rdfs:label ec:EditorialWork "ec:EditorialWork \"Editorial work\""@en)
+SubClassOf(ec:EditorialWork mocho:Work)
+
+# Class: ec:MediaResource (MedienResource)
+
+AnnotationAssertion(rdfs:label ec:MediaResource "ec:MediaResource \"Media resource\""@en)
+SubClassOf(ec:MediaResource mocho:Manifestation)
+
+# Class: edm:Agent (edm:Agent)
+
+AnnotationAssertion(rdfs:label edm:Agent "edm:Agent \"Agent\""@en)
+SubClassOf(edm:Agent mocho:Agent)
+
+# Class: edm:Event (edm:Event)
+
+AnnotationAssertion(rdfs:label edm:Event "edm:Event \"Event\""@en)
+SubClassOf(edm:Event mocho:Event)
+
+# Class: edm:Place (edm:Place)
+
+AnnotationAssertion(rdfs:label edm:Place "edm:Place \"Place\""@en)
+SubClassOf(edm:Place mocho:Place)
+
+# Class: edm:TimeSpan (edm:TimeSpan)
+
+AnnotationAssertion(rdfs:label edm:TimeSpan "edm:TimeSpan \"TimeSpan\""@en)
+SubClassOf(edm:TimeSpan mocho:TimeSpan)
+
+# Class: skos:Concept (Concept)
+
+AnnotationAssertion(rdfs:label skos:Concept "skos:Concept \"Concept\""@en)
+SubClassOf(skos:Concept mocho:Concept)
+
+# Class: foaf:Agent (foaf:Agent "Agent")
+
+AnnotationAssertion(rdfs:label foaf:Agent "foaf:Agent \"Agent\""@en)
+SubClassOf(foaf:Agent mocho:Agent)
+
+# Class: foaf:Group (foaf:Group "Group")
+
+AnnotationAssertion(rdfs:label foaf:Group "foaf:Group \"Group\""@en)
+SubClassOf(foaf:Group mocho:CollectiveAgent)
+
+# Class: foaf:Person (foaf:Person "Person")
+
+AnnotationAssertion(rdfs:label foaf:Person "foaf:Person \"Person\""@en)
+SubClassOf(foaf:Person mocho:Person)
+
+# Class: gndo:ConferenceOrEvent (gndo:ConferenceOrEvent "Conference or Event")
+
+AnnotationAssertion(rdfs:label gndo:ConferenceOrEvent "gndo:ConferenceOrEvent \"Conference or Event\""@en)
+SubClassOf(gndo:ConferenceOrEvent mocho:Conference)
+
+# Class: openwemi:Expression (Expression)
+
+AnnotationAssertion(rdfs:label openwemi:Expression "openwemi:Expression \"Expression\""@en)
+
+# Class: openwemi:Item (Item)
+
+AnnotationAssertion(rdfs:label openwemi:Item "openwemi:Item \"Item\""@en)
+
+# Class: openwemi:Manifestation (Manifestation)
+
+AnnotationAssertion(rdfs:label openwemi:Manifestation "openwemi:Manifestation \"Manifestation\""@en)
+
+# Class: openwemi:Work (Work)
+
+AnnotationAssertion(rdfs:label openwemi:Work "openwemi:Work \"Work\""@en)
+
+# Class: aco:AudioExpression (Audio expression)
+
+AnnotationAssertion(rdfs:label aco:AudioExpression "aco:AudioExpression \"Audio expression\""@en)
+SubClassOf(aco:AudioExpression mocho:Expression)
+
+# Class: aco:AudioItem (Audio item)
+
+AnnotationAssertion(rdfs:label aco:AudioItem "aco:AudioItem \"Audio item\""@en)
+SubClassOf(aco:AudioItem mocho:Item)
+
+# Class: aco:AudioManifestation (Audio manifestation)
+
+AnnotationAssertion(rdfs:label aco:AudioManifestation "aco:AudioManifestation \"Audio manifestation\""@en)
+SubClassOf(aco:AudioManifestation mocho:Manifestation)
+
+# Class: mocho:Agent (mocho:Agent)
+
+AnnotationAssertion(rdfs:label mocho:Agent "mocho:Agent"@en)
+SubClassOf(mocho:Agent dcterms:Agent)
+SubClassOf(mocho:Agent frbr:ResponsibleEntity)
+DisjointClasses(mocho:Agent mocho:Event)
+DisjointClasses(mocho:Agent mocho:Place)
+
+# Class: mocho:CollectiveAgent (mocho:CollectiveAgent)
+
+AnnotationAssertion(dcterms:source mocho:CollectiveAgent rico:Group)
+AnnotationAssertion(rdfs:label mocho:CollectiveAgent "mocho:CollectiveAgent"@en)
+AnnotationAssertion(skos:definition mocho:CollectiveAgent "Two or more agents that act together as an agent."@en)
+SubClassOf(mocho:CollectiveAgent mocho:Agent)
+
+# Class: mocho:Concept (mocho:Concept)
+
+AnnotationAssertion(rdfs:label mocho:Concept "mocho:Concept"@en)
+SubClassOf(mocho:Concept frbr:Concept)
+
+# Class: mocho:Conference (mocho:Conference)
+
+AnnotationAssertion(dcterms:source mocho:Conference <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0010020>)
+AnnotationAssertion(rdfs:comment mocho:Conference "An event, as NFDIcore treats it (NFDI_0010020, an event under BFO process). GND's reading of a conference as a corporate body (gndo:ConferenceOrEvent subClassOf rdac:C10005) is not taken; cls-D07 mocho disjointness, amendment of 2026-11-29."@en)
+AnnotationAssertion(rdfs:label mocho:Conference "mocho:Conference"@en)
+AnnotationAssertion(skos:definition mocho:Conference "An event where experts and scholars gather to present research, exchange ideas, and discuss advancements in a particular field."@en)
+SubClassOf(mocho:Conference mocho:Event)
+
+# Class: mocho:CorporateBody (mocho:CorporateBody)
+
+AnnotationAssertion(rdfs:label mocho:CorporateBody "mocho:CorporateBody"@en)
+SubClassOf(mocho:CorporateBody frbr:CorporateBody)
+SubClassOf(mocho:CorporateBody mocho:CollectiveAgent)
+DisjointClasses(mocho:CorporateBody mocho:Person)
+
+# Class: mocho:CulturalHeritage (mocho:CulturalHeritage)
+
+AnnotationAssertion(dcterms:source mocho:CulturalHeritage <https://w3id.org/arco/ontology/arco/CulturalProperty>)
+AnnotationAssertion(rdfs:label mocho:CulturalHeritage "mocho:CulturalHeritage"@en)
+AnnotationAssertion(skos:definition mocho:CulturalHeritage "A legacy, tangible or intangible, that a community recognises as part of its cultural heritage."@en)
+
+# Class: mocho:Event (mocho:Event)
+
+AnnotationAssertion(rdfs:label mocho:Event "mocho:Event"@en)
+SubClassOf(mocho:Event frbr:Event)
+DisjointClasses(mocho:Event mocho:Place)
+
+# Class: mocho:Expression (mocho:Expression)
+
+AnnotationAssertion(dcterms:source mocho:Expression <http://www.ifla.org/VII/s13/frbr/>)
+AnnotationAssertion(dcterms:source mocho:Expression <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:comment mocho:Expression "Hub for the Expression level: classes that their own source defines at the Expression level sit below it (cls-D01 decision 1), openwemi:Expression sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Expression, \"A perceivable form of the creation.\" (cls-D01 decision 7)."@en)
+AnnotationAssertion(rdfs:label mocho:Expression "mocho:Expression"@en)
+AnnotationAssertion(skos:definition mocho:Expression "The intellectual or artistic realization of a work in the form of alpha-numeric, musical, or choreographic notation, sound, image, object, movement, etc., or any combination of such forms."@en)
+AnnotationAssertion(skos:example mocho:Expression "The German text of Goethe's Faust, Part One"@en)
+SubClassOf(mocho:Expression openwemi:Expression)
+
+# Class: mocho:Family (mocho:Family)
+
+AnnotationAssertion(rdfs:label mocho:Family "mocho:Family"@en)
+SubClassOf(mocho:Family mocho:CollectiveAgent)
+
+# Class: mocho:ImmovableHeritage (mocho:ImmovableHeritage)
+
+AnnotationAssertion(dcterms:source mocho:ImmovableHeritage crm:E26_Physical_Feature)
+AnnotationAssertion(dcterms:source mocho:ImmovableHeritage <https://w3id.org/arco/ontology/arco/ImmovableCulturalProperty>)
+AnnotationAssertion(rdfs:label mocho:ImmovableHeritage "mocho:ImmovableHeritage"@en)
+AnnotationAssertion(skos:definition mocho:ImmovableHeritage "Tangible heritage that is fastened to or incorporated into the ground or another physical thing, such as buildings, monumental complexes and sites."@en)
+SubClassOf(mocho:ImmovableHeritage crm:E26_Physical_Feature)
+SubClassOf(mocho:ImmovableHeritage mocho:TangibleHeritage)
+DisjointClasses(mocho:ImmovableHeritage mocho:MovableHeritage)
+
+# Class: mocho:IntangibleHeritage (mocho:IntangibleHeritage)
+
+AnnotationAssertion(dcterms:source mocho:IntangibleHeritage <https://ich.unesco.org/en/convention>)
+AnnotationAssertion(rdfs:label mocho:IntangibleHeritage "mocho:IntangibleHeritage"@en)
+AnnotationAssertion(skos:definition mocho:IntangibleHeritage "Practices, representations, expressions, knowledge and skills that communities recognise as part of their cultural heritage."@en)
+SubClassOf(mocho:IntangibleHeritage mocho:CulturalHeritage)
+DisjointClasses(mocho:IntangibleHeritage mocho:TangibleHeritage)
+
+# Class: mocho:Item (mocho:Item)
+
+AnnotationAssertion(dcterms:source mocho:Item <http://www.ifla.org/VII/s13/frbr/>)
+AnnotationAssertion(dcterms:source mocho:Item <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:comment mocho:Item "Hub for the Item level: classes that their own source defines at the Item level sit below it (cls-D01 decision 1), openwemi:Item sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Item, \"An exemplar of a creation.\" (cls-D01 decision 7)."@en)
+AnnotationAssertion(rdfs:label mocho:Item "mocho:Item"@en)
+AnnotationAssertion(skos:definition mocho:Item "A single exemplar of a manifestation."@en)
+AnnotationAssertion(skos:example mocho:Item "A copy of the first edition of Goethe's Faust, Part One (1808)"@en)
+SubClassOf(mocho:Item openwemi:Item)
+
+# Class: mocho:Manifestation (mocho:Manifestation)
+
+AnnotationAssertion(dcterms:source mocho:Manifestation <http://www.ifla.org/VII/s13/frbr/>)
+AnnotationAssertion(dcterms:source mocho:Manifestation <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:comment mocho:Manifestation "Hub for the Manifestation level: classes that their own source defines at the Manifestation level sit below it (cls-D01 decision 1), openwemi:Manifestation sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition adapts the FRBR Final Report (IFLA 1997, amended 2009) and covers physical and digital form, as the dct:description of openwemi:Manifestation does (\"realized in some physical or digital form\"); source: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Manifestation, \"The physical embodiment of a creation.\" (cls-D01 decision 7)."@en)
+AnnotationAssertion(rdfs:label mocho:Manifestation "mocho:Manifestation"@en)
+AnnotationAssertion(skos:definition mocho:Manifestation "An embodiment of an expression of a work, in physical or digital form."@en)
+AnnotationAssertion(skos:example mocho:Manifestation "Goethe's Faust, first edition of Part One (1808)"@en)
+SubClassOf(mocho:Manifestation openwemi:Manifestation)
+
+# Class: mocho:MovableHeritage (mocho:MovableHeritage)
+
+AnnotationAssertion(dcterms:source mocho:MovableHeritage crm:E19_Physical_Object)
+AnnotationAssertion(dcterms:source mocho:MovableHeritage <https://w3id.org/arco/ontology/arco/MovableCulturalProperty>)
+AnnotationAssertion(rdfs:label mocho:MovableHeritage "mocho:MovableHeritage"@en)
+AnnotationAssertion(skos:definition mocho:MovableHeritage "Tangible heritage that has physical boundaries separating it from other things, so that it can be moved."@en)
+SubClassOf(mocho:MovableHeritage crm:E19_Physical_Object)
+SubClassOf(mocho:MovableHeritage mocho:TangibleHeritage)
+
+# Class: mocho:Person (mocho:Person)
+
+AnnotationAssertion(rdfs:label mocho:Person "mocho:Person"@en)
+SubClassOf(mocho:Person frbr:Person)
+SubClassOf(mocho:Person mocho:Agent)
+
+# Class: mocho:Place (mocho:Place)
+
+AnnotationAssertion(rdfs:label mocho:Place "mocho:Place"@en)
+SubClassOf(mocho:Place frbr:Place)
+
+# Class: mocho:TangibleHeritage (mocho:TangibleHeritage)
+
+AnnotationAssertion(dcterms:source mocho:TangibleHeritage <https://w3id.org/arco/ontology/arco/TangibleCulturalProperty>)
+AnnotationAssertion(rdfs:label mocho:TangibleHeritage "mocho:TangibleHeritage"@en)
+AnnotationAssertion(skos:definition mocho:TangibleHeritage "Cultural heritage that is a physical thing, movable or immovable."@en)
+SubClassOf(mocho:TangibleHeritage crm:E18_Physical_Thing)
+SubClassOf(mocho:TangibleHeritage edm:PhysicalThing)
+SubClassOf(mocho:TangibleHeritage mocho:CulturalHeritage)
+
+# Class: mocho:TimeSpan (mocho:TimeSpan)
+
+AnnotationAssertion(rdfs:label mocho:TimeSpan "mocho:TimeSpan"@en)
+SubClassOf(mocho:TimeSpan dcterms:PeriodOfTime)
+
+# Class: mocho:Work (mocho:Work)
+
+AnnotationAssertion(dcterms:source mocho:Work <http://www.ifla.org/VII/s13/frbr/>)
+AnnotationAssertion(dcterms:source mocho:Work <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:comment mocho:Work "Hub for the Work level: classes that their own source defines at the Work level sit below it (cls-D01 decision 1), openwemi:Work sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Work, \"An abstract notion of an artistic or intellectual creation.\" (cls-D01 decision 7)."@en)
+AnnotationAssertion(rdfs:label mocho:Work "mocho:Work"@en)
+AnnotationAssertion(skos:definition mocho:Work "A distinct intellectual or artistic creation."@en)
+AnnotationAssertion(skos:example mocho:Work "Goethe's Faust"@en)
+SubClassOf(mocho:Work openwemi:Work)
+
+# Class: rico:Agent (Akteur)
+
+AnnotationAssertion(rdfs:label rico:Agent "rico:Agent \"Agent\""@en)
+SubClassOf(rico:Agent mocho:Agent)
+
+# Class: rico:Concept (Concept)
+
+AnnotationAssertion(rdfs:label rico:Concept "rico:Concept \"Concept\""@en)
+SubClassOf(rico:Concept mocho:Concept)
+
+# Class: rico:CorporateBody (Institución)
+
+AnnotationAssertion(rdfs:label rico:CorporateBody "rico:CorporateBody \"Corporate Body\""@en)
+SubClassOf(rico:CorporateBody mocho:CorporateBody)
+
+# Class: rico:Group (Group)
+
+AnnotationAssertion(rdfs:label rico:Group "rico:Group \"Group\""@en)
+SubClassOf(rico:Group mocho:CollectiveAgent)
+
+# Class: rico:Instantiation (Repräsentation oder Instanz)
+
+AnnotationAssertion(rdfs:label rico:Instantiation "rico:Instantiation \"Instantiation\""@en)
+SubClassOf(rico:Instantiation mocho:Item)
+SubClassOf(rico:Instantiation mocho:Manifestation)
+
+# Class: rico:Person (Person)
+
+AnnotationAssertion(rdfs:label rico:Person "rico:Person \"Person\""@en)
+SubClassOf(rico:Person mocho:Person)
+
+# Class: rico:RecordResource (Recordressource)
+
+AnnotationAssertion(rdfs:label rico:RecordResource "rico:RecordResource \"Record Resource\""@en)
+SubClassOf(rico:RecordResource mocho:Expression)
+SubClassOf(rico:RecordResource mocho:Work)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: vocnet-htype:ht001 (Abschnitt)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht001 "Abschnitt"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht001 "Section"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht001)
+
+# Individual: vocnet-htype:ht002 (Anhang)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht002 "Anhang"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht002 "Appendix"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht002)
+
+# Individual: vocnet-htype:ht003 (Beigefügtes oder enthaltenes Werk)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht003 "Accompanying or Contained Work"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht003 "Beigefügtes oder enthaltenes Werk"@de)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht003 "Contained work"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht003)
+
+# Individual: vocnet-htype:ht004 (Annotation)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht004 "Annotation"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht004 "Annotation"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht004)
+
+# Individual: vocnet-htype:ht005 (Anrede)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht005 "Anrede"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht005 "Salutation"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht005 "Address"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht005)
+
+# Individual: vocnet-htype:ht006 (Article)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht006 "Article"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht006 "Aufsatz"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht006)
+
+# Individual: vocnet-htype:ht007 (Band)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht007 "Band"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht007 "Volume"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht007)
+
+# Individual: vocnet-htype:ht008 (Supplement)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht008 "Beilage"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht008 "Supplement"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht008 "Additional"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht008)
+
+# Individual: vocnet-htype:ht009 (Introduction)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht009 "Einleitung"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht009 "Introduction"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht009 "Intro"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht009)
+
+# Individual: vocnet-htype:ht010 (Eintrag)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht010 "Eintrag"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht010 "Entry"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht010)
+
+# Individual: vocnet-htype:ht011 (Faszikel)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht011 "Fascicle"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht011 "Faszikel"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht011)
+
+# Individual: vocnet-htype:ht012 (Fragment)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht012 "Fragment"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht012 "Fragment"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht012)
+
+# Individual: vocnet-htype:ht013 (Manuscript)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht013 "Handschrift"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht013 "Manuscript"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht013)
+
+# Individual: vocnet-htype:ht014 (Heft)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht014 "Heft"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht014 "Issue"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht014)
+
+# Individual: vocnet-htype:ht015 (Illustration)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht015 "Illustration"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht015 "Illustration"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht015)
+
+# Individual: vocnet-htype:ht016 (Index)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht016 "Index"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht016 "Index"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht016)
+
+# Individual: vocnet-htype:ht017 (Inhaltsverzeichnis)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht017 "Inhaltsverzeichnis"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht017 "Table of Contents"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht017 "Table of contents"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht017)
+
+# Individual: vocnet-htype:ht018 (Chapter)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht018 "Chapter"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht018 "Kapitel"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht018)
+
+# Individual: vocnet-htype:ht019 (Map)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht019 "Karte"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht019 "Map"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht019)
+
+# Individual: vocnet-htype:ht020 (Mehrbändiges Werk)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht020 "Mehrbändiges Werk"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht020 "Multi-Volume Work"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht020 "Multivolume work"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht020)
+
+# Individual: vocnet-htype:ht021 (Monografie)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht021 "Monografie"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht021 "Monograph"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht021)
+
+# Individual: vocnet-htype:ht022 (Music)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht022 "Music"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht022 "Musik"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht022)
+
+# Individual: vocnet-htype:ht023 (Serial)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht023 "Fortlaufendes Sammelwerk"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht023 "Serial"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht023)
+
+# Individual: vocnet-htype:ht024 (Privilege)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht024 "Privilege"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht024 "Privilegie"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht024)
+
+# Individual: vocnet-htype:ht025 (Rezension)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht025 "Review"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht025 "Rezension"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht025)
+
+# Individual: vocnet-htype:ht026 (Text)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht026 "Text"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht026 "Text"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht026)
+
+# Individual: vocnet-htype:ht027 (Vers)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht027 "Vers"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht027 "Verse"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht027)
+
+# Individual: vocnet-htype:ht028 (Preface)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht028 "Preface"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht028 "Vorwort"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht028)
+
+# Individual: vocnet-htype:ht029 (Dedication)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht029 "Dedication"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht029 "Widmung"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht029)
+
+# Individual: vocnet-htype:ht030 (Fonds)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht030 "Bestand"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht030 "Fonds"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht030 "Holding"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht030)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht030)
+
+# Individual: vocnet-htype:ht031 (Gliederung)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht031 "Classification"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht031 "Gliederung"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht031)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht031)
+
+# Individual: vocnet-htype:ht032 (Series)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht032 "Serie"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht032 "Series"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht032)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht032)
+
+# Individual: vocnet-htype:ht033 (Unterserie)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht033 "Subseries"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht033 "Unterserie"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht033)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht033)
+
+# Individual: vocnet-htype:ht034 (File)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht034 "Archivale"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht034 "File"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht034)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht034)
+
+# Individual: vocnet-htype:ht035 (Part)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht035 "Part"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht035 "Teil"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht035)
+
+# Individual: vocnet-htype:ht036 (Bestandsserie)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht036 "Bestandsserie"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht036 "Fonds Series"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht036 "holding series"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht036)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht036)
+
+# Individual: vocnet-htype:ht037 (Fonds Classification)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht037 "Bestandsklassifikation"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht037 "Fonds Classification"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht037 "holding classification"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht037)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht037)
+
+# Individual: vocnet-htype:ht038 (Brief)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht038 "Brief"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht038 "Letter"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht038)
+
+# Individual: vocnet-htype:ht039 (Bundle)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht039 "Bundle"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht039 "Konvolut"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht039)
+
+# Individual: vocnet-htype:ht040 (Folder)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht040 "Folder"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht040 "Mappe"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht040)
+
+# Individual: vocnet-htype:ht041 (Archive)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht041 "Archiv"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht041 "Archive"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht041)
+
+# Individual: vocnet-htype:ht042 (Public View (xTree.public))
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht042 "Public View (xTree.public)"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht042 "Öffentliche Ansicht (xTree.public)"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht042)
+
+# Individual: vocnet-htype:ht044 (Newspaper)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht044 "Newspaper"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht044 "Zeitung"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht044)
+
+# Individual: vocnet-htype:ht045 (Jahrgang)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht045 "Annual Volume"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht045 "Jahrgang"@de)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht045 "Year"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht045)
+
+# Individual: vocnet-htype:ht046 (Month)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht046 "Monat"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht046 "Month"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht046)
+
+# Individual: vocnet-htype:ht047 (Day)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht047 "Day"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht047 "Tag"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht047)
+
+# Individual: vocnet-htype:ht048 (Tektonik)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht048 "Tectonics"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht048 "Tektonik"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht048)
+ClassAssertion(rico:RecordSetType vocnet-htype:ht048)
+
+# Individual: vocnet-htype:ht049 (Druckermarke)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht049 "Druckermarke"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht049 "Printer's Mark"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht049 "Printers mark"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht049)
+
+# Individual: vocnet-htype:ht050 (Einband)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht050 "Binding"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht050 "Einband"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht050)
+
+# Individual: vocnet-htype:ht051 (Bookplate)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht051 "Bookplate"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht051 "Exlibris"@de)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht051 "Ex Libris"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht051)
+
+# Individual: vocnet-htype:ht052 (Sheet Music)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht052 "Noten"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht052 "Sheet Music"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht052 "Musical notes"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht052)
+
+# Individual: vocnet-htype:ht053 (Stamp)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht053 "Stamp"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht053 "Stempel"@de)
+ClassAssertion(skos:Concept vocnet-htype:ht053)
+
+# Individual: vocnet-htype:ht054 (Titelblatt)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht054 "Titelblatt"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht054 "Title Page"@en)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht054 "Title page"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht054)
+
+# Individual: vocnet-htype:ht055 (Archive)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht055 "Archiv"@de)
+AnnotationAssertion(rdfs:label vocnet-htype:ht055 "Archive"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht055)
+
+# Individual: vocnet-htype:ht056 (Zeitungsausgabe)
+
+AnnotationAssertion(rdfs:label vocnet-htype:ht056 "Newspaper Issue"@en)
+AnnotationAssertion(rdfs:label vocnet-htype:ht056 "Zeitungsausgabe"@de)
+AnnotationAssertion(skos:altLabel vocnet-htype:ht056 "Newspaper issue"@en)
+ClassAssertion(skos:Concept vocnet-htype:ht056)
+
+# Individual: vocnet-mtype:mt001 (Audio)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt001 "Audio"@de)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt001 "Audio"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt001)
+
+# Individual: vocnet-mtype:mt002 (Image)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt002 "Bild"@de)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt002 "Image"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt002)
+
+# Individual: vocnet-mtype:mt003 (Text)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt003 "Text"@de)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt003 "Text"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt003)
+
+# Individual: vocnet-mtype:mt004 (Volltext)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt004 "Full Text"@en)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt004 "Volltext"@de)
+AnnotationAssertion(skos:altLabel vocnet-mtype:mt004 "Full-Text"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt004)
+
+# Individual: vocnet-mtype:mt005 (Video)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt005 "Video"@de)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt005 "Video"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt005)
+
+# Individual: vocnet-mtype:mt006 (Sonstiges)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt006 "Other"@en)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt006 "Sonstiges"@de)
+AnnotationAssertion(skos:altLabel vocnet-mtype:mt006 "Others"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt006)
+
+# Individual: vocnet-mtype:mt007 (No Digital Representation)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt007 "No Digital Representation"@en)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt007 "Ohne Digitalisat"@de)
+AnnotationAssertion(skos:altLabel vocnet-mtype:mt007 "No digital representation"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt007)
+
+# Individual: vocnet-mtype:mt008 (Institution)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt008 "Institution"@de)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt008 "Institution"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt008)
+
+# Individual: vocnet-mtype:mt009 (Öffentliche Ansicht (xTree.public))
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt009 "Public View (xTree.public)"@en)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt009 "Öffentliche Ansicht (xTree.public)"@de)
+ClassAssertion(skos:Concept vocnet-mtype:mt009)
+
+# Individual: vocnet-mtype:mt010 (3D-Modell)
+
+AnnotationAssertion(rdfs:label vocnet-mtype:mt010 "3D Model"@en)
+AnnotationAssertion(rdfs:label vocnet-mtype:mt010 "3D-Modell"@de)
+AnnotationAssertion(skos:altLabel vocnet-mtype:mt010 "3D model"@en)
+ClassAssertion(skos:Concept vocnet-mtype:mt010)
+
+# Individual: vocnet-sparte:sparte001 (Archiv)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte001 "Archiv"@de)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte001 "Archive"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte001)
+
+# Individual: vocnet-sparte:sparte002 (Library)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte002 "Bibliothek"@de)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte002 "Library"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte002)
+
+# Individual: vocnet-sparte:sparte003 (Denkmalpflege)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte003 "Denkmalpflege"@de)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte003 "Monument Preservation"@en)
+AnnotationAssertion(skos:altLabel vocnet-sparte:sparte003 "Monument protection"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte003)
+
+# Individual: vocnet-sparte:sparte004 (Forschung)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte004 "Forschung"@de)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte004 "Research"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte004)
+
+# Individual: vocnet-sparte:sparte005 (Media Library)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte005 "Media Library"@en)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte005 "Mediathek"@de)
+AnnotationAssertion(skos:altLabel vocnet-sparte:sparte005 "Media"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte005)
+
+# Individual: vocnet-sparte:sparte006 (Museum)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte006 "Museum"@de)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte006 "Museum"@en)
+ClassAssertion(skos:Concept vocnet-sparte:sparte006)
+
+# Individual: vocnet-sparte:sparte007 (Sonstige)
+
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte007 "Other"@en)
+AnnotationAssertion(rdfs:label vocnet-sparte:sparte007 "Sonstige"@de)
+ClassAssertion(skos:Concept vocnet-sparte:sparte007)
+
+
+AnnotationAssertion(rdfs:label rico:Record "rico:Record \"Record\""@en)
+AnnotationAssertion(rdfs:label rico:RecordPart "rico:RecordPart \"Record Part\""@en)
+AnnotationAssertion(rdfs:label rico:RecordSet "rico:RecordSet \"Record Set\""@en)
+)

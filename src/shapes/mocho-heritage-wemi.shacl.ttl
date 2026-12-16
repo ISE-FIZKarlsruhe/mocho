@@ -1,0 +1,42 @@
+# mocho heritage-to-WEMI shapes (cls-D47 heritage level by SHACL, Ann, 2026-12-08)
+#
+# The heritage hubs (cls-D21) carry no WEMI level in OWL. These shapes state
+# which level a heritage node must also have, as validation, not inference:
+#   - a node typed mocho:TangibleHeritage (or Movable/Immovable) must also be
+#     typed mocho:Item: the physical object is the Item, its conception the
+#     Work (Zeri; cls-D45 decision 2);
+#   - a node typed mocho:IntangibleHeritage must also be typed mocho:Work.
+# No OWL subclass axiom: crm:E18/E19 ⊑ TangibleHeritage would then make every
+# CRM physical thing an Item, persons included (E21 ⊑ E20 ⊑ E19).
+#
+# The data graph must contain the rdfs:subClassOf triples of mocho-draft.ttl
+# (validate with the ontology as ont_graph, or merge it), so that
+# sh:targetClass reaches MovableHeritage/ImmovableHeritage and the CRM member
+# classes, and sh:class follows rdfs:subClassOf* to mocho:Item / mocho:Work.
+# Draft for the target ontology. Tested 2026-12-15 by [SPRINT] MOCHO: pySHACL 0.40.2, inference none, ont_graph = mocho-draft.ttl; violations exactly for Tangible/Movable without Item and Intangible without Work, none for conforming nodes (cls-D47 amendment).
+
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix mocho:   <https://w3id.org/mocho#> .  # cls-D27 amendment (2026-12-13)
+@prefix mochosh: <https://w3id.org/mocho/shapes#> .  # as mocho-wemi-hub.shacl.ttl after draft 24 C2
+
+mochosh:
+    a owl:Ontology ;
+    rdfs:label "mocho heritage-to-WEMI shapes"@en .
+
+mochosh:TangibleHeritageItemShape
+    a sh:NodeShape ;
+    rdfs:label "Tangible heritage is described at Item level"@en ;
+    sh:targetClass mocho:TangibleHeritage ;
+    sh:class mocho:Item ;
+    sh:severity sh:Violation ;
+    sh:message "A tangible heritage node must also be typed mocho:Item (cls-D47)."@en .
+
+mochosh:IntangibleHeritageWorkShape
+    a sh:NodeShape ;
+    rdfs:label "Intangible heritage is described at Work level"@en ;
+    sh:targetClass mocho:IntangibleHeritage ;
+    sh:class mocho:Work ;
+    sh:severity sh:Violation ;
+    sh:message "An intangible heritage node must also be typed mocho:Work (cls-D47)."@en .

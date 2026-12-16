@@ -1,0 +1,117 @@
+# mocho WEMI hub shapes (cls-D01 level-specific WEMI axioms, decision 5)
+#
+# Replaces the four covering axioms mocho:Level ⊑ D1 ⊔ D2 ⊔ … that were
+# removed from src/ontology/mocho-edit.owl.  A node whose type reaches a
+# mocho hub (mocho:Work, Expression, Manifestation, Item) over
+# rdf:type/rdfs:subClassOf* but reaches none of that hub's domain classes
+# gets a warning: it is typed with the hub (or a mocho subclass) only.
+#
+# Domain classes per hub = the classes with a level axiom D ⊑ mocho:Level in
+# mocho-edit.owl ("Pattern 1 — upward subclass").  Keep the VALUES lists in
+# step with those axioms and with the class-WEMI SSSOM set.
+#
+# The data graph must contain the rdfs:subClassOf triples that link the
+# domain classes to the hubs (validate with the ontology as ont_graph, or
+# merge it into the data graph), otherwise sh:targetClass finds no node
+# typed only with a domain class and the subClassOf* walk stops early.
+
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix mocho:  <https://w3id.org/mocho#> .
+@prefix mochosh: <https://w3id.org/mocho/shapes#> .
+
+mochosh:
+    a owl:Ontology ;
+    rdfs:label "mocho WEMI hub shapes"@en ;
+    sh:declare
+        [ sh:prefix "rdf" ;   sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ] ,
+        [ sh:prefix "rdfs" ;  sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] ,
+        [ sh:prefix "mocho" ; sh:namespace "https://w3id.org/mocho#"^^xsd:anyURI ] ,
+        [ sh:prefix "rdac" ;  sh:namespace "http://rdaregistry.info/Elements/c/"^^xsd:anyURI ] ,
+        [ sh:prefix "lrmoo" ; sh:namespace "http://iflastandards.info/ns/lrm/lrmoo/"^^xsd:anyURI ] ,
+        [ sh:prefix "mo" ;    sh:namespace "http://purl.org/ontology/mo/"^^xsd:anyURI ] ,
+        [ sh:prefix "aco" ;   sh:namespace "https://w3id.org/ac-ontology/aco#"^^xsd:anyURI ] ,
+        [ sh:prefix "ec" ;    sh:namespace "http://www.ebu.ch/metadata/ontologies/ebucoreplus#"^^xsd:anyURI ] ,
+        [ sh:prefix "rico" ;  sh:namespace "https://www.ica.org/standards/RiC/ontology#"^^xsd:anyURI ] .
+
+mochosh:WorkHubShape
+    a sh:NodeShape ;
+    sh:targetClass mocho:Work ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:prefixes mochosh: ;
+        sh:message "Node typed mocho:Work without a Work domain class (cls-D01 level-specific WEMI axioms)"@en ;
+        sh:select """
+            SELECT $this WHERE {
+                FILTER NOT EXISTS {
+                    $this rdf:type/rdfs:subClassOf* ?d .
+                    VALUES ?d { mo:MusicalWork lrmoo:F1_Work
+                                rdac:C10001 ec:EditorialWork
+                                rico:Record rico:RecordResource rico:RecordSet }
+                }
+            }
+        """ ;
+    ] .
+
+mochosh:ExpressionHubShape
+    a sh:NodeShape ;
+    sh:targetClass mocho:Expression ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:prefixes mochosh: ;
+        sh:message "Node typed mocho:Expression without an Expression domain class (cls-D01 level-specific WEMI axioms)"@en ;
+        sh:select """
+            SELECT $this WHERE {
+                FILTER NOT EXISTS {
+                    $this rdf:type/rdfs:subClassOf* ?d .
+                    VALUES ?d { mo:MusicalExpression lrmoo:F2_Expression
+                                rdac:C10006 aco:AudioExpression
+                                rico:Record rico:RecordResource rico:RecordSet }
+                }
+            }
+        """ ;
+    ] .
+
+mochosh:ManifestationHubShape
+    a sh:NodeShape ;
+    sh:targetClass mocho:Manifestation ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:prefixes mochosh: ;
+        sh:message "Node typed mocho:Manifestation without a Manifestation domain class (cls-D01 level-specific WEMI axioms)"@en ;
+        sh:select """
+            SELECT $this WHERE {
+                FILTER NOT EXISTS {
+                    $this rdf:type/rdfs:subClassOf* ?d .
+                    VALUES ?d { mo:MusicalManifestation mo:Record lrmoo:F3_Manifestation
+                                rdac:C10007 ec:MediaResource aco:AudioManifestation
+                                rico:Instantiation }
+                }
+            }
+        """ ;
+    ] .
+
+mochosh:ItemHubShape
+    a sh:NodeShape ;
+    sh:targetClass mocho:Item ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:prefixes mochosh: ;
+        sh:message "Node typed mocho:Item without an Item domain class (cls-D01 level-specific WEMI axioms)"@en ;
+        sh:select """
+            SELECT $this WHERE {
+                FILTER NOT EXISTS {
+                    $this rdf:type/rdfs:subClassOf* ?d .
+                    VALUES ?d { mo:MusicalItem rdac:C10003 lrmoo:F5_Item
+                                aco:AudioItem rico:Instantiation }
+                }
+            }
+        """ ;
+    ] .

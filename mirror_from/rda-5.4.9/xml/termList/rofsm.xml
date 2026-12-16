@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Sensory Mode -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofsm">
+        <dc:title xml:lang="en">ROF Sensory Mode</dc:title>
+    <dc:description xml:lang="en">Concepts for a human sense through which the content of a resource is intended to be perceived.</dc:description>
+        <vann:preferredNamespacePrefix>rofsm</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin aistilaji</dc:title>
+        <dc:description xml:lang="fi">Käsitteet ihmisaistille, jonka kautta aineiston sisältö on tarkoitettu vastaanotettavaksi.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">الوضع الحسي للإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم للحس الإنساني يُدرك من خلالها محتوى مصدر ما.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für sensorische Formen</dc:title>
+        <dc:description xml:lang="de">Begriffe für menschliche Sinne, durch die der Inhalt einer Ressource wahrgenommen werden soll.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF感官模式</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于资源内容设计被感知的人类感觉的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Mode sensoriel CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant un sens humain par lequel le contenu d’une ressource est destiné à être perçu.</dc:description>
+        <dc:title xml:lang="hu">ROF-érzékelésmód</dc:title>
+        <dc:description xml:lang="hu">Emberi érzékszerven keresztüli érzékelésre szánt forrástartalom fogalmai.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Duyusal Mod</dc:title>
+        <dc:description xml:lang="tr">Bir kaynağın içeriğinin algılanmasını amaçlayan insan duyusuna yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Modo sensorial ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos de sentido humano a través de los cuales se pretende percibir el contenido de un recurso.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: hearing  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6972"/>
+      <skos:prefLabel xml:lang="en">hearing</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is intended to be perceived through hearing.</skos:definition>
+    <skos:definition xml:lang="nl">Content die bedoeld is om waargenomen te worden middels gehoor.</skos:definition>
+        <skos:prefLabel xml:lang="nl">gehoor</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">kuuloaisti</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö on tarkoitettu vastaanotettavaksi kuulemalla.</skos:definition>
+    <skos:prefLabel xml:lang="ar">السمع</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى يُقصد إدراكه بالسمع.</skos:definition>
+        <skos:prefLabel xml:lang="de">Hören</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der durch das Hören wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">听觉</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计通过听觉被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">ouïe</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui est destiné à être perçu par l’ouïe.</skos:definition>
+        <skos:prefLabel xml:lang="hu">hallás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Hallás útján érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">işitme</skos:prefLabel>
+        <skos:definition xml:lang="tr">Duyma yoluyla algılanması amaçlanan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">audición</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido destinado a ser percibido a través de la audición.</skos:definition>
+    </skos:Concept>
+<!-- Concept: none  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1006" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6976"/>
+      <skos:prefLabel xml:lang="en">none</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is not intended to be perceived through the human senses.</skos:definition>
+    <skos:definition xml:lang="nl">Content die niet bedoeld is om waargenomen te worden door de menselijke zintuigen.</skos:definition>
+        <skos:prefLabel xml:lang="nl">geen</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei mikään</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältöä ei ole tarkoitettu vastaanotettavaksi ihmisaistein.</skos:definition>
+    <skos:prefLabel xml:lang="ar">دون حواس</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى لا يُقصد إدراكه بالحواس البشرية.</skos:definition>
+        <skos:prefLabel xml:lang="de">keiner</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der nicht über einen menschlichen Sinn wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">无</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">非设计被人类感官被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">aucun</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui n’est pas destiné à être perçu par les sens humains.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nincs</skos:prefLabel>
+        <skos:definition xml:lang="hu">Nem emberi érzékszervek útján történő érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">hiçbiri</skos:prefLabel>
+        <skos:definition xml:lang="tr">İnsan duyuları aracılığıyla algılanması amaçlanmayan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">ninguno</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido que no está destinado a ser percibido a través de los sentidos humanos.</skos:definition>
+    </skos:Concept>
+<!-- Concept: sight  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6971"/>
+      <skos:prefLabel xml:lang="en">sight</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is intended to be perceived through sight.</skos:definition>
+    <skos:definition xml:lang="nl">Content die bedoeld is om waargenomen te worden middels zicht.</skos:definition>
+        <skos:prefLabel xml:lang="nl">zicht</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">näköaisti</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö on tarkoitettu vastaanotettavaksi katsomalla .</skos:definition>
+    <skos:prefLabel xml:lang="ar">البصر</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى يُقصد إدراكه بالبصر.</skos:definition>
+        <skos:prefLabel xml:lang="de">Sehen</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der durch das Sehen wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">视觉</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计通过视觉被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">vue</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui est destiné à être perçu par la vue.</skos:definition>
+        <skos:prefLabel xml:lang="hu">látás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Látás útján érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">görme</skos:prefLabel>
+        <skos:definition xml:lang="tr">Görme yoluyla algılanması amaçlanan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">vista</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido que pretende ser percibido a través de la vista.</skos:definition>
+    </skos:Concept>
+<!-- Concept: smell  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1005" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6975"/>
+      <skos:prefLabel xml:lang="en">smell</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is intended to be perceived through smell.</skos:definition>
+    <skos:definition xml:lang="nl">Content die bedoeld is om waargenomen te worden middels reuk.</skos:definition>
+        <skos:prefLabel xml:lang="nl">reuk</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">hajuaisti</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö on tarkoitettu vastaanotettavaksi haistamalla.</skos:definition>
+    <skos:prefLabel xml:lang="ar">الشم</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى يُقصد إدراكه بالشم.</skos:definition>
+        <skos:prefLabel xml:lang="de">Geruch</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der über den Geruch wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">嗅觉</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计通过嗅觉被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">odorat</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui est destiné à être perçu par l’odorat.</skos:definition>
+        <skos:prefLabel xml:lang="hu">szaglás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Szaglás útján érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">koku</skos:prefLabel>
+        <skos:definition xml:lang="tr">Koku yoluyla algılanması amaçlanan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">olfato</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido destinado a ser percibido a través del olfato.</skos:definition>
+    </skos:Concept>
+<!-- Concept: taste  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1004" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6974"/>
+      <skos:prefLabel xml:lang="en">taste</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is intended to be perceived through taste.</skos:definition>
+    <skos:definition xml:lang="nl">Content die bedoeld is om waargenomen te worden middels smaak.</skos:definition>
+        <skos:prefLabel xml:lang="nl">smaak</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">makuaisti</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö on tarkoitettu vastaanotettavaksi maistamalla.</skos:definition>
+    <skos:prefLabel xml:lang="ar">التذوق</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى يُقصد إدراكه بالتذوق.</skos:definition>
+        <skos:prefLabel xml:lang="de">Geschmack</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der über den Geschmack wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">味觉</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计通过味觉被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">goût</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui est destiné à être perçu par le goût.</skos:definition>
+        <skos:prefLabel xml:lang="hu">ízlelés</skos:prefLabel>
+        <skos:definition xml:lang="hu">Ízlelés útján érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">tat</skos:prefLabel>
+        <skos:definition xml:lang="tr">Tatma yoluyla algılanması amaçlanan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">gusto</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido que pretende ser percibido a través del gusto.</skos:definition>
+    </skos:Concept>
+<!-- Concept: touch  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofsm/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofsm"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6973"/>
+      <skos:prefLabel xml:lang="en">touch</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is intended to be perceived through touch.</skos:definition>
+    <skos:definition xml:lang="nl">Content die bedoeld is om waargenomen te worden middels tast.</skos:definition>
+        <skos:prefLabel xml:lang="nl">tast</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">tuntoaisti</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö on tarkoitettu vastaanotettavaksi koskettamalla.</skos:definition>
+    <skos:prefLabel xml:lang="ar">اللمس</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى يُقصد إدراكه باللمس.</skos:definition>
+        <skos:prefLabel xml:lang="de">Berührung</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der durch das Berühren wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">触觉</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计通过触觉被感知的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">toucher</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu qui est destiné à être perçu au toucher.</skos:definition>
+        <skos:prefLabel xml:lang="hu">tapintás</skos:prefLabel>
+        <skos:definition xml:lang="hu">Tapintás útján érzékelésre szánt tartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">dokunma</skos:prefLabel>
+        <skos:definition xml:lang="tr">Dokunma yoluyla algılanması amaçlanan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">tacto</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido destinado a ser percibido a través del tacto.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

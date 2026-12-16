@@ -1,0 +1,90 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
+.DS_Store
+semantic.cache
+bin/
+
+*.tmp
+*.tmp.obo
+*.tmp.owl
+*.tmp.json
+*-relation-graph.tsv.gz
+.template.db
+
+.github/token.txt
+
+/mocho.owl
+/mocho.obo
+/mocho.json
+/mocho.db
+/mocho-base.*
+/mocho-basic.*
+/mocho-full.*
+/mocho-simple.*
+/mocho-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+
+src/ontology/mirror
+src/ontology/mirror/*
+src/ontology/reports/*
+!src/ontology/reports/release-diff.md
+src/ontology/mocho.owl
+src/ontology/mocho.obo
+src/ontology/mocho.json
+src/ontology/mocho.db
+src/ontology/mocho-base.*
+src/ontology/mocho-basic.*
+src/ontology/mocho-full.*
+src/ontology/mocho-simple.*
+src/ontology/mocho-simple-non-classified.*
+
+src/ontology/seed.txt
+src/ontology/dosdp-tools.log
+src/ontology/ed_definitions_merged.owl
+src/ontology/ontologyterms.txt
+src/ontology/simple_seed.txt
+src/ontology/patterns
+src/ontology/merged-mocho-edit.owl
+src/ontology/mocho-edit.properties
+
+src/ontology/target/
+src/ontology/tmp/*
+!src/ontology/tmp/.gitkeep
+!src/ontology/tmp/README.md
+
+src/ontology/run.sh.conf
+src/ontology/run.sh.env
+
+src/ontology/imports/*_terms_combined.txt
+
+src/patterns/data/**/*.ofn
+src/patterns/data/**/*.txt
+src/patterns/pattern_owl_seed.txt
+src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+.claude
+
+# Add below lines to exclude OS settings and caches
+.trash/
+src/ontology/reports/
+src/ontology/tmp/
+
+# mocho v2.0 (migration plan §6 step 1; mocho issue draft 24, 2026-12-15)
+# docs is a local symlink to the ddbkg site; never track it.
+/docs
+# Root release artefacts are tracked from v2.0 on.
+!/mocho.owl
+!/mocho.json
+!/mocho-full.*
+!/mocho-base.*
+# mappings/: only the two published SSSOM sets are tracked; the ODK rule above ignores the folder,
+# so re-include the folder, ignore its contents, re-include the two files (cls-D75).
+!/mappings/
+/mappings/*
+!/mappings/v1-to-v2.sssom.tsv
+!/mappings/mocho-members.sssom.tsv

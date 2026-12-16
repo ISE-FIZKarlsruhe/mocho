@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="public">
+  <group id="odk-managed-catalog" prefer="public">
+    <uri name="https://w3id.org/mocho/imports/ddbedm_import.owl" uri="imports/ddbedm_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdac_import.owl" uri="imports/rdac_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdaw_import.owl" uri="imports/rdaw_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdae_import.owl" uri="imports/rdae_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdam_import.owl" uri="imports/rdam_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdai_import.owl" uri="imports/rdai_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rdaa_import.owl" uri="imports/rdaa_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/rico_import.owl" uri="imports/rico_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/aco_import.owl" uri="imports/aco_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/mo_import.owl" uri="imports/mo_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/ebucoreplus_import.owl" uri="imports/ebucoreplus_import.owl" />
+    <uri name="https://w3id.org/mocho/imports/openwemi_import.owl" uri="imports/openwemi_import.owl" />
+  </group>
+</catalog>

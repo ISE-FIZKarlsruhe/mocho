@@ -1,0 +1,867 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crm502: <http://www.cidoc-crm.org/rdfs/cidoc_crm_v5.0.2_english_label.rdfs#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ddb: <http://www.deutsche-digitale-bibliothek.de/edm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix marcrel: <http://id.loc.gov/vocabulary/relators/> .
+@prefix ore: <http://www.openarchives.org/ore/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wgs84_pos: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:LinguisticSystem a rdfs:Class ;
+    rdfs:label "Linguistic System"@en ;
+    dcterms:description "Written, spoken, sign, and computer languages are linguistic systems."@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "A system of signs, symbols, sounds, gestures, or rules used in communication."@en ;
+    rdfs:isDefinedBy dcterms: .
+
+dcterms:PeriodOfTime a rdfs:Class .
+
+dcterms:ProvenanceStatement a rdfs:Class ;
+    rdfs:label "Provenance Statement"@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "Any changes in ownership and custody of a resource since its creation that are significant for its authenticity, integrity, and interpretation."@en ;
+    rdfs:isDefinedBy dcterms: .
+
+dcterms:RightsStatement a rdfs:Class ;
+    rdfs:label "Rights Statement"@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "A statement about the intellectual property rights (IPR) held in or over a resource, a legal document giving official permission to do something with a resource, or a statement about access rights."@en ;
+    rdfs:isDefinedBy dcterms: .
+
+marcrel:fnd a owl:ObjectProperty ;
+    rdfs:label "fnd"@en ;
+    skos:scopeNote "DDB-EDM profile (WebResource row 13, edm:WebResource): used for DDB; mandatory: no; repeatable: yes; range: edm:Agent"@en .
+
+marcrel:rps a owl:ObjectProperty ;
+    rdfs:label "rps"@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 40, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: no; range: edm:Agent; value: Agent-URI; notes: to describe the holding organization"@en .
+
+dc:contributor a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Contributor"@en ;
+    dcterms:description "The guidelines for using names of persons or organizations as creators also apply to contributors.  Typically, the name of a Contributor should be used to indicate the entity."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "An entity responsible for making contributions to the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/contributor) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 9, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:coverage a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Coverage"@en ;
+    dcterms:description "Spatial topic and spatial applicability may be a named place or a location specified by its geographic coordinates. Temporal topic may be a named period, date, or date range. A jurisdiction may be a named administrative entity or a geographic place to which the resource applies. Recommended practice is to use a controlled vocabulary such as the Getty Thesaurus of Geographic Names [[TGN](https://www.getty.edu/research/tools/vocabulary/tgn/index.html)]. Where appropriate, named places or time periods may be used in preference to numeric identifiers such as sets of coordinates or date ranges."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "The spatial or temporal topic of the resource, spatial applicability of the resource, or jurisdiction under which the resource is relevant."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:definition "The spatial or temporal topic of the resource"@en ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/coverage) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 45, edm:ProvidedCHO): used for Europeana; mandatory: one of dc:coverage or dc:subject or dc:type or dcterms:spatial must be provided; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:creator a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Creator"@en ;
+    dcterms:description "Examples of a Creator include a person, an organization, or a service. Typically, the name of a Creator should be used to indicate the entity."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "An entity primarily responsible for making the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 10, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en,
+        "DDB-EDM profile (WebResource row 10, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:date a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Date"@en ;
+    dcterms:description "Date may be used to express temporal information at any level of granularity.  Recommended practice is to express the date, date/time, or period of time according to ISO 8601-1 [[ISO 8601-1](https://www.iso.org/iso-8601-date-and-time-format.html)] or a published profile of the ISO standard, such as the W3C Note on Date and Time Formats [[W3CDTF](https://www.w3.org/TR/NOTE-datetime)] or the Extended Date/Time Format Specification [[EDTF](http://www.loc.gov/standards/datetime/)].  If the full date is unknown, month and year (YYYY-MM) or just year (YYYY) may be used. Date ranges may be specified using ISO 8601 period of time specification in which start and end dates are separated by a '/' (slash) character.  Either the start or end date may be missing."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "A point or period of time associated with an event in the lifecycle of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:definition "A point or period of time associated with an event in the lifecycle of the resource."@en ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 12, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:format a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Format"@en ;
+    dcterms:description "Recommended practice is to use a controlled vocabulary where available. For example, for file formats one could use the list of Internet Media Types [[MIME](https://www.iana.org/assignments/media-types/media-types.xhtml)]."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "The file format, physical medium, or dimensions of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/format) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 15, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:identifier a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Identifier"@en ;
+    dcterms:description "Recommended practice is to identify the resource by means of a string conforming to an identification system."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "An unambiguous reference to the resource within a given context."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/identifier) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 18, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: literal value"@en .
+
+dc:publisher a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Publisher"@en ;
+    dcterms:description "Examples of a Publisher include a person, an organization, or a service. Typically, the name of a Publisher should be used to indicate the entity."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "An entity responsible for making the resource available."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/publisher) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 11, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:relation a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Relation"@en ;
+    dcterms:description "Recommended practice is to identify the related resource by means of a URI. If this is not possible or feasible, a string conforming to a formal identification system may be provided."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "A related resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 26, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:rights a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Rights"@en ;
+    dcterms:description "Typically, rights information includes a statement about various property rights associated with the resource, including intellectual property rights."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "Information about rights held in and over the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 44, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en,
+        "DDB-EDM profile (WebResource row 19, edm:WebResource): used for Europeana; mandatory: no; repeatable: yes; value: rdfs:Literal"@en .
+
+dc:source a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Source"@en ;
+    dcterms:description "The described resource may be derived from the related resource in whole or in part. Recommended best practice is to identify the related resource by means of a string conforming to a formal identification system."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "A related resource from which the described resource is derived."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 27, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:subject a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Subject"@en ;
+    dcterms:description "Typically, the subject will be represented using keywords, key phrases, or classification codes.  Recommended best practice is to use a controlled vocabulary."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "The topic of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/subject) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 47, edm:ProvidedCHO): used for Europeana; mandatory: one of dc:coverage or dc:subject or dc:type or dcterms:spatial must be provided; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dc:type a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Type"@en ;
+    dcterms:description "Recommended practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [[DCMI-TYPE](http://dublincore.org/documents/dcmi-type-vocabulary/)]. To describe the file format, physical medium, or dimensions of the resource, use the Format element."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "The nature or genre of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/type) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 52, edm:ProvidedCHO): used for Europeana; mandatory: one of dc:coverage or dc:subject or dc:type or dcterms:spatial must be provided; repeatable: yes; value: may be used with literal or non-literal values"@en,
+        "DDB-EDM profile (WebResource row 17, edm:WebResource): used for DDB; mandatory: yes; repeatable: yes; range: skos:Concept; value: DDB Mediatype URI; notes: EDM term"@en .
+
+dcterms:alternative a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Alternative Title"@en ;
+    dcterms:description "The distinction between titles and alternative titles is application-specific."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "An alternative name for the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf dc:title ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 20, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: literal value"@en .
+
+dcterms:conformsTo a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Conforms To"@en ;
+    dcam:rangeIncludes dcterms:Standard ;
+    dcterms:issued "2001-05-21"^^xsd:date ;
+    rdfs:comment "An established standard to which the described resource conforms."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 28, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:created a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Date Created"@en ;
+    dcterms:description "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "Date of creation of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf dcterms:date ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 13, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: literal value"@en,
+        "DDB-EDM profile (WebResource row 9, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: no; range: rdfs:Literal; value: literal value"@en .
+
+dcterms:extent a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Extent"@en ;
+    dcam:rangeIncludes dcterms:SizeOrDuration ;
+    dcterms:description "Recommended practice is to specify the file size in megabytes and duration in ISO 8601 format."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "The size or duration of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:format ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 16, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en,
+        "DDB-EDM profile (WebResource row 12, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: no; range: rdfs:Literal"@en .
+
+dcterms:hasFormat a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Has Format"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Is Format Of."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is substantially the same as the pre-existing described resource, but in another format."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 29, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:hasPart a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Has Part"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Is Part Of."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is included either physically or logically in the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 30, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:hasVersion a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Has Version"@en ;
+    dcterms:description "Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of Is Version Of."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is a version, edition, or adaptation of the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 31, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:isFormatOf a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Format Of"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Has Format."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A pre-existing related resource that is substantially the same as the described resource, but in another format."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 32, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:isPartOf a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Part Of"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Has Part."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource in which the described resource is physically or logically included."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 13, edm:Agent): used for DDB; mandatory: no; repeatable: yes; range: edm:Agent; value: Parent Agent URI; notes: only if edm:Agent is a corporate body"@en,
+        "DDB-EDM profile (ConceptualClasses row 24, edm:Place): used for DDB; mandatory: no; repeatable: yes; range: URI of another place"@en,
+        "DDB-EDM profile (ConceptualClasses row 55, edm:PhysicalThing): used for Europeana and DDB; mandatory: yes; repeatable: yes; value: URI of edm:ProvidedCHO or URI of edm:PhysicalThing; notes: to describe the hierarchical relation between the edm:PhysicalThing and its parent object"@en,
+        "DDB-EDM profile (ProvidedCHO row 33, edm:ProvidedCHO): used for Europeana and DDB; mandatory: no; repeatable: yes; value: URI of edm:ProvidedCHO or URI of edm:PhysicalThing or literal value; notes: to describe the hierarchical relation between the edm:ProvidedCHO and its parent object"@en,
+        "DDB-EDM profile (WebResource row 15, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: yes; value: non-literal value"@en .
+
+dcterms:isReferencedBy a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Referenced By"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of References."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that references, cites, or otherwise points to the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 34, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:isReplacedBy a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Replaced By"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Replaces."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that supplants, displaces, or supersedes the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 35, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:isRequiredBy a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Required By"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Requires."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that requires the described resource to support its function, delivery, or coherence."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 36, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:isVersionOf a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Is Version Of"@en ;
+    dcterms:description "Changes in version imply substantive changes in content rather than differences in format. This property is intended to be used with non-literal values. This property is an inverse property of Has Version."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource of which the described resource is a version, edition, or adaptation."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 37, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:issued a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Date Issued"@en ;
+    dcterms:description "Recommended practice is to describe the date, date/time, or period of time as recommended for the property Date, of which this is a subproperty."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "Date of formal issuance of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf dcterms:date ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 14, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: literal value"@en .
+
+dcterms:language a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Language"@en ;
+    dcam:rangeIncludes dcterms:LinguisticSystem ;
+    dcterms:description "Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag."@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "A language of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dc:language ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 24, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: yes; range: dcterms:LinguisticSystem; value: used with non-literal value for DDB; notes: to describe the language of an edm:ProvidedCHO with a non-literal value"@en .
+
+dcterms:medium a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Medium"@en ;
+    dcam:domainIncludes dcterms:PhysicalResource ;
+    dcam:rangeIncludes dcterms:PhysicalMedium ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "The material or physical carrier of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:format ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 17, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:references a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "References"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Is Referenced By."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is referenced, cited, or otherwise pointed to by the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 38, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:replaces a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Replaces"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Is Replaced By."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is supplanted, displaced, or superseded by the described resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 39, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:requires a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Requires"@en ;
+    dcterms:description "This property is intended to be used with non-literal values. This property is an inverse property of Is Required By."@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A related resource that is required by the described resource to support its function, delivery, or coherence."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:relation ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 41, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:rights a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Rights"@en ;
+    dcam:rangeIncludes dcterms:RightsStatement ;
+    dcterms:description "Typically, rights information includes a statement about various property rights associated with the resource, including intellectual property rights.  Recommended practice is to refer to a rights statement with a URI.  If this is not possible or feasible, a literal value (name, label, or short text) may be provided."@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "Information about rights held in and over the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 18, ore:Aggregation): used for DDB; mandatory: mandatory in case the data shall be provided for Europeana; repeatable: no; range: dcterms:RightsStatement; value: DDB Rights Statement"@en,
+        "DDB-EDM profile (WebResource row 18, edm:WebResource): used for DDB; mandatory: yes; repeatable: no; range: dcterms:RightsStatement; value: DDB Rights Statement; notes: This term is not EDM compliant"@en .
+
+dcterms:subject a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Subject"@en ;
+    dcterms:description "Recommended practice is to refer to the subject with a URI. If this is not possible or feasible, a literal value that identifies the subject may be provided. Both should preferably refer to a subject in a controlled vocabulary."@en ;
+    dcterms:issued "2008-01-14"^^xsd:date ;
+    rdfs:comment "A topic of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 48, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: yes; value: URI of a conceptual class; notes: to connect an edm:ProvidedCHO with edm:Agents, edm:Places and edm:TimeSpans that are topics of this edm:ProvidedCHO. If the range is edm:TimeSpan there must be at least two dcterms:subject properties - one for the vocnet URI und notation and one for a begin and end timespan"@en .
+
+dcterms:tableOfContents a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Table Of Contents"@en ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "A list of subunits of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dc:description,
+        dcterms:description ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 50, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: literal value"@en .
+
+dcterms:temporal a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Temporal Coverage"@en ;
+    dcam:rangeIncludes dcterms:PeriodOfTime ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "Temporal characteristics of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:coverage ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 51, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+dcterms:title a rdf:Property,
+        owl:AnnotationProperty .
+
+crm:P11_had_participant a owl:ObjectProperty ;
+    rdfs:label "P11 hatte Teilnehmer"@de,
+        "P11 είχε συμμέτοχο"@el,
+        "P11 had participant"@en,
+        "P11 a eu pour actant participant"@fr,
+        "P11 tem participante"@pt,
+        "P11 имeл участника"@ru,
+        "P11 有参与者"@zh ;
+    rdfs:comment """Quantification: many to many (0,n:0,n)
+
+Scope note:
+This property describes the active or passive participation of instances of E39 Actors in an instance of E5 Event. 
+It documents known events in which an instance of E39 Actor has participated during the course of that actor’s life or history. The instances of E53 Place and E52 Time-Span where and when these events happened provide constraints about the presence of the related instances of E39 Actor in the past. Collective actors, i.e. instances of E74 Group, may physically participate in events via their representing instances of E21 Persons only. The participation of multiple actors in an event is most likely an indication of their acquaintance and interaction.
+The property implies that the actor was involved in the event but does not imply any causal relationship. For instance, someone having been portrayed can be said to have participated in the creation of the portrait.
+
+Examples:
+- Napoleon (E21) participated in The Battle of Waterloo (E7). (Dawson, 2018)
+- Maria (E21) participated in Photographing of Maria (E7). (fictitious)
+
+In First Order Logic:
+- P11(x,y) ⇒ E5(x)
+- P11(x,y) ⇒ E39(y) 
+- P11(x,y) ⇒ P12(x,y)
+"""@en ;
+    rdfs:domain crm:E5_Event ;
+    rdfs:range crm:E39_Actor ;
+    rdfs:subPropertyOf crm:P12_occurred_in_the_presence_of ;
+    owl:equivalentProperty crm502:P11_had_participant ;
+    owl:inverseOf crm:P11i_participated_in ;
+    skos:notation "P11"@en ;
+    skos:prefLabel "hatte Teilnehmer"@de,
+        "είχε συμμέτοχο"@el,
+        "had participant"@en,
+        "a eu pour actant participant"@fr,
+        "tem participante"@pt,
+        "имeл участника"@ru,
+        "有参与者"@zh ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 49, edm:Event): used for DDB; mandatory: n/a; repeatable: yes; range: edm:Agent; value: DDB Agent URI or GND URI"@en .
+
+crm:P74_has_current_or_former_residence a owl:ObjectProperty ;
+    rdfs:label "P74 hat derzeitigen oder früheren Sitz"@de,
+        "P74 έχει ή είχε κατοικία"@el,
+        "P74 has current or former residence"@en,
+        "P74 a pour résidence actuelle ou antérieure"@fr,
+        "P74 reside ou residiu em"@pt,
+        "P74 имeeт тeкущee или бывшee мeстожитeльство"@ru,
+        "P74 有当前或曾经居住地"@zh ;
+    rdfs:comment """Quantification: many to many (0,n:0,n)
+
+Scope note:
+This property describes the current or former place of residence (an instance of E53 Place) of an instance of E39 Actor. 
+The residence may be either the place where the actor resides, or a legally registered address of any kind.
+
+Examples:
+- Queen Elizabeth II (E39) has current or former residence Buckingham Palace (E53). (Robinson, 2000)
+
+In First Order Logic:
+- P74(x,y) ⇒ E39(x)
+- P74(x,y) ⇒ E53(y)
+"""@en ;
+    rdfs:domain crm:E39_Actor ;
+    rdfs:range crm:E53_Place ;
+    owl:equivalentProperty crm502:P74_has_current_or_former_residence ;
+    owl:inverseOf crm:P74i_is_current_or_former_residence_of ;
+    skos:notation "P74"@en ;
+    skos:prefLabel "hat derzeitigen oder früheren Sitz"@de,
+        "έχει ή είχε κατοικία"@el,
+        "has current or former residence"@en,
+        "a pour résidence actuelle ou antérieure"@fr,
+        "reside ou residiu em"@pt,
+        "имeeт тeкущee или бывшee мeстожитeльство"@ru,
+        "有当前或曾经居住地"@zh ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 15, edm:Agent): used for DDB; mandatory: no; repeatable: yes; range: edm:Place; value: GND URI; notes: in DDB used to describe the relation between a data provider and the federal state or states he is located."@en .
+
+ddb: a owl:Ontology ;
+    dcterms:source "CIDOC CRM 7.1.3, http://www.cidoc-crm.org/cidoc-crm/"@en,
+        "DCMI Metadata Terms, 2020-01-20, http://purl.org/dc/elements/1.1/ and http://purl.org/dc/terms/"@en,
+        "Europeana Data Model (EDM) vocabulary 5.2.4, http://www.europeana.eu/schemas/edm/"@en,
+        "Ruehle, S.: Documentation of EDM Classes and Properties Used in DDB, v1.1, 2021-01-14 (DokuDDBEDM.xlsx, unpublished)"@en ;
+    dcterms:title "DDB-EDM v1.0"@en ;
+    rdfs:comment "Dropped from the source: dcterms:alternative rdfs:subPropertyOf dcterms:title (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:conformsTo rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:created rdfs:subPropertyOf dc:date (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:extent rdfs:subPropertyOf dc:format (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:hasFormat rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:hasPart rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:hasVersion rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isFormatOf rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isPartOf rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isReferencedBy rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isReplacedBy rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isRequiredBy rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:isVersionOf rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:issued rdfs:subPropertyOf dc:date (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:medium rdfs:subPropertyOf dc:format (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:references rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:replaces rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:requires rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:rights rdfs:subPropertyOf dc:rights (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:spatial rdfs:subPropertyOf dc:coverage (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:subject rdfs:subPropertyOf dc:subject (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: dcterms:temporal rdfs:subPropertyOf dc:coverage (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:aggregatedCHO rdfs:subPropertyOf dc:subject (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:begin rdfs:subPropertyOf edm:isRelatedTo (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:end rdfs:subPropertyOf edm:isRelatedTo (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:happenedAt rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:hasMet rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:isNextInSequence rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:occurredAt rdfs:subPropertyOf dc:relation (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en,
+        "Dropped from the source: edm:type rdfs:subPropertyOf dc:type (the kinds differ after one kind per property was kept; Ann, 2026-12-14)"@en ;
+    owl:versionIRI <http://www.deutsche-digitale-bibliothek.de/edm/1.0/> ;
+    owl:versionInfo "1.0" .
+
+ddb:aggregationEntity a owl:DatatypeProperty ;
+    rdfs:label "aggregationEntity"@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 57, edm:ProvidedCHO): used for DDB; mandatory: if an edm:ProvidedCHO describes a level in a hierarchy; repeatable: no; value: false or true; notes: Used for the difference between hierarchical levels with bibliographic description and levels without bibliographic description. If the resource in the hierarchical level is no DDB-Item (there are no detailed bibliographic metadata describing of this resource, e.g. issue) ddb:aggregationEntity is used with the value true, if the resource is a DDB-Item (there is a detailed bibliographic describing of this resource) the value is false."@en .
+
+ddb:aggregator a owl:ObjectProperty ;
+    rdfs:label "aggregator"@en ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 19, ore:Aggregation): used for DDB; mandatory: used for an aggregator who provides data to the DDB; repeatable: yes; range: edm:Agent; value: DDB Aggregator URI"@en .
+
+ddb:hierarchyPosition a owl:DatatypeProperty ;
+    rdfs:label "hierarchyPosition"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 57, edm:PhysicalThing): used for DDB; mandatory: yes; repeatable: no; range: rdfs:Literal; value: DDB internal indicator; notes: to describe the order of edm:ProvidedCHOs and/or edm:PhysicalThings on the hierarchical levels (e.g. volume 1 will be shown on top, volume 2 below volume 1, volume 3  below volume 2, etc.)"@en,
+        "DDB-EDM profile (ProvidedCHO row 56, edm:ProvidedCHO): used for DDB; mandatory: if an edm:ProvidedCHO describes a level in a hierarchy; repeatable: no; range: rdfs:Literal; value: DDB internal indicator; notes: to describe the order of edm:ProvidedCHOs or edm:PhysicalThings in a hierarchy"@en .
+
+ddb:hierarchyType a owl:DatatypeProperty ;
+    rdfs:label "hierarchyType"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 56, edm:PhysicalThing): used for DDB; mandatory: yes; repeatable: no; range: rdfs:Literal; value: Notation of DDB Hierarchy Types; notes: to describe the object type of an edm:PhysicalThing as part of a hierarchy (e.g. issue, part, section)"@en,
+        "DDB-EDM profile (ProvidedCHO row 55, edm:ProvidedCHO): used for DDB; mandatory: if an edm:ProvidedCHO describes a level in a hierarchy; repeatable: no; range: rdfs:Literal; value: Notation of DDB Hierarchy Types; notes: to describe the object type of an edm:ProvidedCHO as part of a hierarchy (e.g. illustration, article, volume, periodical)"@en .
+
+edm:PhysicalThing a owl:Class ;
+    rdfs:label "edm:PhysicalThing"@en ;
+    rdfs:subClassOf edm:NonInformationResource .
+
+edm:begin a owl:DatatypeProperty ;
+    rdfs:label "edm:begin"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( edm:Agent edm:TimeSpan ) ] ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 11, edm:Agent): used for DDB; mandatory: no; repeatable: no; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 32, edm:TimeSpan): used for DDB; mandatory: an edm:TimeSpan must have either a skos:notation or edm:begin and edm:end; repeatable: no; range: rdfs:Literal; value: ISO 8601"@en .
+
+edm:currentLocation a owl:ObjectProperty ;
+    rdfs:label "edm:currentLocation"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( edm:ProvidedCHO [ a owl:Class ;
+                        owl:intersectionOf ( ore:Proxy [ a owl:Restriction ;
+                                    owl:onProperty ore:proxyFor ;
+                                    owl:someValuesFrom edm:ProvidedCHO ] ) ] ) ] ;
+    rdfs:range edm:Place ;
+    rdfs:subPropertyOf dcterms:spatial ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 25, edm:ProvidedCHO): used for Europeana and DDB; mandatory: no; repeatable: no; range: edm:Place; value: Place URI; notes: to describe the place where the edm:ProvidedCHO is located"@en .
+
+edm:dataProvider a owl:ObjectProperty ;
+    rdfs:label "edm:dataProvider"@en ;
+    rdfs:domain ore:Aggregation ;
+    rdfs:range edm:Agent ;
+    rdfs:subPropertyOf dcterms:provenance ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 10, ore:Aggregation): used for DDB; mandatory: yes; repeatable: yes; range: edm:Agent; value: for DDB used with DDB Provider URI"@en,
+        "DDB-EDM profile (Aggregation row 9, ore:Aggregation): used for Europeana; mandatory: yes; repeatable: yes; range: rdfs:Literal; value: for Europeana used with literal value"@en .
+
+edm:end a owl:DatatypeProperty ;
+    rdfs:label "edm:end"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( edm:Agent edm:TimeSpan ) ] ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 12, edm:Agent): used for DDB; mandatory: no; repeatable: no; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 33, edm:TimeSpan): used for DDB; mandatory: n/a; repeatable: no; range: rdfs:Literal; value: ISO 8601"@en .
+
+edm:hasMet a owl:ObjectProperty ;
+    rdfs:label "edm:hasMet"@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 43, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: yes; range: edm:Event; value: must be used with non-literal value; notes: to connect an edm:ProvidedCHO with edm:Agents, edm:Places and edm:TimeSpans of the life cycle of this edm:ProvidedCHO"@en .
+
+edm:hasType a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( edm:ProvidedCHO [ a owl:Class ;
+                        owl:intersectionOf ( ore:Proxy [ a owl:Restriction ;
+                                    owl:onProperty ore:proxyFor ;
+                                    owl:someValuesFrom edm:ProvidedCHO ] ) ] ) ] ;
+    rdfs:range edm:NonInformationResource ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 46, edm:Event): used for DDB; mandatory: yes, every edm:Event must be specified using a LIDO eventType URI (see http://terminology.lido-schema.org/eventType); repeatable: no; range: skos:Concept; value: LIDO eventType URI"@en,
+        "DDB-EDM profile (ProvidedCHO row 54, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: yes; range: skos:Concept; notes: to describe the genre or nature of the edm:ProvidedCHO"@en .
+
+edm:intermediateProvider a owl:DatatypeProperty ;
+    rdfs:label "intermediateProvider"@en ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 11, ore:Aggregation): used for Europeana; mandatory: no; repeatable: yes; range: rdfs:Literal; value: for Europeana used with literal value"@en .
+
+edm:isNextInSequence a owl:ObjectProperty ;
+    rdfs:label "Is Next In Sequence Of"@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 42, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: no; value: non-literal value"@en,
+        "DDB-EDM profile (WebResource row 14, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: no; value: non-literal value"@en .
+
+edm:isRelatedTo a owl:ObjectProperty .
+
+edm:isShownAt a owl:ObjectProperty ;
+    rdfs:label "edm:isShownAt"@en ;
+    rdfs:range edm:WebResource ;
+    rdfs:subPropertyOf edm:hasView ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 14, ore:Aggregation): used for Europeana; mandatory: Either edm:isShownAt or edm:isShownBy is mandatory; repeatable: no; range: edm:WebResource; value: webresource URI"@en .
+
+edm:isShownBy a owl:ObjectProperty ;
+    rdfs:label "edm:isShownBy"@en ;
+    rdfs:range edm:WebResource ;
+    rdfs:subPropertyOf edm:hasView ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 13, ore:Aggregation): used for Europeana; mandatory: Either edm:isShownAt or edm:isShownBy is mandatory; repeatable: no; range: edm:WebResource; value: webresource URI"@en .
+
+edm:object a owl:ObjectProperty ;
+    rdfs:label "Object"@en ;
+    rdfs:range edm:WebResource ;
+    rdfs:subPropertyOf edm:hasView ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 15, ore:Aggregation): used for Europeana; mandatory: no; repeatable: no; range: edm:WebResource; value: Thumbnail URI"@en .
+
+edm:occurredAt a owl:ObjectProperty ;
+    rdfs:label "edm:occurredAt"@en ;
+    rdfs:domain edm:Event ;
+    rdfs:range edm:TimeSpan ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 47, edm:Event): used for DDB; mandatory: an edm:Event must have at least an edm:occurredAt or an edm:happenedAt or a crm:P11_had_participant; repeatable: yes; range: edm:TimeSpan; value: TimeSpan URI; notes: if edm:occuredAt is used, there must be at least two edm:occuredAt properties - one for the vocnet URI und notation and one for the begin and end timespan"@en .
+
+edm:provider a owl:ObjectProperty ;
+    rdfs:label "edm:provider"@en ;
+    rdfs:range edm:Agent ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 16, ore:Aggregation): used for Europeana; mandatory: yes; repeatable: no; value: Deutsche Digitale Bibliothek"@en .
+
+edm:rights a owl:ObjectProperty ;
+    rdfs:label "edm:rights"@en ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 17, ore:Aggregation): used for Europeana; mandatory: yes; repeatable: no; value: EDM Rights Statements see: http://pro.europeana.eu/web/guest/available-rights-statements"@en,
+        "DDB-EDM profile (WebResource row 16, edm:WebResource): used for Europeana; mandatory: yes; repeatable: no; value: EDM Rights Statements see: http://pro.europeana.eu/page/available-rights-statements"@en .
+
+edm:type a owl:DatatypeProperty ;
+    rdfs:label "Europeana Type"@en ;
+    rdfs:range [ a rdfs:Datatype ;
+            owl:oneOf [ a rdf:List ;
+                    rdf:first "3D" ;
+                    rdf:rest [ a rdf:List ;
+                            rdf:first "IMAGE" ;
+                            rdf:rest [ a rdf:List ;
+                                    rdf:first "SOUND" ;
+                                    rdf:rest [ a rdf:List ;
+                                            rdf:first "TEXT" ;
+                                            rdf:rest [ a rdf:List ;
+                                                    rdf:first "VIDEO" ;
+                                                    rdf:rest () ] ] ] ] ] ] ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 53, edm:ProvidedCHO): used for Europeana; mandatory: yes; repeatable: no; value: literal value – one of the Europeana Types (TEXT, VIDEO, SOUND, IMAGE, 3D)"@en .
+
+rdf:type a owl:ObjectProperty ;
+    rdfs:label "type"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 14, edm:Agent): used for DDB; mandatory: no; repeatable: yes; range: skos:Concept; value: concept URI; notes: in DDB used to describe the relation between a coporate body and the sector it belongs to"@en .
+
+rdf:value a owl:DatatypeProperty ;
+    rdfs:label "value"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 61, dcterms:ProvenanceStatement): used for DDB; mandatory: yes, a dcterms:ProvenanceStatement must have at least one rdf:value; repeatable: yes; range: rdfs:Literal; notes: in DDB used to describe the owners of an object"@en,
+        "DDB-EDM profile (ConceptualClasses row 66, dcterms:LinguisticSystem): used for DDB; mandatory: yes, a dcterms:LinguisticSystem must have at least one rdf:value; repeatable: yes; range: rdfs:Literal; value: Language Code ISO 639-2 or ISO 639-1"@en .
+
+wgs84_pos:lat a owl:DatatypeProperty ;
+    rdfs:label "lat"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 19, edm:Place): used for DDB; mandatory: mandatory if wgs84_pos:long exists; repeatable: no; range: rdfs:Literal"@en .
+
+wgs84_pos:long a owl:DatatypeProperty ;
+    rdfs:label "long"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 20, edm:Place): used for DDB; mandatory: mandatory if wgs84_pos:lat exists; repeatable: no; range: rdfs:Literal"@en .
+
+skos:Concept a owl:Class ;
+    rdfs:subClassOf edm:NonInformationResource .
+
+skos:altLabel a owl:AnnotationProperty ;
+    rdfs:label "altLabel"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 22, edm:Place): used for DDB; mandatory: no; repeatable: yes"@en,
+        "DDB-EDM profile (ConceptualClasses row 30, edm:TimeSpan): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 40, skos:Concept): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 9, edm:Agent): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en .
+
+skos:broader a owl:ObjectProperty ;
+    rdfs:label "broader"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 41, skos:Concept): used for DDB; mandatory: no; repeatable: yes; range: skos:Concept; value: Concept URI"@en .
+
+skos:notation a owl:DatatypeProperty ;
+    rdfs:label "notation"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 34, edm:TimeSpan): used for DDB; mandatory: n/a; repeatable: no; range: rdfs:Literal; value: time span notation"@en,
+        "DDB-EDM profile (ConceptualClasses row 39, skos:Concept): used for DDB; mandatory: n/a; repeatable: no; range: rdfs:Literal; value: concept notation"@en .
+
+skos:note a owl:AnnotationProperty ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 10, edm:Agent): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 23, edm:Place): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 31, edm:TimeSpan): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 42, skos:Concept): used for DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en .
+
+skos:prefLabel a owl:DatatypeProperty ;
+    rdfs:label "prefLabel"@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 21, edm:Place): used for DDB; mandatory: yes, an edm:Place must have at least one skos:prefLabel; repeatable: max 1 per lang tag; range: rdfs:Literal; value: place name"@en,
+        "DDB-EDM profile (ConceptualClasses row 29, edm:TimeSpan): used for DDB; mandatory: no; repeatable: max 1 per lang tag; range: rdfs:Literal"@en,
+        "DDB-EDM profile (ConceptualClasses row 38, skos:Concept): used for DDB; mandatory: a skos:Concept must have at least one skos:prefLabel or one skos:notation; repeatable: max 1 per lang tag; range: rdfs:Literal; value: concept name"@en,
+        "DDB-EDM profile (ConceptualClasses row 8, edm:Agent): used for DDB; mandatory: yes, an edm:Agent must have at least one skos:prefLabel; repeatable: max 1 per lang tag; range: rdfs:Literal"@en .
+
+dc:description a rdf:Property,
+        owl:AnnotationProperty ;
+    rdfs:label "Description"@en ;
+    dcterms:description "Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "An account of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 46, edm:ProvidedCHO): used for Europeana; mandatory: Either dc:title or dc:description must be provided; repeatable: yes; value: may be used with literal or non-literal values"@en,
+        "DDB-EDM profile (WebResource row 11, edm:WebResource): used for Europeana and DDB; mandatory: no; repeatable: yes; range: rdfs:Literal"@en .
+
+dc:language a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Language"@en ;
+    dcterms:description "Recommended practice is to use either a non-literal value representing a language from a controlled vocabulary such as ISO 639-2 or ISO 639-3, or a literal value consisting of an IETF Best Current Practice 47 [[IETF-BCP47](https://tools.ietf.org/html/bcp47)] language tag."@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "A language of the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/language) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 23, edm:ProvidedCHO): used for Europeana; mandatory: mandatory in case that edm:type = TEXT; repeatable: yes; value: literal value"@en .
+
+dc:title a rdf:Property,
+        owl:DatatypeProperty ;
+    rdfs:label "Title"@en ;
+    dcterms:issued "1999-07-02"^^xsd:date ;
+    rdfs:comment "A name given to the resource."@en ;
+    rdfs:isDefinedBy dc: ;
+    skos:note "A [second property](/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/title) with the same name as this property has been declared in the [dcterms: namespace](http://purl.org/dc/terms/).  See the Introduction to the document [DCMI Metadata Terms](/specifications/dublin-core/dcmi-terms/) for an explanation."@en ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 54, edm:PhysicalThing): used for DDB; mandatory: no; repeatable: no; range: rdfs:Literal; value: Label of the PhysicalThing"@en,
+        "DDB-EDM profile (ProvidedCHO row 19, edm:ProvidedCHO): used for Europeana and DDB; mandatory: Either dc:title or dc:description must be provided; repeatable: yes; value: literal value"@en .
+
+dcterms:description a rdf:Property,
+        owl:AnnotationProperty .
+
+dcterms:provenance a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Provenance"@en ;
+    dcam:rangeIncludes dcterms:ProvenanceStatement ;
+    dcterms:description "The statement may include a description of any changes successive custodians made to the resource."@en ;
+    dcterms:issued "2004-09-20"^^xsd:date ;
+    rdfs:comment "A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 21, edm:ProvidedCHO): used for Europeana; mandatory: no; repeatable: yes; value: used with literal values for Europeana"@en,
+        "DDB-EDM profile (ProvidedCHO row 22, edm:ProvidedCHO): used for DDB; mandatory: no; repeatable: yes; range: dcterms:ProvenanceStatement; value: used with non-literal value for DDB; notes: to describe the owner of an edm:ProvidedCHO"@en .
+
+dcterms:spatial a rdf:Property,
+        owl:ObjectProperty ;
+    rdfs:label "Spatial Coverage"@en ;
+    dcam:rangeIncludes dcterms:Location ;
+    dcterms:issued "2000-07-11"^^xsd:date ;
+    rdfs:comment "Spatial characteristics of the resource."@en ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:subPropertyOf dcterms:coverage ;
+    skos:scopeNote "DDB-EDM profile (ProvidedCHO row 49, edm:ProvidedCHO): used for Europeana; mandatory: one of dc:coverage or dc:subject or dc:type or dcterms:spatial must be provided; repeatable: yes; value: may be used with literal or non-literal values"@en .
+
+crm:E53_Place a owl:Class .
+
+crm:E5_Event a owl:Class .
+
+crm:P11i_participated_in a owl:ObjectProperty .
+
+crm:P129_is_about a owl:ObjectProperty .
+
+crm:P12_occurred_in_the_presence_of a owl:ObjectProperty .
+
+crm:P74i_is_current_or_former_residence_of a owl:ObjectProperty .
+
+crm502:P11_had_participant a owl:ObjectProperty .
+
+crm502:P74_has_current_or_former_residence a owl:ObjectProperty .
+
+edm:InformationResource a owl:Class .
+
+edm:aggregatedCHO a owl:ObjectProperty ;
+    rdfs:label "edm:aggregatedCHO"@en ;
+    rdfs:domain ore:Aggregation ;
+    rdfs:range edm:ProvidedCHO ;
+    rdfs:subPropertyOf crm:P129_is_about,
+        ore:aggregates ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 8, ore:Aggregation): used for DDB and Europeana; mandatory: yes; repeatable: no; range: edm:ProvidedCHO; value: URI of provided CHO"@en .
+
+edm:happenedAt a owl:ObjectProperty ;
+    rdfs:label "edm:happenedAt"@en ;
+    rdfs:domain edm:Event ;
+    rdfs:range edm:Place ;
+    skos:scopeNote "DDB-EDM profile (ConceptualClasses row 48, edm:Event): used for DDB; mandatory: n/a; repeatable: yes; range: edm:Place; value: DDB Place URI"@en .
+
+<http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#space-region> a owl:Class .
+
+<http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#time-interval> a owl:Class .
+
+dcterms:coverage a rdf:Property,
+        owl:ObjectProperty .
+
+dcterms:date a rdf:Property,
+        owl:DatatypeProperty .
+
+dcterms:format a rdf:Property,
+        owl:ObjectProperty .
+
+crm:E39_Actor a owl:Class .
+
+edm:Event a owl:Class ;
+    rdfs:label "edm:Event"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty edm:happenedAt ],
+        edm:NonInformationResource ;
+    skos:example "the 2nd World War"@en,
+        "the act of painting Mona Lisa"@en,
+        "the change of custody of Mona Lisa"@en ;
+    skos:note "Events are identified either by the content provider or by Europeana enrichment at ingestion time"@en ;
+    skos:scopeNote "Rationale:This class is a domain of edm:happenedAt and the domain of edm:occurredAt"@en .
+
+edm:Place a owl:Class ;
+    rdfs:label "edm:Place"@en ;
+    rdfs:subClassOf edm:NonInformationResource ;
+    owl:equivalentClass <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#space-region> .
+
+ore:aggregates a owl:ObjectProperty .
+
+edm:TimeSpan a owl:Class ;
+    rdfs:label "edm:TimeSpan"@en ;
+    rdfs:subClassOf dcterms:PeriodOfTime,
+        edm:NonInformationResource ;
+    owl:equivalentClass <http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#time-interval> .
+
+edm:hasView a owl:ObjectProperty ;
+    rdfs:label "edm:hasView"@en ;
+    rdfs:domain ore:Aggregation ;
+    rdfs:range edm:WebResource ;
+    rdfs:subPropertyOf ore:aggregates ;
+    skos:scopeNote "DDB-EDM profile (Aggregation row 12, ore:Aggregation): used for Europeana; mandatory: no – only used if edm:isShownAt or edm:isShownBy already used; repeatable: yes; range: edm:WebResource; value: webresource URI"@en .
+
+ore:Aggregation a owl:Class .
+
+edm:Agent a owl:Class ;
+    rdfs:label "edm:Agent"@en ;
+    rdfs:subClassOf edm:NonInformationResource ;
+    skos:example "Leonardo da Vinci, the British Museum, W3C" ;
+    skos:scopeNote "Rationale: This class is a domain of edm:wasPresentAt" .
+
+edm:WebResource a owl:Class ;
+    rdfs:label "edm:WebResource"@en ;
+    rdfs:subClassOf edm:InformationResource .
+
+edm:ProvidedCHO a owl:Class ;
+    rdfs:label "edm:ProvidedCHO"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onProperty [ owl:inverseOf edm:aggregatedCHO ] ] ;
+    skos:example "Mona Lisa, Winged Victory of Samothrace"@en ;
+    skos:note "This class has been mostly motivated by the need to assign a type to the “central node” in the EDM pattern, during the ingestion process, related to the XML expression of EDM at that stage. It was especially intended to fit the cases where edm:PhysicalThing  cannot be used as the type of the resource standing for the real-world object (independently of any specific data contributor perspective)."@en ;
+    skos:scopeNote "Rationale: This class is the range of edm:aggregatedCHO. A resource of type ProvidedCHO can be the subject of statements using edm:isRelatedTo or any more specific property."@en .
+
+edm:NonInformationResource a owl:Class .
+
+dcterms:relation a rdf:Property,
+        owl:ObjectProperty .
+

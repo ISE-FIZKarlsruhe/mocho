@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:rdakit="http://metadataregistry.org/uri/profile/rdakit/" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualPolicy">
+        <dc:title xml:lang="en">RDA Collection Accrual Policy</dc:title>
+        <dc:description xml:lang="en">Concepts for a policy for selecting items that are added to a manifestation of a collection work.</dc:description>
+        <vann:preferredNamespacePrefix>rdacap</vann:preferredNamespacePrefix>
+        <dc:rights xml:lang="en">Copyright © 2021 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-11-09</dc:issued>
+        
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">RDA:n kokoelman kartuttamisen linja</dc:title>
+        <dc:description xml:lang="fi">Kokoelmateoksen manifestaatioon lisättävien kappaleiden valitsemisen linja.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2021 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">RDA收藏增加政策</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于被增加到一种收藏作品的一种载体表现中去的单件的选择政策的概念。</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Politique d’enrichissement d’une collection de ressources RDA</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant une politique de sélection des items ajoutés à une manifestation d’une œuvre de collection de ressources.</dc:description>
+        <dc:rights xml:lang="fr">Copyright © 2021 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">RDA Koleksiyon Tahakkuk Politikası</dc:title>
+        <dc:description xml:lang="tr">Bir koleksiyon eserinin gösterimine eklenen öğelerin seçilmesine dair bir politikaya yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Política de Acumulación de Colección RDA</dc:title>
+        <dc:description xml:lang="es">Los conceptos para una política para seleccionar ítems que son añadidos a una manifestación de una obra de colección.</dc:description>
+        <dc:rights xml:lang="es">Derechos Reservados © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    </skos:ConceptScheme>
+    
+  <!-- Concept: closed  -->
+<skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualPolicy/1001">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualPolicy"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">closed</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">closed</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual policy that does not add items to a collection.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1001</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual policy that does not add items to a collection.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen linja, jossa ei lisätä kappaleita kokoelmaan.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">suljettu</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">suljettu</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen linja, jossa ei lisätä kappaleita kokoelmaan.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">关闭性</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">关闭性</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">不增加单件到一种收藏中去的一个收藏增加政策</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">不增加单件到一种收藏中去的一个收藏增加政策</skos:definition>
+        <skos:prefLabel xml:lang="ca">tancat</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">tancat</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Política d’acumulació de col·leció de recursos que no afegeix ítems a una col·lecció.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Política d’acumulació de col·leció de recursos que no afegeix ítems a una col·lecció.</skos:definition>
+        <skos:prefLabel xml:lang="fr">fermée</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">fermée</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ne pas ajouter d’items à une collection de ressources.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ne pas ajouter d’items à une collection de ressources.</skos:definition>
+        <skos:prefLabel xml:lang="tr">kapalı</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">kapalı</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Kopyaları bir koleksiyona eklemeyen bir koleksiyon tahakkuk politikası.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Kopyaları bir koleksiyona eklemeyen bir koleksiyon tahakkuk politikası.</skos:definition>
+        <skos:prefLabel xml:lang="es">cerrada</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">cerrada</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Una política de acumulación de colección que no añade ítems a una colección.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Una política de acumulación de colección que no añade ítems a una colección.</skos:definition>
+        <skos:prefLabel xml:lang="nl">gesloten</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">gesloten</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanschafbeleid dat geen items toevoegt aan een collectie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Concept: passive  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualPolicy/1002">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualPolicy"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">passive</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">passive</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual policy that adds items to a collection when the items are in scope for the collection but have been acquired for other reasons.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1002</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual policy that adds items to a collection when the items are in scope for the collection but have been acquired for other reasons.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen linja, jossa lisätään kappaleita kokoelmaan, kun kappaleet kuuluvat kokoelman soveltamisalaan mutta on hankittu muista syistä.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">passiivinen</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">passiivinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen linja, jossa lisätään kappaleita kokoelmaan, kun kappaleet kuuluvat kokoelman soveltamisalaan mutta on hankittu muista syistä.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">被动性</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">被动性</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">单件在收藏范围中但因其他原因被获取的将单件增加到一种收藏中去的一个收藏增加政策</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">单件在收藏范围中但因其他原因被获取的将单件增加到一种收藏中去的一个收藏增加政策</skos:definition>
+        <skos:prefLabel xml:lang="ca">passiu</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">passiu</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Política d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció de recursos quan els ítems estan a l’abast de la col·lecció de recursos però han estat adquirits per altres raons.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Política d’acumulació de col·leció de recursos que afegeix ítems a una col·lecció de recursos quan els ítems estan a l’abast de la col·lecció de recursos però han estat adquirits per altres raons.</skos:definition>
+        <skos:prefLabel xml:lang="fr">passive</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">passive</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources lorsque les items sont dans le périmètre de la collection mais qu’ils ont été acquis pour d’autres raisons.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une collection de ressources lorsque les items sont dans le périmètre de la collection mais qu’ils ont été acquis pour d’autres raisons.</skos:definition>
+        <skos:prefLabel xml:lang="tr">pasif</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">pasif</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Koleksiyon kapsamına giren ancak başka nedenlerle edinilmiş olan kopyaları koleksiyona ekleyen bir koleksiyon tahakkuk politikası.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Koleksiyon kapsamına giren ancak başka nedenlerle edinilmiş olan kopyaları koleksiyona ekleyen bir koleksiyon tahakkuk politikası.</skos:definition>
+        <skos:prefLabel xml:lang="es">pasiva</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">pasiva</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Una política de acumulación de colección que añade ítems a una colección cuando los ítems están dentro del alcance de la colección pero han sido adquiridos por otras razones.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Una política de acumulación de colección que añade ítems a una colección cuando los ítems están dentro del alcance de la colección pero han sido adquiridos por otras razones.</skos:definition>
+        <skos:prefLabel xml:lang="nl">passief</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">passief</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanschafbeleid dat items toevoegt aan een collectie wanneer de items in scope zijn voor de collectie maar verworven zijn om andere redenen.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Concept: active  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualPolicy/1003">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualPolicy"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">active</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">active</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual policy that seeks, acquires, and adds items to a collection.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1003</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual policy that seeks, acquires, and adds items to a collection.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen linja, jossa etsitään, hankitaan ja lisätään kappaleita kokoelmaan.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">aktiivinen</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">aktiivinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen linja, jossa etsitään, hankitaan ja lisätään kappaleita kokoelmaan.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">主动性</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">主动性</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">寻找、获取并增加单件到一种收藏中去的一个收藏增加政策</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">寻找、获取并增加单件到一种收藏中去的一个收藏增加政策</skos:definition>
+        <skos:prefLabel xml:lang="ca">actiu</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">actiu</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Política d’acumulació de col·leció de recursos que cerca, adquireix i afegeix ítems a una col·lecció de recursos.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Política d’acumulació de col·leció de recursos que cerca, adquireix i afegeix ítems a una col·lecció de recursos.</skos:definition>
+        <skos:prefLabel xml:lang="fr">active</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">active</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à rechercher, acquérir et ajouter des items à une collection de ressources.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à rechercher, acquérir et ajouter des items à une collection de ressources.</skos:definition>
+        <skos:prefLabel xml:lang="tr">aktif</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">aktif</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Kopyaları arayan, edinen ve koleksiyona ekleyen bir koleksiyon tahakkuk politikası.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Kopyaları arayan, edinen ve koleksiyona ekleyen bir koleksiyon tahakkuk politikası.</skos:definition>
+        <skos:prefLabel xml:lang="es">activa</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">activa</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Una política de acumulación de colección que busca, adquiere y añade ítems a una colección.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Una política de acumulación de colección que busca, adquiere y añade ítems a una colección.</skos:definition>
+        <skos:prefLabel xml:lang="nl">actief</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">actief</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanschafbeleid dat items zoekt, verwerft, en toevoegt aan een collectie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Concept: selective  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/RDACollectionAccrualPolicy/1004">
+        <skos:inScheme rdf:resource="http://rdaregistry.info/termList/RDACollectionAccrualPolicy"/>
+        <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+        <skos:prefLabel xml:lang="en">selective</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="en">selective</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="en">A collection accrual policy that adds items to one or more subcollections of a collection.</rdakit:toolkitDefinition>
+        
+
+        <skos:notation>1004</skos:notation>
+    <skos:definition xml:lang="en">A collection accrual policy that adds items to one or more subcollections of a collection.</skos:definition>
+        <rdakit:toolkitDefinition xml:lang="fi">Kokoelman kartuttamisen linja, jossa lisätään kappaleita kokoelman yhteen tai useampaan alakokoelmaan.</rdakit:toolkitDefinition>
+        <rdakit:toolkitLabel xml:lang="fi">valikoiva</rdakit:toolkitLabel>
+        <skos:prefLabel xml:lang="fi">valikoiva</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kokoelman kartuttamisen linja, jossa lisätään kappaleita kokoelman yhteen tai useampaan alakokoelmaan.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">选择性</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="zh-Hans-CN">选择性</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="zh-Hans-CN">增加单件到一种收藏的一种或多种分收藏中去的一个收藏增加政策</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="zh-Hans-CN">增加单件到一种收藏的一种或多种分收藏中去的一个收藏增加政策</skos:definition>
+        <skos:prefLabel xml:lang="ca">selectiu</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="ca">selectiu</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="ca">Política d’acumulació de col·leció de recursos que afegeix ítems a una o més subcol·leccions de recursos d’una col·lecció.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="ca">Política d’acumulació de col·leció de recursos que afegeix ítems a una o més subcol·leccions de recursos d’una col·lecció.</skos:definition>
+        <skos:prefLabel xml:lang="fr">sélective</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="fr">sélective</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une ou plusieurs sous-collections de ressources d’une collection de ressources.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="fr">Politique d’enrichissement d’une collection de ressources qui consiste à ajouter des items à une ou plusieurs sous-collections de ressources d’une collection de ressources.</skos:definition>
+        <skos:prefLabel xml:lang="tr">seçmeli̇</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="tr">seçmeli̇</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="tr">Bir koleksiyonun bir veya daha fazla alt koleksiyonuna kopya ekleyen bir koleksiyon tahakkuk politikası.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="tr">Bir koleksiyonun bir veya daha fazla alt koleksiyonuna kopya ekleyen bir koleksiyon tahakkuk politikası.</skos:definition>
+        <skos:prefLabel xml:lang="es">selectiva</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="es">selectiva</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="es">Una política de acumulación de colección que añade ítems a una o más subcolecciones de una colección.</rdakit:toolkitDefinition>
+        <skos:definition xml:lang="es">Una política de acumulación de colección que añade ítems a una o más subcolecciones de una colección.</skos:definition>
+        <skos:prefLabel xml:lang="nl">selectief</skos:prefLabel>
+        <rdakit:toolkitLabel xml:lang="nl">selectief</rdakit:toolkitLabel>
+        <rdakit:toolkitDefinition xml:lang="nl">Een collectie-aanschafbeleid dat items toevoegt aan een of meerdere subcollecties van een collectie.</rdakit:toolkitDefinition>
+    </skos:Concept>
+    <!-- Status properties used in this document  -->
+        <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+            <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+        </skos:Concept>
+</rdf:RDF>

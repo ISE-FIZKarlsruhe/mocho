@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Extension Termination -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofet">
+        <dc:title xml:lang="en">ROF Extension Termination</dc:title>
+    <dc:description xml:lang="en">Concepts for an expectation as to the period of extension of the content of the resource after initial release.</dc:description>
+        <vann:preferredNamespacePrefix>rofet</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin laajentumisen päättyminen</dc:title>
+        <dc:description xml:lang="fi">Käsitteet ennusteelle aineiston sisällön laajentumisen ajanjaksosta alkuperäisen julkaisemisen jälkeen.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">إنهاء التوسع فيالإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم للتوقع تتعلق بفترة التوسع في محتوى المصدر بعد الإصدار الأولي.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Erweiterungsabschlüsse</dc:title>
+        <dc:description xml:lang="de">Begriffe für eine Einschätzung über die Dauer der Erweiterung des Inhalts der Ressource nach der Erstveröffentlichung.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF扩充终止</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">关于资源初次发布后其内容扩充时期的预期的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Fin de l’extension CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant une attente quant à la période d’extension du contenu de la ressource après sa mise à disposition initiale.</dc:description>
+        <dc:title xml:lang="hu">ROF-közlés megszüntetése</dc:title>
+        <dc:description xml:lang="hu">A forrás tartalmának az első közzétételt követő közlési időszakára vonatkozó elvárások fogalmai.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Uzatma Sonlandırma</dc:title>
+        <dc:description xml:lang="tr">Bir kaynağın içeriğinin ilk yayımdan sonra genişleme süresiyle ilgili beklentilere yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Terminación de extensión ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos para una expectativa en cuanto al período de extensión del contenido del recurso después de la publicación inicial.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: determinate  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofet/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofet"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6936"/>
+      <skos:prefLabel xml:lang="en">determinate</skos:prefLabel>
+      <skos:definition xml:lang="en">The period of extension of the content has a predetermined end.</skos:definition>
+    <skos:definition xml:lang="nl">De periode van uitbreiding van de content heeft een vooraf bepaald einde.</skos:definition>
+        <skos:prefLabel xml:lang="nl">eindig</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">määrätty</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisällön laajentamisen kauden loppu on etukäteen määrätty.</skos:definition>
+    <skos:prefLabel xml:lang="ar">محددة</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">bestimmt</skos:prefLabel>
+        <skos:definition xml:lang="de">Der Zeitraum zur Erweiterung des Inhalts hat ein vorher festgelegtes Ende.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">确定</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">内容扩充的周期有预先确定的结束。</skos:definition>
+        <skos:prefLabel xml:lang="fr">déterminée</skos:prefLabel>
+        <skos:definition xml:lang="fr">La période d’extension du contenu comporte une fin prédéterminée.</skos:definition>
+        <skos:prefLabel xml:lang="hu">tervezett</skos:prefLabel>
+        <skos:definition xml:lang="hu">Előre tervezett a tartalom közlési időszakának a vége.</skos:definition>
+        <skos:prefLabel xml:lang="tr">belirli</skos:prefLabel>
+        <skos:definition xml:lang="tr">İçeriğin uzatılma süresinin önceden belirlenmiş bir sonu vardır.</skos:definition>
+        <skos:prefLabel xml:lang="es">determinado</skos:prefLabel>
+        <skos:definition xml:lang="es">El plazo de prórroga del contenido tiene un final predeterminado.</skos:definition>
+    </skos:Concept>
+<!-- Concept: indeterminate  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofet/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofet"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6937"/>
+      <skos:prefLabel xml:lang="en">indeterminate</skos:prefLabel>
+      <skos:definition xml:lang="en">The period of extension of the content has no predetermined end.</skos:definition>
+    <skos:definition xml:lang="nl">De periode van uitbreiding van de content heeft geen vooraf bepaald einde.</skos:definition>
+        <skos:prefLabel xml:lang="nl">oneindig</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">määrittämätön</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisällön laajentamisen kauden loppua ei ole etukäteen määrätty.</skos:definition>
+    <skos:prefLabel xml:lang="ar">غير محدد</skos:prefLabel>
+        <skos:definition xml:lang="ar">لا توجد فترة محددة سلفا للتوسع في المحتوى.</skos:definition>
+        <skos:prefLabel xml:lang="de">zeitlich unbegrenzt</skos:prefLabel>
+        <skos:definition xml:lang="de">Der Zeitraum zur Erweiterung des Inhalts hat kein vorher festgelegtes Ende.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不确定</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">内容扩充的周期没有预先确定的结束。</skos:definition>
+        <skos:prefLabel xml:lang="fr">indéterminée</skos:prefLabel>
+        <skos:definition xml:lang="fr">La période d’extension du contenu ne comporte pas de fin prédéterminée.</skos:definition>
+        <skos:prefLabel xml:lang="hu">meghatározatlan</skos:prefLabel>
+        <skos:definition xml:lang="hu">A tartalom közlési időszakának nincs előre tervezett vége.</skos:definition>
+        <skos:prefLabel xml:lang="tr">belirsiz</skos:prefLabel>
+        <skos:definition xml:lang="tr">İçeriğin uzatılma süresinin önceden belirlenmiş bir sonu yoktur.</skos:definition>
+        <skos:prefLabel xml:lang="es">indeterminado</skos:prefLabel>
+        <skos:definition xml:lang="es">El plazo de prórroga del contenido no tiene final predeterminado.</skos:definition>
+    </skos:Concept>
+<!-- Concept: not applicable  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofet/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofet"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6938"/>
+      <skos:prefLabel xml:lang="en">not applicable</skos:prefLabel>
+      <skos:definition xml:lang="en">The content is not expected to be extended.</skos:definition>
+    <skos:definition xml:lang="nl">De content is niet verwacht om uitgebreid te worden.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet van toepassing</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei sovellettavissa</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisällön ei oleteta laajentuvan.</skos:definition>
+    <skos:prefLabel xml:lang="ar">لا ينطبق</skos:prefLabel>
+        <skos:definition xml:lang="ar">من غير المتوقع التوسع في المحتوى.</skos:definition>
+        <skos:prefLabel xml:lang="de">nicht zutreffend</skos:prefLabel>
+        <skos:definition xml:lang="de">Es ist nicht davon auszugehen, dass der Inhalt erweitert wird.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不适用</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">内容不预期被扩充。</skos:definition>
+        <skos:prefLabel xml:lang="fr">sans objet</skos:prefLabel>
+        <skos:definition xml:lang="fr">Il n’est pas prévu que le contenu soit étendu.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem alkalmazható</skos:prefLabel>
+        <skos:definition xml:lang="hu">A tartalmat várhatóan nem bővítik.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Uygulanamaz</skos:prefLabel>
+        <skos:definition xml:lang="tr">İçeriğin genişletilmesi beklenmiyor.</skos:definition>
+        <skos:prefLabel xml:lang="es">no aplicable</skos:prefLabel>
+        <skos:definition xml:lang="es">No se espera que el contenido se amplíe.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

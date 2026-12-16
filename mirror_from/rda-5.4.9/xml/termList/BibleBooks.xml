@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: RDA Groups of Books in the Bible (Deprecated) -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/BibleBooks">
+        <dc:title xml:lang="en">RDA Groups of Books in the Bible (Deprecated)</dc:title>
+    <dc:title xml:lang="fi">RDA:n Raamatun kirjakokonaisuudet (vanhentunut)</dc:title>
+    <dc:title xml:lang="ar">RDA Groups of Books in the Bible (Deprecated)</dc:title>
+    <dc:title xml:lang="zh-Hans-CN">RDA《圣经》中图书群（废弃）</dc:title>
+        <dc:title xml:lang="hu">a Biblia könyveinek RDA-csoportja (érvénytelenített)</dc:title>
+        <dc:title xml:lang="tr">İncildeki RDA Kitap Grupları (Kullanımdan Dışı)</dc:title>
+        <dc:title xml:lang="es">Grupos RDA de Libros en la Biblia (en desuso)</dc:title>
+    </skos:ConceptScheme>
+
+
+<!-- Status properties used in this document  -->
+
+</rdf:RDF>

@@ -1,0 +1,1336 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/mocho/mocho-base.owl#"
+     xml:base="https://w3id.org/mocho/mocho-base.owl"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:ec="http://www.ebu.ch/metadata/ontologies/ebucoreplus#"
+     xmlns:mo="http://purl.org/ontology/mo/"
+     xmlns:aco="https://w3id.org/ac-ontology/aco#"
+     xmlns:crm="http://www.cidoc-crm.org/cidoc-crm/"
+     xmlns:ddb="http://www.deutsche-digitale-bibliothek.de/edm/"
+     xmlns:edm="http://www.europeana.eu/schemas/edm/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:wdt="http://www.wikidata.org/prop/direct/"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:frbr="http://purl.org/vocab/frbr/core#"
+     xmlns:gndo="https://d-nb.info/standards/elementset/gnd#"
+     xmlns:rdac="http://rdaregistry.info/Elements/c/"
+     xmlns:rdae="http://rdaregistry.info/Elements/e/"
+     xmlns:rdai="http://rdaregistry.info/Elements/i/"
+     xmlns:rdam="http://rdaregistry.info/Elements/m/"
+     xmlns:rdaw="http://rdaregistry.info/Elements/w/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:rico="https://www.ica.org/standards/RiC/ontology#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:event="http://purl.org/NET/c4dm/event.owl#"
+     xmlns:lrmoo="http://iflastandards.info/ns/lrm/lrmoo/"
+     xmlns:mocho="https://w3id.org/mocho#"
+     xmlns:schema="https://schema.org/"
+     xmlns:dcterms="http://purl.org/dc/terms/"
+     xmlns:ric-rst="https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#"
+     xmlns:openwemi="https://ns.dublincore.org/openwemi/"
+     xmlns:vocnet-htype="http://ddb.vocnet.org/hierarchietyp/"
+     xmlns:vocnet-mtype="http://ddb.vocnet.org/medientyp/"
+     xmlns:vocnet-sparte="http://ddb.vocnet.org/sparte/">
+    <owl:Ontology rdf:about="https://w3id.org/mocho/mocho-base.owl">
+        <owl:versionIRI rdf:resource="https://w3id.org/mocho/releases/2.0/mocho-base.owl"/>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/IAO_8000001"/>
+        <dcterms:description>An extension of the Europeana Data Model (EDM) that links the records of the Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA, Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology, Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each source class or property sits below a mocho hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level.</dcterms:description>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en"/>
+        <dcterms:title>Middle Ontology for Cultural Heritage Objects</dcterms:title>
+        <rdfs:comment xml:lang="en">frbr:ResponsibleEntity, frbr:Person, frbr:CorporateBody, frbr:Place, frbr:Concept and frbr:Event are declared by IRI, without the FRBR Core import, as superclasses of MOCHO classes. Imported, FRBR Core&apos;s disjointness axioms (Work, Expression, Manifestation and Item pairwise; Person and Corporate Body; Concept, Event, Object and Place) would become part of MOCHO, where they make classes placed at two WEMI levels unsatisfiable and a resource typed both mocho:Concept and mocho:Place inconsistent. A consumer who loads FRBR Core gets these axioms back (cls-D04 FRBR Core retired).</rdfs:comment>
+        <owl:priorVersion rdf:resource="https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/mocho-full.owl"/>
+        <owl:versionInfo>2.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/type -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/type"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#example -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
+    
+
+
+    <!-- https://schema.org/domainIncludes -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
+    
+
+
+    <!-- https://schema.org/rangeIncludes -->
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/hasFormat -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/hasFormat"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/hasPart -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/hasPart"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/isFormatOf -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/isFormatOf"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/isPartOf -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/isPartOf"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/relation -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/relation"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/subject -->
+
+    <owl:ObjectProperty rdf:about="http://purl.org/dc/terms/subject"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/expressedBy -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/expressedBy"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/expresses -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/expresses"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/instantiatedBy -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/instantiatedBy"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/instantiates -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/instantiates"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/manifestedBy -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/manifestedBy"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/manifests -->
+
+    <owl:ObjectProperty rdf:about="https://ns.dublincore.org/openwemi/manifests"/>
+    
+
+
+    <!-- https://w3id.org/mocho#adaptedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#adaptedBy">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#adapts"/>
+        <rdfs:comment xml:lang="en">A work/expression adapted in another one.
+
+This property describe the modification of an original work that is sufficient in degree to warrant their being considered as new works, rather than simply different expressions of the same work. If there exists a relation of this kind among two different expressions, they always refer to different works.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:adaptedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#adapts -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#adapts">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <rdfs:comment xml:lang="en">It identifies the work/expression of an adapted one.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:adapts</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#depictedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#depictedBy">
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#depicts"/>
+        <rdfs:label xml:lang="en">mocho:depictedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#depicts -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#depicts">
+        <rdfs:label xml:lang="en">mocho:depicts</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#embodiedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#embodiedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/manifestedBy"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#embodies"/>
+        <rdfs:label xml:lang="en">mocho:embodiedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#embodies -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#embodies">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/manifests"/>
+        <rdfs:label xml:lang="en">mocho:embodies</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#exemplifiedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#exemplifiedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiatedBy"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#exemplifies"/>
+        <rdfs:label xml:lang="en">mocho:exemplifiedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#exemplifies -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#exemplifies">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiates"/>
+        <rdfs:label xml:lang="en">mocho:exemplifies</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#exemplifiesWork -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#exemplifiesWork">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiates"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#workExemplifiedBy"/>
+        <rdfs:label xml:lang="en">mocho:exemplifiesWork</rdfs:label>
+        <skos:definition xml:lang="en">An item linked to the work of which it is an exemplar.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#expressedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#expressedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/expressedBy"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#expresses"/>
+        <rdfs:label xml:lang="en">mocho:expressedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#expresses -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#expresses">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/expresses"/>
+        <rdfs:label xml:lang="en">mocho:expresses</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasArchitect -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasArchitect">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasCreator"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isArchitectOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10062"/>
+        <rdfs:label xml:lang="en">mocho:hasArchitect</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for creating an architectural design.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasArtist -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasArtist">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasCreator"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isArtistOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10058"/>
+        <rdfs:label xml:lang="en">mocho:hasArtist</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for creating an original graphic design, drawing, painting or similar work.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasAuthor -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasAuthor">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasCreator"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isAuthorOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10061"/>
+        <rdfs:label xml:lang="en">mocho:hasAuthor</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for creating it as a textual work.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasCommissioner -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasCommissioner">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasRelatedAgent"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isCommissionerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10287"/>
+        <rdfs:label xml:lang="en">mocho:hasCommissioner</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for commissioning it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasContributor -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasContributor">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/contributor"/>
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasRelatedAgent"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isContributorOf"/>
+        <dcterms:source rdf:resource="http://purl.org/dc/terms/contributor"/>
+        <rdfs:comment xml:lang="en">Hub for properties that link a resource to an agent who contributes to it; mocho:hasCreator, mocho:hasPublisher and mocho:hasPerformer sit below it, the source contribution properties below those or below it directly (cls-D03 hub rule, cls-D11, cls-D14). No domain and no range; schema:rangeIncludes names mocho:Agent.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:hasContributor</rdfs:label>
+        <skos:definition xml:lang="en">An agent responsible for making contributions to the resource.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasCreator -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasCreator">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/creator"/>
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasContributor"/>
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasRelatedAgent"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isCreatorOf"/>
+        <dcterms:source rdf:resource="http://purl.org/vocab/frbr/core#creator"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10065"/>
+        <rdfs:label xml:lang="en">mocho:hasCreator</rdfs:label>
+        <skos:definition xml:lang="en">A work, expression or manifestation linked to an agent responsible for creating it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasDedicatee -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasDedicatee">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isDedicateeOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/i/P40025"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10069"/>
+        <rdfs:label xml:lang="en">mocho:hasDedicatee</rdfs:label>
+        <skos:definition xml:lang="en">A work or item linked to an agent to whom it is dedicated, in acknowledgement of that agent&apos;s inspiration or support.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasDedicator -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasDedicator">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isDedicatorOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10048"/>
+        <rdfs:label xml:lang="en">mocho:hasDedicator</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent who dedicates it to another agent, in acknowledgement of that agent&apos;s inspiration or support.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasDesigner -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasDesigner">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasCreator"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isDesignerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10051"/>
+        <rdfs:label xml:lang="en">mocho:hasDesigner</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for creating a design for an object.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasFormerOwner -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasFormerOwner">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasOwner"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isFormerOwnerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/i/P40019"/>
+        <rdfs:label xml:lang="en">mocho:hasFormerOwner</rdfs:label>
+        <skos:definition xml:lang="en">An item or object linked to an agent who had former legal possession of it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasIssuer -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasIssuer">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasRelatedAgent"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isIssuerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10046"/>
+        <rdfs:label xml:lang="en">mocho:hasIssuer</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent who issues it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasOwner -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasOwner">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasRelatedAgent"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isOwnerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/i/P40021"/>
+        <rdfs:label xml:lang="en">mocho:hasOwner</rdfs:label>
+        <skos:definition xml:lang="en">An item or object linked to an agent who has current or former legal possession of it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasPart -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasPart">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/hasPart"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isPartOf"/>
+        <dcterms:source rdf:resource="http://purl.org/dc/terms/hasPart"/>
+        <rdfs:label xml:lang="en">mocho:hasPart</rdfs:label>
+        <skos:definition xml:lang="en">A related resource that is included either physically or logically in the described resource.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasPerformer -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasPerformer">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasContributor"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isPerformerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20039"/>
+        <rdfs:label xml:lang="en">mocho:hasPerformer</rdfs:label>
+        <skos:definition xml:lang="en">An expression linked to an agent who contributes to it by performing music, acting, dancing, speaking or another role.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasPhotographer -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasPhotographer">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasCreator"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isPhotographerOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10056"/>
+        <rdfs:label xml:lang="en">mocho:hasPhotographer</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an agent responsible for creating it as a photographic work.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasPlace -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasPlace">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isPlaceOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20218"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/i/P40162"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30086"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30087"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30088"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10218"/>
+        <rdfs:label xml:lang="en">mocho:hasPlace</rdfs:label>
+        <skos:definition xml:lang="en">A work, expression, manifestation or item linked to a place from which it originated, where it was recorded, produced, manufactured or published, or where it is held.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Place"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasPublisher -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasPublisher">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasContributor"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isPublisherOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30083"/>
+        <rdfs:label xml:lang="en">mocho:hasPublisher</rdfs:label>
+        <skos:definition xml:lang="en">A manifestation linked to an agent responsible for publishing, releasing or issuing it.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasRelatedAgent -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasRelatedAgent">
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isRelatedAgentOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/x/P00006"/>
+        <rdfs:label xml:lang="en">mocho:hasRelatedAgent</rdfs:label>
+        <skos:definition xml:lang="en">A resource linked to an agent who is associated with it in any role.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasReproduction -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasReproduction">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/hasFormat"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isReproductionOf"/>
+        <rdfs:label xml:lang="en">mocho:hasReproduction</rdfs:label>
+        <skos:definition xml:lang="en">An item or manifestation linked to a manifestation that reproduces its content in another format, such as a full digitisation.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasSculptor -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasSculptor">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/mocho#hasArtist"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isSculptorOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10202"/>
+        <rdfs:label xml:lang="en">mocho:hasSculptor</rdfs:label>
+        <skos:definition xml:lang="en">A work linked to an artist responsible for creating it as a three-dimensional work by modelling, carving or a similar technique.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasSubject -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasSubject">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/subject"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isSubjectOf"/>
+        <dcterms:source rdf:resource="http://purl.org/vocab/frbr/core#subject"/>
+        <rdfs:label xml:lang="en">mocho:hasSubject</rdfs:label>
+        <skos:definition xml:lang="en">A resource linked to something it is about: a topic, agent, place, time span, event or work.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hasTimeSpan -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hasTimeSpan">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#isTimeSpanOf"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20004"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30009"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30010"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30011"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10219"/>
+        <rdfs:label xml:lang="en">mocho:hasTimeSpan</rdfs:label>
+        <skos:definition xml:lang="en">A work, expression, manifestation or event linked to a time span in which it originated, was recorded, produced, manufactured or published, or in which it took place.</skos:definition>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#TimeSpan"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#hierarchyType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#hierarchyType">
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Links a DDB ProvidedCHO to its DDB hierarchy type concept (vocnet hierarchietyp, http://ddb.vocnet.org/hierarchietyp/). Replaces ddb:hierarchyType, which DDB-EDM declares a datatype property although the transform writes concept IRIs as its values.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:hierarchyType</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isArchitectOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isArchitectOf">
+        <rdfs:label xml:lang="en">mocho:isArchitectOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work for which it created an architectural design.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isArtistOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isArtistOf">
+        <rdfs:label xml:lang="en">mocho:isArtistOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work for which it created an original graphic design, drawing, painting or similar work.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isAuthorOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isAuthorOf">
+        <rdfs:label xml:lang="en">mocho:isAuthorOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work that it created as a textual work.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isCommissionerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isCommissionerOf">
+        <rdfs:label xml:lang="en">mocho:isCommissionerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work that it commissioned.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isContributorOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isContributorOf">
+        <rdfs:label xml:lang="en">mocho:isContributorOf</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isCreatorOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isCreatorOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10065"/>
+        <rdfs:label xml:lang="en">mocho:isCreatorOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work, expression or manifestation that it is responsible for creating.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isDedicateeOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isDedicateeOf">
+        <rdfs:label xml:lang="en">mocho:isDedicateeOf</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isDedicatorOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isDedicatorOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10048"/>
+        <rdfs:label xml:lang="en">mocho:isDedicatorOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work that it dedicates to another agent.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isDesignerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isDesignerOf">
+        <rdfs:label xml:lang="en">mocho:isDesignerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work for which it created a design for an object.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isFormerOwnerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isFormerOwnerOf">
+        <rdfs:label xml:lang="en">mocho:isFormerOwnerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to an item or object of which it had former legal possession.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isIssuerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isIssuerOf">
+        <rdfs:label xml:lang="en">mocho:isIssuerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work that it issues.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isOwnerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isOwnerOf">
+        <rdfs:label xml:lang="en">mocho:isOwnerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to an item or object of which it has current or former legal possession.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isPartOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isPartOf">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/isPartOf"/>
+        <dcterms:source rdf:resource="http://purl.org/dc/terms/isPartOf"/>
+        <rdfs:label xml:lang="en">mocho:isPartOf</rdfs:label>
+        <skos:definition xml:lang="en">A related resource in which the described resource is physically or logically included.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isPerformerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isPerformerOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20039"/>
+        <rdfs:label xml:lang="en">mocho:isPerformerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to an expression to which it contributes by performing.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isPhotographerOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isPhotographerOf">
+        <rdfs:label xml:lang="en">mocho:isPhotographerOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a work that it created as a photographic work.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isPlaceOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isPlaceOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20218"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/i/P40162"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30086"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30087"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30088"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10218"/>
+        <rdfs:label xml:lang="en">mocho:isPlaceOf</rdfs:label>
+        <skos:definition xml:lang="en">A place linked to a work, expression, manifestation or item that originated, was recorded, produced, manufactured or published there, or is held there.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Place"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isPublisherOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isPublisherOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30083"/>
+        <rdfs:label xml:lang="en">mocho:isPublisherOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a manifestation that it published, released or issued.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isRelatedAgentOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isRelatedAgentOf">
+        <rdfs:label xml:lang="en">mocho:isRelatedAgentOf</rdfs:label>
+        <skos:definition xml:lang="en">An agent linked to a resource with which it is associated in any role.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isReproductionOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isReproductionOf">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/isFormatOf"/>
+        <rdfs:label xml:lang="en">mocho:isReproductionOf</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isSculptorOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isSculptorOf">
+        <rdfs:label xml:lang="en">mocho:isSculptorOf</rdfs:label>
+        <skos:definition xml:lang="en">An artist linked to a work that it created as a three-dimensional work by modelling, carving or a similar technique.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Agent"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isSubjectOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isSubjectOf">
+        <dcterms:source rdf:resource="http://purl.org/vocab/frbr/core#subject"/>
+        <rdfs:label xml:lang="en">mocho:isSubjectOf</rdfs:label>
+        <skos:definition xml:lang="en">Something linked to a resource that is about it.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#isTimeSpanOf -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#isTimeSpanOf">
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/e/P20004"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30009"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30010"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/m/P30011"/>
+        <dcterms:source rdf:resource="http://rdaregistry.info/Elements/w/P10219"/>
+        <rdfs:label xml:lang="en">mocho:isTimeSpanOf</rdfs:label>
+        <skos:definition xml:lang="en">A time span linked to a work, expression, manifestation or event that originated, was recorded, produced, manufactured or published in it, or took place in it.</skos:definition>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#TimeSpan"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#manifestedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#manifestedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/manifestedBy"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#manifests"/>
+        <rdfs:label xml:lang="en">mocho:manifestedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#manifests -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#manifests">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/manifests"/>
+        <rdfs:label xml:lang="en">mocho:manifests</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Manifestation"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#mediaType -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#mediaType">
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Links a DDB ProvidedCHO to its mediatype (DDB medientyp) concept. Mediatype values: mt001 Audio, mt002 Image, mt003 Text, mt004 Full Text, mt005 Video, mt006 Other, mt007 No Digital Representation, mt008 Institution, mt009 Public View (xTree.public), mt010 3D Model (English labels per the cls-D23 label rules); only mt001, mt002, mt003, mt005, mt007 and mt010 occur in the DDB data.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:mediaType</rdfs:label>
+        <skos:definition xml:lang="en">A resource linked to the DDB media type (vocnet medientyp) of its digital representation. In the DDB cortex record the value is the medientyp concept given as the type of the record&apos;s web resources (edm:WebResource type, declared as an edm:Concept); a record without a digital representation has a web resource typed mt007 No Digital Representation. A few records carry two media types.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#relatedEndeavor -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#relatedEndeavor">
+        <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/relation"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:label xml:lang="en">mocho:relatedEndeavor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#representedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#representedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiatedBy"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/mocho#represents"/>
+        <rdfs:label xml:lang="en">mocho:representedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#represents -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#represents">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiates"/>
+        <rdfs:label xml:lang="en">mocho:represents</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Expression"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#sector -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#sector">
+        <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <rdfs:comment xml:lang="en">Links a DDB ProvidedCHO to its institutional sector (DDB sparte) concept. Sector values: sparte001 Archive, sparte002 Library, sparte003 Monument Preservation, sparte004 Research, sparte005 Media Library, sparte006 Museum, sparte007 Other (ddb.vocnet.org skos:prefLabel, except sectors 3 and 5, which use the preferred labels of gemea data/reference/ddb-sectors-preferred.csv).</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:sector</rdfs:label>
+        <skos:definition xml:lang="en">A resource linked to the DDB sector (vocnet sparte) of the institution that provided its record. In the DDB cortex record the value is the sparte concept given as the type of the data-providing agent (edm:Agent type, declared as an edm:Concept); it describes the provider, not the object.</skos:definition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#workExemplifiedBy -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/mocho#workExemplifiedBy">
+        <rdfs:subPropertyOf rdf:resource="https://ns.dublincore.org/openwemi/instantiatedBy"/>
+        <rdfs:label xml:lang="en">mocho:workExemplifiedBy</rdfs:label>
+        <schema:domainIncludes rdf:resource="https://w3id.org/mocho#Work"/>
+        <schema:rangeIncludes rdf:resource="https://w3id.org/mocho#Item"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/mocho#hasIdentifier -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/mocho#hasIdentifier">
+        <rdfs:comment xml:lang="en">Generic hub for identifier strings of a resource or agent, e.g. the ISIL of a data provider (wdt:P791). A datatype property: its values are literals.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:hasIdentifier</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://w3id.org/mocho#mimeType -->
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/mocho#mimeType">
+        <rdfs:domain rdf:resource="http://www.europeana.eu/schemas/edm/WebResource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="en">MIME type of the digital binary associated with this WebResource. Sourced from binaries.binary[].mimetype in the DDB JSON API response (non-EDM field). Example: &quot;image/jpeg&quot;.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:mimeType</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/Agent -->
+
+    <owl:Class rdf:about="http://purl.org/dc/terms/Agent"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/PeriodOfTime -->
+
+    <owl:Class rdf:about="http://purl.org/dc/terms/PeriodOfTime"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#Concept -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#Concept"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#CorporateBody -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#CorporateBody"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#Event -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#Event"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#Person -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#Person"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#Place -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#Place"/>
+    
+
+
+    <!-- http://purl.org/vocab/frbr/core#ResponsibleEntity -->
+
+    <owl:Class rdf:about="http://purl.org/vocab/frbr/core#ResponsibleEntity"/>
+    
+
+
+    <!-- http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing -->
+
+    <owl:Class rdf:about="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+    
+
+
+    <!-- http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object -->
+
+    <owl:Class rdf:about="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+    
+
+
+    <!-- http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature -->
+
+    <owl:Class rdf:about="http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"/>
+    
+
+
+    <!-- http://www.europeana.eu/schemas/edm/PhysicalThing -->
+
+    <owl:Class rdf:about="http://www.europeana.eu/schemas/edm/PhysicalThing"/>
+    
+
+
+    <!-- http://www.europeana.eu/schemas/edm/WebResource -->
+
+    <owl:Class rdf:about="http://www.europeana.eu/schemas/edm/WebResource"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#Concept -->
+
+    <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/Expression -->
+
+    <owl:Class rdf:about="https://ns.dublincore.org/openwemi/Expression"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/Item -->
+
+    <owl:Class rdf:about="https://ns.dublincore.org/openwemi/Item"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/Manifestation -->
+
+    <owl:Class rdf:about="https://ns.dublincore.org/openwemi/Manifestation"/>
+    
+
+
+    <!-- https://ns.dublincore.org/openwemi/Work -->
+
+    <owl:Class rdf:about="https://ns.dublincore.org/openwemi/Work"/>
+    
+
+
+    <!-- https://w3id.org/mocho#Agent -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Agent">
+        <rdfs:subClassOf rdf:resource="http://purl.org/dc/terms/Agent"/>
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#ResponsibleEntity"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#Event"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#Place"/>
+        <rdfs:label xml:lang="en">mocho:Agent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#CollectiveAgent -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#CollectiveAgent">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#Agent"/>
+        <dcterms:source rdf:resource="https://www.ica.org/standards/RiC/ontology#Group"/>
+        <rdfs:label xml:lang="en">mocho:CollectiveAgent</rdfs:label>
+        <skos:definition xml:lang="en">Two or more agents that act together as an agent.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Concept -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Concept">
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#Concept"/>
+        <rdfs:label xml:lang="en">mocho:Concept</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Conference -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Conference">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#Event"/>
+        <dcterms:source rdf:resource="https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0010020"/>
+        <rdfs:comment xml:lang="en">An event, as NFDIcore treats it (NFDI_0010020, an event under BFO process). GND&apos;s reading of a conference as a corporate body (gndo:ConferenceOrEvent subClassOf rdac:C10005) is not taken; cls-D07 mocho disjointness, amendment of 2026-11-29.</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:Conference</rdfs:label>
+        <skos:definition xml:lang="en">An event where experts and scholars gather to present research, exchange ideas, and discuss advancements in a particular field.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#CorporateBody -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#CorporateBody">
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#CorporateBody"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#CollectiveAgent"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#Person"/>
+        <rdfs:label xml:lang="en">mocho:CorporateBody</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#CulturalHeritage -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#CulturalHeritage">
+        <dcterms:source rdf:resource="https://w3id.org/arco/ontology/arco/CulturalProperty"/>
+        <rdfs:label xml:lang="en">mocho:CulturalHeritage</rdfs:label>
+        <skos:definition xml:lang="en">A legacy, tangible or intangible, that a community recognises as part of its cultural heritage.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Event -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Event">
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#Event"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#Place"/>
+        <rdfs:label xml:lang="en">mocho:Event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Expression -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Expression">
+        <rdfs:subClassOf rdf:resource="https://ns.dublincore.org/openwemi/Expression"/>
+        <dcterms:source rdf:resource="http://www.ifla.org/VII/s13/frbr/"/>
+        <dcterms:source rdf:resource="https://ns.dublincore.org/openwemi/"/>
+        <rdfs:comment xml:lang="en">Hub for the Expression level: classes that their own source defines at the Expression level sit below it (cls-D01 decision 1), openwemi:Expression sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Expression, &quot;A perceivable form of the creation.&quot; (cls-D01 decision 7).</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:Expression</rdfs:label>
+        <skos:definition xml:lang="en">The intellectual or artistic realization of a work in the form of alpha-numeric, musical, or choreographic notation, sound, image, object, movement, etc., or any combination of such forms.</skos:definition>
+        <skos:example xml:lang="en">The German text of Goethe&apos;s Faust, Part One</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Family -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Family">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#CollectiveAgent"/>
+        <rdfs:label xml:lang="en">mocho:Family</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#ImmovableHeritage -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#ImmovableHeritage">
+        <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#TangibleHeritage"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#MovableHeritage"/>
+        <dcterms:source rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E26_Physical_Feature"/>
+        <dcterms:source rdf:resource="https://w3id.org/arco/ontology/arco/ImmovableCulturalProperty"/>
+        <rdfs:label xml:lang="en">mocho:ImmovableHeritage</rdfs:label>
+        <skos:definition xml:lang="en">Tangible heritage that is fastened to or incorporated into the ground or another physical thing, such as buildings, monumental complexes and sites.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#IntangibleHeritage -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#IntangibleHeritage">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#CulturalHeritage"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/mocho#TangibleHeritage"/>
+        <dcterms:source rdf:resource="https://ich.unesco.org/en/convention"/>
+        <rdfs:label xml:lang="en">mocho:IntangibleHeritage</rdfs:label>
+        <skos:definition xml:lang="en">Practices, representations, expressions, knowledge and skills that communities recognise as part of their cultural heritage.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Item -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Item">
+        <rdfs:subClassOf rdf:resource="https://ns.dublincore.org/openwemi/Item"/>
+        <dcterms:source rdf:resource="http://www.ifla.org/VII/s13/frbr/"/>
+        <dcterms:source rdf:resource="https://ns.dublincore.org/openwemi/"/>
+        <rdfs:comment xml:lang="en">Hub for the Item level: classes that their own source defines at the Item level sit below it (cls-D01 decision 1), openwemi:Item sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Item, &quot;An exemplar of a creation.&quot; (cls-D01 decision 7).</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:Item</rdfs:label>
+        <skos:definition xml:lang="en">A single exemplar of a manifestation.</skos:definition>
+        <skos:example xml:lang="en">A copy of the first edition of Goethe&apos;s Faust, Part One (1808)</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Manifestation -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Manifestation">
+        <rdfs:subClassOf rdf:resource="https://ns.dublincore.org/openwemi/Manifestation"/>
+        <dcterms:source rdf:resource="http://www.ifla.org/VII/s13/frbr/"/>
+        <dcterms:source rdf:resource="https://ns.dublincore.org/openwemi/"/>
+        <rdfs:comment xml:lang="en">Hub for the Manifestation level: classes that their own source defines at the Manifestation level sit below it (cls-D01 decision 1), openwemi:Manifestation sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition adapts the FRBR Final Report (IFLA 1997, amended 2009) and covers physical and digital form, as the dct:description of openwemi:Manifestation does (&quot;realized in some physical or digital form&quot;); source: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Manifestation, &quot;The physical embodiment of a creation.&quot; (cls-D01 decision 7).</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:Manifestation</rdfs:label>
+        <skos:definition xml:lang="en">An embodiment of an expression of a work, in physical or digital form.</skos:definition>
+        <skos:example xml:lang="en">Goethe&apos;s Faust, first edition of Part One (1808)</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#MovableHeritage -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#MovableHeritage">
+        <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#TangibleHeritage"/>
+        <dcterms:source rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object"/>
+        <dcterms:source rdf:resource="https://w3id.org/arco/ontology/arco/MovableCulturalProperty"/>
+        <rdfs:label xml:lang="en">mocho:MovableHeritage</rdfs:label>
+        <skos:definition xml:lang="en">Tangible heritage that has physical boundaries separating it from other things, so that it can be moved.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Person -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Person">
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#Person"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#Agent"/>
+        <rdfs:label xml:lang="en">mocho:Person</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Place -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Place">
+        <rdfs:subClassOf rdf:resource="http://purl.org/vocab/frbr/core#Place"/>
+        <rdfs:label xml:lang="en">mocho:Place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#TangibleHeritage -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#TangibleHeritage">
+        <rdfs:subClassOf rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing"/>
+        <rdfs:subClassOf rdf:resource="http://www.europeana.eu/schemas/edm/PhysicalThing"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/mocho#CulturalHeritage"/>
+        <dcterms:source rdf:resource="https://w3id.org/arco/ontology/arco/TangibleCulturalProperty"/>
+        <rdfs:label xml:lang="en">mocho:TangibleHeritage</rdfs:label>
+        <skos:definition xml:lang="en">Cultural heritage that is a physical thing, movable or immovable.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#TimeSpan -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#TimeSpan">
+        <rdfs:subClassOf rdf:resource="http://purl.org/dc/terms/PeriodOfTime"/>
+        <rdfs:label xml:lang="en">mocho:TimeSpan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/mocho#Work -->
+
+    <owl:Class rdf:about="https://w3id.org/mocho#Work">
+        <rdfs:subClassOf rdf:resource="https://ns.dublincore.org/openwemi/Work"/>
+        <dcterms:source rdf:resource="http://www.ifla.org/VII/s13/frbr/"/>
+        <dcterms:source rdf:resource="https://ns.dublincore.org/openwemi/"/>
+        <rdfs:comment xml:lang="en">Hub for the Work level: classes that their own source defines at the Work level sit below it (cls-D01 decision 1), openwemi:Work sits above it (cls-D01 decision 3). mocho states no covering axiom and no disjointness for the WEMI hubs (cls-D01 decisions 5 and 6). The definition is quoted from the FRBR Final Report (IFLA 1997, amended 2009); OpenWEMI, for comparison: OpenWEMI vocabulary (openWEMI.ttl, 2024-01-19), rdfs:comment of openwemi:Work, &quot;An abstract notion of an artistic or intellectual creation.&quot; (cls-D01 decision 7).</rdfs:comment>
+        <rdfs:label xml:lang="en">mocho:Work</rdfs:label>
+        <skos:definition xml:lang="en">A distinct intellectual or artistic creation.</skos:definition>
+        <skos:example xml:lang="en">Goethe&apos;s Faust</skos:example>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

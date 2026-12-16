@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Image Dimensionality -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofid">
+        <dc:title xml:lang="en">ROF Image Dimensionality</dc:title>
+    <dc:description xml:lang="en">Concepts for the number of spatial dimensions in which the image content of a resource is intended to be perceived.</dc:description>
+        <vann:preferredNamespacePrefix>rofid</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin kuvan ulottuvuus</dc:title>
+        <dc:description xml:lang="fi">Käsitteet tilan ulottuvuuksien määrä, jolla aineiston kuvasisältö oletetaan vastaanotettavan.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">أبعاد الإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم لعدد الأبعاد المكانية المراد إدراك محتوى صورة مصدر ما فيها.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Dimensionalitäten eines Bilds</dc:title>
+        <dc:description xml:lang="de">Begriffe für die Anzahl der räumlichen Dimensionen, in denen der Bildinhalt einer Ressource wahrgenommen werden soll.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF图像维度</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于资源的图像内容设计被感知的空间维度数的概念。</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Dimensionnalité de l’image CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant le nombre de dimensions spatiales au travers desquelles le contenu visuel d’une ressource est destiné à être perçu.</dc:description>
+        <dc:title xml:lang="hu">ROF-képdimenziók</dc:title>
+        <dc:description xml:lang="hu">A források képtartalmának érzékelésre szánt térbeli dimenziók fogalmai.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Görüntü Boyutluluğu</dc:title>
+        <dc:description xml:lang="tr">Bir kaynağın görüntü içeriğinin algılanmasının amaçlandığı uzamsal boyutların sayısına yönelik kavramlar.</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Dimensionalidad de la imagen ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos sobre el número de dimensiones espaciales en las que se pretende percibir el contenido de la imagen de un recurso.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: not applicable  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofid/T1003" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofid"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6947"/>
+      <skos:prefLabel xml:lang="en">not applicable</skos:prefLabel>
+      <skos:definition xml:lang="en">Content that is not of Character image.</skos:definition>
+    <skos:definition xml:lang="nl">Content die niet van Karakter beeld is.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet van toepassing</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei sovellettavissa</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö, joka ei ole kuva merkistä.</skos:definition>
+    <skos:prefLabel xml:lang="ar">لا ينطبق</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى ليس لصورة شخصية.</skos:definition>
+        <skos:prefLabel xml:lang="de">nicht zutreffend</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Inhalt, der nicht dem Charakter Bild entspricht.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">不适用</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">非图像“角色”的内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">sans objet</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu dont le Caractère n’est pas image.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem alkalmazható</skos:prefLabel>
+        <skos:definition xml:lang="hu">Tartalom, amely nem képjelleg.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Uygulanamaz</skos:prefLabel>
+        <skos:definition xml:lang="tr">Karakter görüntüsü olmayan içerik.</skos:definition>
+        <skos:prefLabel xml:lang="es">no aplicable</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido que no sea de imagen del personaje.</skos:definition>
+    </skos:Concept>
+<!-- Concept: three-dimensional  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofid/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofid"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6946"/>
+      <skos:prefLabel xml:lang="en">three-dimensional</skos:prefLabel>
+      <skos:definition xml:lang="en">Image content that is intended to be perceived in three-dimensions.</skos:definition>
+    <skos:definition xml:lang="nl">Beeldcontent die bedoeld is om in drie dimensies waargenomen te worden.</skos:definition>
+        <skos:prefLabel xml:lang="nl">driedimensionaal</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">kolmiulotteinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kuvasisältö, joka on tarkoitettu vastaanotettavaksi kolmeulotteisena.</skos:definition>
+    <skos:prefLabel xml:lang="ar">ثلاثي الأبعاد</skos:prefLabel>
+        <skos:prefLabel xml:lang="de">dreidimensional</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Bildinhalt, der in drei Dimensionen wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">三维</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计以三维被感知的图像内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">tridimensionnel</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu visuel qui est destiné à être perçu en trois dimensions.</skos:definition>
+        <skos:prefLabel xml:lang="hu">háromdimenziós</skos:prefLabel>
+        <skos:definition xml:lang="hu">Háromdimenzióban érzékelésre szánt képtartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">üç boyutlu</skos:prefLabel>
+        <skos:definition xml:lang="tr">üç boyutlu</skos:definition>
+        <skos:prefLabel xml:lang="es">tridimensional</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido de imagen que pretende ser percibido en tres dimensiones.</skos:definition>
+    </skos:Concept>
+<!-- Concept: two-dimensional  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofid/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofid"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6945"/>
+      <skos:prefLabel xml:lang="en">two-dimensional</skos:prefLabel>
+      <skos:definition xml:lang="en">Image content that is intended to be perceived in two-dimensions.</skos:definition>
+    <skos:definition xml:lang="nl">Beeldcontent die bedoeld is om in twee dimensies waargenomen te worden.</skos:definition>
+        <skos:prefLabel xml:lang="nl">tweedimensionaal</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">kaksiulotteinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Kuvasisältö, joka on tarkoitettu vastaanotettavaksi kaksiulotteisena.</skos:definition>
+    <skos:prefLabel xml:lang="ar">ثنائي الأبعاد</skos:prefLabel>
+        <skos:definition xml:lang="ar">محتوى الصورة المراد إدراكها في بعدين.</skos:definition>
+        <skos:prefLabel xml:lang="de">zweidimensional</skos:prefLabel>
+        <skos:definition xml:lang="de">Ein Bildinhalt, der in zwei Dimensionen wahrgenommen werden soll.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">二维</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">设计以二维被感知的图像内容</skos:definition>
+        <skos:prefLabel xml:lang="fr">bidimensionnel</skos:prefLabel>
+        <skos:definition xml:lang="fr">Contenu visuel qui est destiné à être perçu en deux dimensions.</skos:definition>
+        <skos:prefLabel xml:lang="hu">kétdimenziós</skos:prefLabel>
+        <skos:definition xml:lang="hu">Kétdimenzióban érzékelésre szánt képtartalom.</skos:definition>
+        <skos:prefLabel xml:lang="tr">İki boyutlu</skos:prefLabel>
+        <skos:definition xml:lang="tr">iki boyutlu</skos:definition>
+        <skos:prefLabel xml:lang="es">bidimensional</skos:prefLabel>
+        <skos:definition xml:lang="es">Contenido de imagen que pretende ser percibido en dos dimensiones.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

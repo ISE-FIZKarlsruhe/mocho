@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this ontology, please cite it as below."
+type: software
+title: "MOCHO: Middle Ontology for Cultural Heritage Objects"
+version: "2.0"
+date-released: "2026-12-17"
+abstract: >
+  MOCHO is a middle ontology for the metadata of the Deutsche Digitale
+  Bibliothek (DDB). It links DDB records, which the DDB delivers in the
+  Europeana Data Model (EDM), to the domain ontologies of the DDB sectors: RDA, RiC-O, CIDOC CRM with
+  LRMoo, the Music Ontology, the Audio Commons Ontology and EBUCore Plus.
+  Each source class or property sits below a MOCHO hub, and each hub below a
+  generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI).
+authors:
+  - family-names: Tan
+    given-names: Mary Ann
+    affiliation: "FIZ Karlsruhe – Leibniz Institute for Information Infrastructure; Karlsruhe Institute of Technology"
+    orcid: "https://orcid.org/0000-0003-3634-3550"
+  - family-names: Sack
+    given-names: Harald
+    affiliation: "FIZ Karlsruhe – Leibniz Institute for Information Infrastructure; Karlsruhe Institute of Technology"
+    orcid: "https://orcid.org/0000-0001-7069-9804"
+repository-code: "https://github.com/ISE-FIZKarlsruhe/mocho"
+url: "https://w3id.org/mocho"
+license: CC-BY-4.0
+keywords:
+  - ontology
+  - cultural heritage
+  - Deutsche Digitale Bibliothek
+  - WEMI
+  - RDA
+# Add after Zenodo mints a DOI (optional for v2.0):
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "MOCHO v2.0"

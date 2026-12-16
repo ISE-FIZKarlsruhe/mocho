@@ -1,0 +1,12 @@
+http://www.cidoc-crm.org/cidoc-crm/E89_Propositional_Object
+http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object
+http://www.cidoc-crm.org/cidoc-crm/E24_Physical_Human-Made_Thing
+http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing
+http://www.cidoc-crm.org/cidoc-crm/E39_Actor
+http://www.cidoc-crm.org/cidoc-crm/E4_Period
+http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span
+http://www.cidoc-crm.org/cidoc-crm/E53_Place
+http://www.cidoc-crm.org/cidoc-crm/P11_had_participant
+http://www.cidoc-crm.org/cidoc-crm/P129_is_about
+http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by
+http://www.cidoc-crm.org/cidoc-crm/P94_has_created

@@ -1,0 +1,287 @@
+##
+## mocho-odk.yaml
+## ODK project configuration for the Middle Ontology for Cultural Heritage Objects (MOCHO)
+##
+## Documentation: https://github.com/INCATools/ontology-development-kit/blob/master/docs/project-schema.md
+## Seed command:  bash seed-via-docker.sh -C mocho-odk.yaml
+##
+
+# ---------------------------------------------------------------------------
+# Project identity
+# ---------------------------------------------------------------------------
+
+id: mocho
+title: "Middle Ontology for Cultural Heritage Objects"
+description: >
+  An extension of the Europeana Data Model (EDM) that links the records of the
+  Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA,
+  Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology,
+  Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each
+  source class or property sits below a mocho hub, and each hub sits below a
+  generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI
+  levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI,
+  and a level axiom is stated only for classes that their own source defines
+  at that level.
+
+github_org: ISE-FIZKarlsruhe
+repo: mocho
+git_main_branch: main
+
+# Ontology IRI base (IRI form B2, cls-D27 seventh amendment): ODK builds
+# <uribase>/<uribase_suffix> = https://w3id.org/mocho (ONTBASE, import IRIs,
+# catalog); mocho.Makefile sets URIBASE = https://w3id.org/mocho again for the
+# make recipes. Terms use the namespace mocho: <https://w3id.org/mocho#>
+uribase: https://w3id.org
+uribase_suffix: mocho
+
+license: https://creativecommons.org/licenses/by/4.0/deed.en
+
+# ORCID or GitHub handle of the primary maintainer
+contact: TODO
+
+# ---------------------------------------------------------------------------
+# OBO Foundry settings
+# mocho is not an OBO Foundry ontology; suppress PURL and registry metadata.
+# ---------------------------------------------------------------------------
+
+create_obo_metadata: false
+
+# ---------------------------------------------------------------------------
+# Edit file and serialisation
+# ---------------------------------------------------------------------------
+
+edit_format: owl              # Source edit file in OWL functional syntax
+import_component_format: ofn  # Serialise import modules as OWL Functional
+
+export_formats:
+  - owl
+  - ttl
+  - json
+
+# ---------------------------------------------------------------------------
+# Reasoning
+# CIDOC CRM and LRMoo use OWL 2 DL constructs (nominals, inverse properties,
+# self-restrictions) that are outside OWL EL.  Use HermiT for correctness.
+# Switch to ELK only if the build is restricted to an EL subset.
+# ---------------------------------------------------------------------------
+
+reasoner: HermiT
+
+robot_java_args: "-Xmx8G"
+
+# ---------------------------------------------------------------------------
+# ROBOT report (cls-D72 decision 1, Ann, 2026-12-16): custom profile
+# src/ontology/profile.txt = the ODK v1.6 default profile with only
+# multiple_labels at WARN, because the display labels give imported classes a
+# second rdfs:label @en by design (mocho-draft.ttl "Display labels").
+# A robot_report block switches off two settings ODK applies without one
+# (seen on the first p5 run, 2026-12-16): --base-iri on the report and the
+# dc-properties SPARQL check; both are stated here to keep them.
+# ---------------------------------------------------------------------------
+
+robot_report:
+  custom_profile: true
+  use_base_iris: true
+  custom_sparql_checks:
+    - owldef-self-reference
+    - iri-range
+    - label-with-iri
+    - multiple-replaced_by
+    - dc-properties
+
+# ---------------------------------------------------------------------------
+# Release configuration
+# ---------------------------------------------------------------------------
+
+release_artefacts:
+  - full    # merged, reasoned release with all imports inlined
+  - base    # axioms about mocho-native terms only, without imports
+
+primary_release: full
+
+ensure_valid_rdfxml: true
+
+# ---------------------------------------------------------------------------
+# Namespaces considered home to this ontology
+# Used by ROBOT filter and report commands to distinguish native vs. external terms.
+# ---------------------------------------------------------------------------
+
+namespaces:
+  - https://w3id.org/mocho#
+
+# ---------------------------------------------------------------------------
+# Import group
+#
+# All source ontologies are locally mirrored; mirror_from uses file:// URIs
+# so the ODK Makefile's curl step copies from the local ontology/ directory.
+# module_type: mirror uses the mirrored file directly as the import module
+# (no SLME seed extraction), appropriate for full external vocabularies.
+#
+# NOTE: mirror_from paths are absolute.  If the project root moves, update
+# them here or replace with Makefile variables via a custom mocho.Makefile.
+# ---------------------------------------------------------------------------
+
+import_group:
+  annotation_properties: ['rdfs:label', 'rdfs:comment', 'rdfs:isDefinedBy', 'skos:note', 'skos:definition', 'skos:example', 'skos:scopeNote', 'dcterms:description']
+  products:
+
+    ## -----------------------------------------------------------------------
+    ## DDB EDM — Deutsche Digitale Bibliothek Europeana Data Model profile v1.0
+    ## Source: mirror_from/ddbedm-v1.0.ttl (anntanp/mocho ontology/ddbedm-v1.0.ttl, cls-D61)
+    ## Vocabulary only (cls-D60): module built by the custom rule in mocho.Makefile
+    ## -----------------------------------------------------------------------
+    - id: ddbedm
+      description: "Deutsche Digitale Bibliothek Europeana Data Model"
+      mirror_from: "file:///work/mirror_from/ddbedm-v1.0.ttl"
+      module_type: custom
+      terms_file: imports/ddbedm_terms.txt
+
+
+    ## -----------------------------------------------------------------------
+    ## RDA Core elements  (https://rdaregistry.info/Elements/c/)
+    ## Source: mirror_from/rda-5.4.9/xml/Elements/c.xml
+    ## -----------------------------------------------------------------------
+    - id: rdac
+      description: "RDA Work element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/c.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdac_terms.txt
+
+
+    ## -----------------------------------------------------------------------
+    ## RDA Work elements  (https://rdaregistry.info/Elements/w/)
+    ## Source: imports/rdaw_import.xml  (merged from xml/Elements/w*.xml)
+    ## -----------------------------------------------------------------------
+    - id: rdaw
+      description: "RDA Work element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/w.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdaw_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## RDA Expression elements  (https://rdaregistry.info/Elements/e/)
+    ## Source: mirror_from/rda-5.4.9/xml/Elements/e.xml
+    ## -----------------------------------------------------------------------
+    - id: rdae
+      description: "RDA Expression element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/e.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdae_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## RDA Manifestation elements  (https://rdaregistry.info/Elements/m/)
+    ## Source: mirror_from/rda-5.4.9/xml/Elements/m.xml
+    ## -----------------------------------------------------------------------
+    - id: rdam
+      description: "RDA Manifestation element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/m.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdam_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## RDA Item elements  (https://rdaregistry.info/Elements/i/)
+    ## Source: mirror_from/rda-5.4.9/xml/Elements/i.xml
+    ## -----------------------------------------------------------------------
+    - id: rdai
+      description: "RDA Item element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/i.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdai_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## RDA Agent elements  (https://rdaregistry.info/Elements/a/)
+    ## Source: mirror_from/rda-5.4.9/xml/Elements/a.xml
+    ## -----------------------------------------------------------------------
+    - id: rdaa
+      description: "RDA Agent element properties"
+      mirror_from: "file:///work/mirror_from/rda-5.4.9/xml/Elements/a.xml"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rdaa_terms.txt
+
+
+    ## -----------------------------------------------------------------------
+    ## RiC-O — Records in Contexts Ontology v1.1
+    ## (https://www.ica.org/standards/RiC/ontology#)
+    ## Source: mirror_from/RiC-O_1-1.rdf
+    ## -----------------------------------------------------------------------
+    - id: rico
+      description: "Records in Contexts Ontology v1.1"
+      mirror_from: "file:///work/mirror_from/RiC-O_1-1.rdf"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/rico_terms.txt
+  
+
+    ## -----------------------------------------------------------------------
+    ## ACO — Audio Commons Ontology  (https://w3id.org/ac-ontology/aco#)
+    ## Source: mirror_from/aco-1.2.3.owl
+    ## -----------------------------------------------------------------------
+    - id: aco
+      description: "Audio Commons Ontology"
+      mirror_from: "file:///work/mirror_from/aco-1.2.3.owl"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/aco_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## Music Ontology  (http://purl.org/ontology/mo/)
+    ## Source: mirror_from/musicontology.owl
+    ##
+    ## The upstream file (musicontology.n3) is N3 with 8 owl:imports pointing
+    ## to external ontologies (bio, event, ao, time, foaf, dcterms, frbr/core,
+    ## keys).  ROBOT cannot resolve these when offline and fails at the mirror
+    ## step.  The file is pre-converted to self-contained RDF/XML using:
+    ##   python scripts/convert_musicontology.py
+    ## which strips all owl:imports triples before serialising.
+    ## Re-run that script whenever the upstream N3 is updated.
+    ## -----------------------------------------------------------------------
+    - id: mo
+      description: "Music Ontology"
+      mirror_from: "file:///work/mirror_from/musicontology.owl"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/mo_terms.txt  
+
+    ## -----------------------------------------------------------------------
+    ## EBUCorePlus — EBU Core Metadata Schema Plus  (http://www.ebu.ch/metadata/ontologies/ebucoreplus#)
+    ## Source: mirror_from/ebucoreplus.owl  (Turtle, .owl extension)
+    ## -----------------------------------------------------------------------
+    - id: ebucoreplus
+      description: "EBU Core Metadata Schema Plus"
+      mirror_from: "file:///work/mirror_from/ebucoreplus.owl"
+      module_type: slme
+      module_type_slme: BOT
+      slme_individuals: "false"
+      terms_file: imports/ebucoreplus_terms.txt
+
+    ## -----------------------------------------------------------------------
+    ## OpenWEMI  (https://ns.dublincore.org/openwemi/)
+    ## Source: mirror_from/openwemi-20240119.ttl
+    ##
+    ## Unmodified copy of the normative vocabulary
+    ## https://dcmi.github.io/openwemi/ns/openWEMI.ttl (dct:date 2024/01/19),
+    ## sha256 9f9df6c5a1c9ad873b25be33d9a53df104ac22a36e9d4a9298f5d1370e5b18af.
+    ## Superclasses of the mocho WEMI hubs (cls-D01 level-specific WEMI axioms).
+    ##
+    ## The source types its properties only as rdf:Property.  After every
+    ## refresh, check how imports/openwemi_import.owl types them.
+    ## -----------------------------------------------------------------------
+    - id: openwemi
+      description: "OpenWEMI vocabulary (DCMI)"
+      mirror_from: "file:///work/mirror_from/openwemi-20240119.ttl"
+      module_type: mirror

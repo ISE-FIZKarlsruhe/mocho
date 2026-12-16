@@ -1,0 +1,206 @@
+Prefix(:=<https://w3id.org/mocho/imports/openwemi_import.owl#>)
+Prefix(dct:=<http://purl.org/dc/terms/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(skos:=<http://www.w3.org/2004/02/skos/core#>)
+Prefix(openwemi:=<https://ns.dublincore.org/openwemi/>)
+
+
+Ontology(<https://w3id.org/mocho/imports/openwemi_import.owl>
+<https://w3id.org/mocho/releases/2.0/imports/openwemi_import.owl>
+Annotation(owl:versionInfo "2026-12-15")
+
+Declaration(Class(openwemi:Endeavor))
+Declaration(Class(openwemi:Expression))
+Declaration(Class(openwemi:Item))
+Declaration(Class(openwemi:Manifestation))
+Declaration(Class(openwemi:Work))
+Declaration(ObjectProperty(dct:relation))
+Declaration(ObjectProperty(openwemi:expressedBy))
+Declaration(ObjectProperty(openwemi:expresses))
+Declaration(ObjectProperty(openwemi:instantiatedBy))
+Declaration(ObjectProperty(openwemi:instantiates))
+Declaration(ObjectProperty(openwemi:manifestedBy))
+Declaration(ObjectProperty(openwemi:manifests))
+Declaration(ObjectProperty(openwemi:relatedExpression))
+Declaration(ObjectProperty(openwemi:relatedItem))
+Declaration(ObjectProperty(openwemi:relatedManifestation))
+Declaration(ObjectProperty(openwemi:relatedWork))
+Declaration(AnnotationProperty(dct:description))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: openwemi:expressedBy (expressed by)
+
+AnnotationAssertion(dct:description openwemi:expressedBy "A relationship asserted from a Work to an Expression that expresses the Work."@en)
+AnnotationAssertion(rdfs:comment openwemi:expressedBy "An Expression of a Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:expressedBy <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:expressedBy "expressed by"@en)
+SubObjectPropertyOf(openwemi:expressedBy dct:relation)
+InverseObjectProperties(openwemi:expressedBy openwemi:expresses)
+ObjectPropertyDomain(openwemi:expressedBy openwemi:Work)
+ObjectPropertyRange(openwemi:expressedBy openwemi:Expression)
+
+# Object Property: openwemi:expresses (expresses)
+
+AnnotationAssertion(dct:description openwemi:expresses "A relationship asserted from an Expression to a Work that it expresses."@en)
+AnnotationAssertion(rdfs:comment openwemi:expresses "An Endeavor that expresses a Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:expresses <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:expresses "expresses"@en)
+SubObjectPropertyOf(openwemi:expresses dct:relation)
+ObjectPropertyDomain(openwemi:expresses openwemi:Expression)
+ObjectPropertyRange(openwemi:expresses openwemi:Work)
+
+# Object Property: openwemi:instantiatedBy (instantiated by)
+
+AnnotationAssertion(dct:description openwemi:instantiatedBy "A relationship asserted from a Work, an Expression, or a Manifestation to an Item."@en)
+AnnotationAssertion(rdfs:comment openwemi:instantiatedBy "An instantiation of a Manifestation, an Expression or a Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:instantiatedBy <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:instantiatedBy "instantiated by"@en)
+SubObjectPropertyOf(openwemi:instantiatedBy dct:relation)
+InverseObjectProperties(openwemi:instantiatedBy openwemi:instantiates)
+ObjectPropertyDomain(openwemi:instantiatedBy ObjectUnionOf(openwemi:Expression openwemi:Manifestation openwemi:Work))
+ObjectPropertyRange(openwemi:instantiatedBy openwemi:Item)
+
+# Object Property: openwemi:instantiates (instantiates)
+
+AnnotationAssertion(dct:description openwemi:instantiates "A relationship asserted from an Item to a Manifestation, an Expression, or a Work."@en)
+AnnotationAssertion(rdfs:comment openwemi:instantiates "An Endeavor that instantiates a Manifestation, an Expression or a Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:instantiates <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:instantiates "instantiates"@en)
+SubObjectPropertyOf(openwemi:instantiates dct:relation)
+ObjectPropertyDomain(openwemi:instantiates openwemi:Item)
+ObjectPropertyRange(openwemi:instantiates ObjectUnionOf(openwemi:Expression openwemi:Manifestation openwemi:Work))
+
+# Object Property: openwemi:manifestedBy (manifested by)
+
+AnnotationAssertion(dct:description openwemi:manifestedBy "A relationship asserted from a Work or an Expression to a Manifestation."@en)
+AnnotationAssertion(rdfs:comment openwemi:manifestedBy "A Manifestation of a Work or an Expression."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:manifestedBy <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:manifestedBy "manifested by"@en)
+SubObjectPropertyOf(openwemi:manifestedBy dct:relation)
+InverseObjectProperties(openwemi:manifestedBy openwemi:manifests)
+ObjectPropertyDomain(openwemi:manifestedBy ObjectUnionOf(openwemi:Expression openwemi:Work))
+ObjectPropertyRange(openwemi:manifestedBy openwemi:Manifestation)
+
+# Object Property: openwemi:manifests (manifests)
+
+AnnotationAssertion(dct:description openwemi:manifests "A relationship asserted from a Manifestation to an Expression or a Work."@en)
+AnnotationAssertion(rdfs:comment openwemi:manifests "An Endeavor that manifests an Expression or a Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:manifests <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:manifests "manifests"@en)
+SubObjectPropertyOf(openwemi:manifests dct:relation)
+ObjectPropertyDomain(openwemi:manifests openwemi:Manifestation)
+ObjectPropertyRange(openwemi:manifests ObjectUnionOf(openwemi:Expression openwemi:Work))
+
+# Object Property: openwemi:relatedExpression (related Expression)
+
+AnnotationAssertion(dct:description openwemi:relatedExpression "This provides a non-specific relationship between two Expressions. The specific relationship type can be defined as a sub-property of relatedExpression."@en)
+AnnotationAssertion(rdfs:comment openwemi:relatedExpression "An Expression that is related in some way to another Expression."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:relatedExpression <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:relatedExpression "related Expression"@en)
+SubObjectPropertyOf(openwemi:relatedExpression dct:relation)
+ObjectPropertyDomain(openwemi:relatedExpression openwemi:Expression)
+ObjectPropertyRange(openwemi:relatedExpression openwemi:Expression)
+
+# Object Property: openwemi:relatedItem (related Item)
+
+AnnotationAssertion(dct:description openwemi:relatedItem "This provides a non-specific relationship between two Items. The specific relationship type can be defined as a sub-property of relatedItem."@en)
+AnnotationAssertion(rdfs:comment openwemi:relatedItem "An Item that is related in some way to another Item."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:relatedItem <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:relatedItem "related Item"@en)
+SubObjectPropertyOf(openwemi:relatedItem dct:relation)
+ObjectPropertyDomain(openwemi:relatedItem openwemi:Item)
+ObjectPropertyRange(openwemi:relatedItem openwemi:Item)
+
+# Object Property: openwemi:relatedManifestation (related Manifestation)
+
+AnnotationAssertion(dct:description openwemi:relatedManifestation "This provides a non-specific relationship between two Manifestations. The specific relationship type can be defined as a sub-property of relatedManifestation."@en)
+AnnotationAssertion(rdfs:comment openwemi:relatedManifestation "A Manifestation that is related in some way to another Manifestation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:relatedManifestation <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:relatedManifestation "related Manifestation"@en)
+SubObjectPropertyOf(openwemi:relatedManifestation dct:relation)
+ObjectPropertyDomain(openwemi:relatedManifestation openwemi:Manifestation)
+ObjectPropertyRange(openwemi:relatedManifestation openwemi:Manifestation)
+
+# Object Property: openwemi:relatedWork (related Work)
+
+AnnotationAssertion(dct:description openwemi:relatedWork "This provides a non-specific relationship between two Works. The specific relationship type can be defined as a sub-property of relatedWork."@en)
+AnnotationAssertion(rdfs:comment openwemi:relatedWork "A Work that is related in some way to another Work."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:relatedWork <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:relatedWork "related Work"@en)
+SubObjectPropertyOf(openwemi:relatedWork dct:relation)
+ObjectPropertyDomain(openwemi:relatedWork openwemi:Work)
+ObjectPropertyRange(openwemi:relatedWork openwemi:Work)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: openwemi:Endeavor (Endeavor)
+
+AnnotationAssertion(rdfs:comment openwemi:Endeavor "A creation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:Endeavor <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:Endeavor "Endeavor"@en)
+
+# Class: openwemi:Expression (Expression)
+
+AnnotationAssertion(dct:description openwemi:Expression "Endeavors are made tangible through some kind of expression, such as text, sound, or a visual form. There may be more than one expression of a work of the same type or of different types."@en)
+AnnotationAssertion(rdfs:comment openwemi:Expression "A perceivable form of the creation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:Expression <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:Expression "Expression"@en)
+SubClassOf(openwemi:Expression openwemi:Endeavor)
+
+# Class: openwemi:Item (Item)
+
+AnnotationAssertion(dct:description openwemi:Item "An Item is a single instance of an Endeavor, something that can have a place on a shelf or a location online."@en)
+AnnotationAssertion(rdfs:comment openwemi:Item "An exemplar of a creation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:Item <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:Item "Item"@en)
+SubClassOf(openwemi:Item openwemi:Endeavor)
+
+# Class: openwemi:Manifestation (Manifestation)
+
+AnnotationAssertion(dct:description openwemi:Manifestation "A manifestation is an Endeavor that has been realized in some physical or digital form. A manifestation may be a single realization or a realization that is produced in multiple copies such as the publication of a music compact disk or the manufacture of a shirt."@en)
+AnnotationAssertion(rdfs:comment openwemi:Manifestation "The physical embodiment of a creation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:Manifestation <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:Manifestation "Manifestation"@en)
+SubClassOf(openwemi:Manifestation openwemi:Endeavor)
+
+# Class: openwemi:Work (Work)
+
+AnnotationAssertion(dct:description openwemi:Work "A work is an abstraction that represents the concepts behind an Endeavor. Each metadata community will have a different definition of Work, but it should be the broadest definition of the Endeavors being described."@en)
+AnnotationAssertion(rdfs:comment openwemi:Work "An abstract notion of an artistic or intellectual creation."@en)
+AnnotationAssertion(rdfs:isDefinedBy openwemi:Work <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:Work "Work"@en)
+SubClassOf(openwemi:Work openwemi:Endeavor)
+
+
+AnnotationAssertion(dct:description openwemi:commonEndeavor "commonEndeavour is intended to define a relationship between two resources that may or may not be modeled as OpenWEMI. This makes it possible to assert that a resource modeled using a vocabulary that does not use the  entity model explicitly is describing the same Work, Expression, Manifestation, and/or Item as another resource."@en)
+AnnotationAssertion(rdfs:comment openwemi:commonEndeavor "Relates any two resources that are or contain the same endeavor.")
+AnnotationAssertion(rdfs:isDefinedBy openwemi:commonEndeavor <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:commonEndeavor "common Endeavor"@en)
+AnnotationAssertion(dct:description openwemi:commonExpression "commonExpression is intended to define a relationship between two resources that may or may not be modeled as OpenWEMI. This makes it possible to assert that a resource modeled using a vocabulary that does not use the OpenWEMI entity model explicitly is describing the Expression as another resource."@en)
+AnnotationAssertion(rdfs:comment openwemi:commonExpression "Relates any two resources that are or contain the same Expression.")
+AnnotationAssertion(rdfs:isDefinedBy openwemi:commonExpression <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:commonExpression "common Expression"@en)
+AnnotationAssertion(dct:description openwemi:commonItem "commonItem is intended to define a relationship between two resources that may or may not be modeled as OpenWEMI. This makes it possible to assert that a resource modeled using a vocabulary that does not use the OpenWEMI entity model explicitly is describing the same Item as another resource."@en)
+AnnotationAssertion(rdfs:comment openwemi:commonItem "Relates any two resources that are or contain the same Item.")
+AnnotationAssertion(rdfs:isDefinedBy openwemi:commonItem <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:commonItem "common Item"@en)
+AnnotationAssertion(dct:description openwemi:commonManifestation "commonManifestation is intended to define a relationship between two resources that may or may not be modeled as OpenWEMI. This makes it possible to assert that a resource modeled using a vocabulary that does not use the OpenWEMI entity model explicitly is describing the same Manifestation as another resource."@en)
+AnnotationAssertion(rdfs:comment openwemi:commonManifestation "Relates any two resources that are or contain the same Manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy openwemi:commonManifestation <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:commonManifestation "common Manifestation"@en)
+AnnotationAssertion(dct:description openwemi:commonWork "commonWork is intended to define a relationship between two resources that may or may not be modeled as OpenWEMI. This makes it possible to assert that a resource modeled using a vocabulary that does not use the OpenWEMI entity model explicitly is describing the same Work as another resource."@en)
+AnnotationAssertion(rdfs:comment openwemi:commonWork "Relates any two resources that are or contain the same Work.")
+AnnotationAssertion(rdfs:isDefinedBy openwemi:commonWork <https://ns.dublincore.org/openwemi/>)
+AnnotationAssertion(rdfs:label openwemi:commonWork "common Work"@en)
+)

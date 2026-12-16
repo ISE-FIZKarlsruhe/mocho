@@ -1,0 +1,110 @@
+# Changelog
+
+## [v2.0] — unreleased
+
+v2.0 is not backward compatible with v1.x: the namespace, several property names and the set of source ontologies change. `mappings/v1-to-v2.sssom.tsv` maps each v1.x term to its v2.0 term; the v1.x IRIs are not kept in v2.0.
+
+### Why
+
+v1.0 defined each WEMI hub by a covering axiom (`mocho:Work` ⊑ `mo:MusicalWork` ⊔ `frbr:Work` ⊔ `crm:E89_Propositional_Object` ⊔ …). A covering axiom constrains the hub, not its members: no member instance is inferred to be at the hub, and records typed only with the hub are not flagged. v1.1 development reversed the direction (source class ⊑ hub, `2a19102`), which exposed two faults (`cls-D01 level-specific WEMI axioms`):
+
+1. **Level axioms on general classes.** With `E89` ⊑ Work, `E73` ⊑ Expression and ⊑ Manifestation (`eee0cd4`), `E24` ⊑ Item, and CIDOC CRM's own `E73` ⊑ `E89`, a reasoner typed every information object, LRMoo's `F2` and `F3` included, as a Work, an Expression and a Manifestation at once.
+2. **Disjoint levels.** FRBR Core could not serve as the top of the hubs: its four levels are pairwise disjoint, and RiC-O's `rico:RecordResource` (Work and Expression) and `rico:Instantiation` (Manifestation and Item) cannot sit under disjoint levels.
+
+Before the v1.1 tag, `8856b44` and `f443fc4` stated level axioms only for classes their own source defines at a level, connected CIDOC CRM through LRMoo F1/F2/F3/F5, put the hubs under OpenWEMI and replaced the covering axioms by a SHACL warning; the v1.1 entry below does not list these. v2.0 retires the ontologies that no longer fit and makes every MOCHO term a hub between a generic top and the source terms (`cls-D03 hub rule`).
+
+### Removed
+
+- **VRA Core** (`d17fec0`, `cls-D02 VRA retired`): the museum object side had moved to CIDOC CRM (`s6-D02 CRM object side`), and the four VRA level axioms (`vra:Collection`, `vra:Image`, `vra:Work` ⊑ `mocho:Work`; `vra:Inscription` ⊑ `mocho:Expression`) broke the v1.1 level rule. Depiction moves to the hub `mocho:depicts`, with `crm:P62_depicts` below it.
+- **FaBiO** (`d17fec0`, `cls-D04 FRBR Core retired` decision 2): builds on FRBR Core; `fabio:Item` ⊑ `mocho:Item` and the four `fabio:` link-property axioms removed; FaBiO properties map to MOCHO in SSSOM only.
+- **FRBR Core** (`78c9f30`, `cls-D04`): import and every `frbr:` axiom removed; FRBR Core links stripped from the MO and AcO modules (`cls-D65 MO/AcO re-aligned with OpenWEMI`). Six classes (`frbr:ResponsibleEntity`, `Person`, `CorporateBody`, `Place`, `Concept`, `Event`) are declared by IRI, with their FRBR Core labels and definitions, as tops of MOCHO's context classes.
+- **DoCO** (`78c9f30`, `cls-D05 DoCO retired`): library parts stay `rdac:C10007` "Manifestation", linked by the RDA whole-part properties; the kind of part is the DDB hierarchy-type concept.
+- **LIO** (`78c9f30`, `tgdk-D18 LIO import dropped`): no longer maintained, and its levels of representation cannot express a chain of reproduction and derivation.
+- **Four classes** (`55f355a`, `cls-D75 v1 → v2 SSSOM rows and successors`): `mocho:ImageManifestation` (`cls-D28`), `mocho:ImageObject`, `mocho:ImageWork` (`cls-D49`) and `mocho:ImmovableWork` (`cls-D22`). `mappings/v1-to-v2.sssom.tsv` maps each to its broader successor by `skos:broadMatch`: the first two to `mocho:Manifestation`, the last two to `mocho:Work`. A Media Library image record is now a `mocho:Item` with its own `mocho:Work`; built heritage is also `mocho:ImmovableHeritage` (`cls-D21`).
+- **Music Ontology performance terms** (`d9af400`, `cls-D70 playbill performances`): `mo:performance_of`, `mo:performed_in`, `mo:usedInPerformance` and `mo:usesWork` leave the MO module. A playbill documents a performance by `crm:P70_documents`; `lrmoo:R80_performed` links the `lrmoo:F31_Performance` to the Work.
+
+### Changed
+
+- **Namespace** (`4df23d0`, `cls-D27 namespace move`): `https://ise-fizkarlsruhe.github.io/ddbkg/mocho#` → `https://w3id.org/mocho#`; ontology IRI `https://w3id.org/mocho/mocho.owl`; import IRIs `https://w3id.org/mocho/imports/<name>_import.owl`; `owl:priorVersion` points to v1.1.
+- **Licence** (`4df23d0`): CC BY 4.0 for MOCHO's own terms and axioms.
+- **Work–Manifestation link** (`64c88bc`, `cls-D06 property naming rule` decision 2): `mocho:isManifestationOf` → `mocho:manifests`, `mocho:hasManifestation` → `mocho:manifestedBy`, below `openwemi:manifests` / `openwemi:manifestedBy`; domain and range replaced by `schema:domainIncludes` / `schema:rangeIncludes` hints.
+- **The other WEMI and descriptive link properties** (`55f355a`, `cls-D06 property naming rule` decisions 2, 4 and 6): `isRealizationOf` / `hasRealization` → `mocho:expresses` / `mocho:expressedBy`; `isEmbodimentOf` / `hasEmbodiment` → `mocho:embodies` / `mocho:embodiedBy`; `isExemplarOf` / `hasExemplar` → `mocho:exemplifies` / `mocho:exemplifiedBy`; `isRepresentationOf` / `hasRepresentation` → `mocho:represents` / `mocho:representedBy`; `isAdaptationOf` / `hasAdaptation` → `mocho:adapts` / `mocho:adaptedBy`; `contributor` → `mocho:hasContributor`; v1.0's `creator` and `publisher` → `mocho:hasCreator` and `mocho:hasPublisher`. Each pair sits under its OpenWEMI relation; none has a domain or range.
+- **Edit file rebuilt from the frozen class design** (`55f355a`, with `a01b7b5` time span and `f812115` part hubs): `mocho-edit.owl` carries the class decisions up to `cls-D73`: hubs for agents, places, identifiers, time spans, parts and heritage, RDA object and datatype variants as hub members, and the vocnet concepts as individuals.
+- **DDB-EDM** (`aa47560`, `cls-D60 EDM and DDB-EDM as vocabulary only`): imported as vocabulary only, without its logical axioms; `dcterms:PeriodOfTime` is declared a class (`fc3765a`, `cls-D62`).
+- **Hierarchy type** (`24caf5e`, `cls-D23 mocho:hierarchyType`): `mocho:hierarchyType`, an object property to the vocnet hierarchy-type concept, replaces `ddb:hierarchyType`; `mocho:sector` and `mocho:mediaType` lose their domain.
+- **Titles, identifiers and DC agent elements** (`cc5587b`, `cls-D76 dc titles and identifiers`): `dc:title`, `dc:identifier`, `dcterms:alternative`, `dc:creator`, `dc:contributor` and `dc:publisher` are declared data properties; `dcterms:alternative` and `rico:title` ⊑ `dc:title`, `rico:identifier` ⊑ `dc:identifier`. DDB-EDM v1.0 follows MOCHO's kinds (`60b8dea`): `dc:title` and `dc:identifier` become data properties, `dcterms:relation` and `dcterms:subject` object properties, `dcterms:title` an annotation property.
+- **Time-span bounds** (`e2805d4`, `cls-D70 playbill performances`): `edm:begin` and `edm:end` are declared data properties, as in DDB-EDM v1.0, so the playbill performance's time span (`edm:occurredAt` to an `edm:TimeSpan`) uses only declared terms.
+- **ROBOT report profile** (`3e83746`, `cls-D72 labels and repeats`): `src/ontology/profile.txt` reports a second `rdfs:label` (the display label) as WARN, not ERROR.
+- **Imports** (`c634454`, `2b026a4`): RiC-O and OpenWEMI refreshed; every axiom stripped from an import is listed with its reason in `src/ontology/imports/stripped-terms.tsv`.
+- **Documentation** (`widoco-sections/`): rewritten for v2.0 (WEMI levels, hubs, class structure, property hubs, changes from v1.x); the v1.x figures replaced by SVG figures.
+
+### Added
+
+- **SSSOM sets** (`dd9723c`, `cls-D75`): `mappings/v1-to-v2.sssom.tsv` (one row per v1.x term, 36 rows) and `mappings/mocho-members.sssom.tsv` (hub members and SKOS matches, 127 rows), both at `https://w3id.org/mocho/mappings/`.
+- **Heritage level shape** (`9f678a5`, `cls-D47 heritage level by SHACL`): `src/shapes/mocho-heritage-wemi.shacl.ttl` requires tangible heritage to be also `mocho:Item` and intangible heritage `mocho:Work`, as validation, not inference.
+
+### Known issues
+
+- **IRI identifiers in DDB-EDM data**: GeMeA's `graph/ddbedm` writes some `dc:identifier` values as IRIs; with `dc:identifier` a data property in v2.0, that graph is outside OWL 2 DL when checked together with v2.0. `graph/mocho` writes them as `"<IRI>"^^xsd:anyURI` (`cls-D76`).
+- **DDB-EDM v1.0 on its own is not OWL 2 DL**: DCMI's `dcterms:issued` dates on its terms, undeclared `dcam:` and `ore:` terms, and declarations of `rdf:type` and `rdf:value`. Loading it with v2.0 adds no further violation.
+
+## [v1.1] — 2026-04-28
+
+### Added
+
+**Prefixes and declarations (Changes 1–2)**
+- Prefixes `vocnet-sparte:` (`http://ddb.vocnet.org/sparte/`) and `vocnet-mt:` (`http://ddb.vocnet.org/medientyp/`)
+- 15 declarations: 2 ObjectProperties (`mocho:sector`, `mocho:mediaType`) + 7 sparte + 6 mediatype named individuals
+
+**New data property (Change 10)**
+- `mocho:mimeType` — MIME type of the digital binary associated with a WebResource; domain `edm:WebResource`, range `xsd:string`; sourced from `binaries.binary[].mimetype` in the DDB JSON API (non-EDM field); distinct from `mocho:mediaType` (vocnet concept IRI / semantic category)
+
+**New object properties (Change 3)**
+- `mocho:sector` — links ProvidedCHO to DDB sparte concept; domain `edm:ProvidedCHO`, range `skos:Concept`; emitted by transform from provider-info.domains (not present as a direct triple in raw EDM)
+- `mocho:mediaType` — links ProvidedCHO to DDB medientyp concept; domain `edm:ProvidedCHO`, range `skos:Concept`; emitted by transform from `edm.RDF.Concept[].about` (not present as a direct triple in raw EDM)
+
+**Named individual labels (Change 4)**
+- 13 English `rdfs:label` annotations: sparte001–007 (Archive, Library, Monument Preservation, Research, Media Library, Museum, Others) and mt001/002/003/005/007/010 (Audio, Photo, Text, Video, No digital representation, 3D Model)
+
+**RDA/MO/RiC-O subproperty alignments — Pattern 2 (Change 6)**
+- `rdaw:P10078` ⊑ `mocho:hasRealization`; `mo:performed_in` ⊑ `mocho:hasRealization`
+- `rdae:P20231` ⊑ `mocho:isRealizationOf`
+- `rdae:P20059` ⊑ `mocho:hasEmbodiment`; `rico:hasOrHadInstantiation` ⊑ `mocho:hasEmbodiment`
+- `rdam:P30139` ⊑ `mocho:isEmbodimentOf`
+- `rdam:P30103` ⊑ `mocho:hasExemplar`
+- `rdai:P40049` ⊑ `mocho:isExemplarOf`
+- `rdaw:P10072` ⊑ `mocho:hasManifestation`
+- `rdam:P30135` ⊑ `mocho:isManifestationOf`
+- `rdae:P20300` and `rdai:P40070` omitted — declared as `AnnotationProperty` in RDA imports; OWL 2 DL punning violation. See ADR §10.
+
+**Upward SubClassOf axioms — Pattern 1 (Change 7)**
+- mocho:Work (10): `mo:MusicalWork`, `frbr:Work`, `vra:Collection`, `vra:Image`, `vra:Work`, `crm:E89_Propositional_Object`, `ec:EditorialWork`, `rico:Record`, `rico:RecordResource`, `rico:RecordSet`
+- mocho:Expression (9): `mo:MusicalExpression`, `frbr:Expression`, `vra:Inscription`, `rdac:C10006`, `crm:E73_Information_Object`, `aco:AudioExpression`, `rico:Record`, `rico:RecordResource`, `rico:RecordSet`
+- mocho:Manifestation (7): `mo:MusicalManifestation`, `mo:Record`, `frbr:Manifestation`, `rdac:C10007`, `ec:MediaResource`, `aco:AudioManifestation`, `rico:Instantiation`
+- mocho:Item (6): `mo:MusicalItem`, `fabio:Item`, `rdac:C10003`, `crm:E24_Physical_Human-Made_Thing`, `aco:AudioItem`, `rico:Instantiation`
+
+### Fixed
+
+**Subproperty direction — Pattern 2 (Change 5)**
+- Inverted 10 wrong-direction SubObjectPropertyOf axioms: `hasEmbodiment`, `hasExemplar`, `hasManifestation`, `hasRealization`, `hasRepresentation`, `isEmbodimentOf`, `isExemplarOf`, `isManifestationOf`, `isRealizationOf`, `isRepresentationOf` were incorrectly declared as subproperties of FRBR/FaBiO; corrected so that FRBR/FaBiO properties are subproperties of mocho
+- Not changed: `hasAdaptation`, `isAdaptationOf`, `relatedEndeavor` (direction is correct — mocho is correctly more specific than `frbr:relatedEndeavour`)
+
+### Changed
+
+**Reasoner (Change 8)**
+- Reasoner remains HermiT — ODK 1.6 / ROBOT v1.9.8 supports only ELK, HermiT, and JFact via `robot reason --reasoner`; Openllet/Konclude not available. No change from v1.0.
+
+**New native mocho classes (Change 9)**
+- `mocho:ImmovableWork` (`rdfs:subClassOf mocho:Work`) — built heritage ProvidedCHOs (Baudenkmal, Wohnhaus, Denkmal); analogous to CIDOC-CRM E25 Human-Made Feature. Source: `goethe-faust/notes/image-type-class-mapping.md` §1.4 Group D.
+- `mocho:ImageWork` and `mocho:ImageObject` class blocks already present in initial v1.1 commit.
+
+**RDA bridge axioms on RDA's object variants (2026-11-28, `tgdk-D19 RDA object variant`)**
+- The 8 RDA sub-property axioms of Pattern 2 now name RDA's object variant instead of the canonical element: `rdae:P20059` "has manifestation of expression", `rdam:P30103` "has exemplar of manifestation", `rdaw:P10072` "has manifestation of work", `rdaw:P10078` "has expression of work", `rdam:P30139` "has expression manifested", `rdai:P40049` "has manifestation exemplified", `rdam:P30135` "has work manifested", `rdae:P20231` "has work expressed" (e.g. `<http://rdaregistry.info/Elements/w/object/P10072>` ⊑ `mocho:hasManifestation`)
+- The 8 object variants are declared object properties in mocho-edit.owl, with `rdfs:label` and `rdfs:comment`; RDA types them only as `rdf:Property`, and the build does not mirror RDA's object files
+- Reason: RDA's canonical elements are imported as annotation properties, so a sub-property axiom under a mocho object property breaks OWL 2 DL once the element is in an import (the earlier case of `rdae:P20300` "has related item of expression" and `rdai:P40070` "has related expression of item"); OWL 2 DL profile check passes after the change
+
+---
+
+## [v1.0] — 2026-04-22
+
+Initial release. WEMI alignment for DDB-EDM ProvidedCHO across RDA, FaBiO, FRBR, Music Ontology, ACO, CIDOC-CRM, VRA Core, LIO, DoCO, RiC-O.

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:cc="http://creativecommons.org/ns#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:reg="http://metadataregistry.org/uri/profile/regap/" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:vann="http://purl.org/vocab/vann/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+<!-- Scheme: ROF Interaction -->
+    <skos:ConceptScheme rdf:about="http://rdaregistry.info/termList/rofin">
+        <dc:title xml:lang="en">ROF Interaction</dc:title>
+    <dc:description xml:lang="en">Concepts for a capacity to respond to actions performed by the user in relation to the content of the resource.</dc:description>
+        <vann:preferredNamespacePrefix>rofin</vann:preferredNamespacePrefix>
+        
+        
+        
+        <dc:rights xml:lang="en">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        <cc:licence rdf:resource="https://creativecommons.org/licenses/by/4.0/deed.en_US"/>
+        <dc:creator>RDA Steering Committee</dc:creator>
+        <dc:contributor>RSC Technical Working Group</dc:contributor>
+        <dc:publisher>ALA Digital Reference</dc:publisher>
+        <dc:type rdf:resource="http://rdaregistry.info/termList/RDALinkedDataWork/1002"/>
+    
+        
+        
+        <dc:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2015-05-22</dc:issued>
+    
+        
+        
+    
+        
+        
+        <dc:title xml:lang="fi">ROFin vuorovaikutus</dc:title>
+        <dc:description xml:lang="fi">Käsitteet kyvylle vastata aineiston sisältöön yhteydessä olevan käyttäjän toimintoihin.</dc:description>
+        <dc:rights xml:lang="fi">Copyright © 2020 American Library Association, Canadian Federation of Library Associations ja CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+    <dc:rights xml:lang="fr">Copyright © 2020 American Library Association, Fédération canadienne des associations de bibliothèques et CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="ar">تفاعل الإطار المشترك لتصنيف المصادر أونكس/ وام</dc:title>
+        <dc:description xml:lang="ar">مفاهيم للقدرة على الاستجابة للإجراءات التي يتخذها المستخدم بشأن محتوى المصدر.</dc:description>
+        <dc:rights xml:lang="ar">حقوق النشر© 2020، جمعية المكتبات الأمريكية، والاتحاد الكندي لجمعيات المكتبات، والمعهد القانوني للمكتبات ومهنيي المعلومات</dc:rights>
+        <dc:title xml:lang="de">ROF-Vokabular für Interaktionen</dc:title>
+        <dc:description xml:lang="de">Begriffe für eine Funktion, auf Aktionen des Benutzenden in Bezug auf den Inhalt der Ressource zu reagieren.</dc:description>
+        <dc:rights xml:lang="de">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        
+    <dc:title xml:lang="zh-Hans-CN">ROF交互性</dc:title>
+        <dc:description xml:lang="zh-Hans-CN">用于响应使用者所实施的与资源内容有关的行动的能力的概念</dc:description>
+        <dc:rights xml:lang="zh-Hans-CN">版权 ? 2020 美国图书馆协会、加拿大图书馆协会联盟、英国图书馆和信息从业人员学会</dc:rights>
+        <dc:title xml:lang="fr">Interaction CRO</dc:title>
+        <dc:description xml:lang="fr">Concepts décrivant une capacité à répondre aux actions effectuées par l’usager en rapport avec le contenu de la ressource.</dc:description>
+        <dc:title xml:lang="hu">ROF-interakció</dc:title>
+        <dc:description xml:lang="hu">A felhasználó által a forrás tartalmával kapcsolatban végrehajtott műveletekre való válaszadottságokra vonatkozó fogalmak.</dc:description>
+        <dc:rights xml:lang="hu">Copyright © 2020 American Library Association, Canadian Federation of Library Associations, and CILIP: Chartered Institute of Library and Information Professionals</dc:rights>
+        
+        <dc:title xml:lang="tr">ROF Etkileşimi</dc:title>
+        <dc:description xml:lang="tr">Kaynağın içeriğiyle ilgili olarak kullanıcı tarafından gerçekleştirilen eylemlere yanıt verme kapasitesine yönelik kavramlar</dc:description>
+        <owl:versionInfo>v5.4.9</owl:versionInfo>
+        <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-10-03</dc:modified>
+        <dc:title xml:lang="es">Interacción ROF</dc:title>
+        <dc:description xml:lang="es">Conceptos de capacidad de respuesta a acciones realizadas por el usuario en relación con el contenido del recurso.</dc:description>
+        <dc:rights xml:lang="es">Copyright © 2020 Asociación Estadounidense de Bibliotecas, Federación Canadiense de Asociaciones de Bibliotecas y CILIP: Instituto Colegiado de Profesionales de la Información y Bibliotecas</dc:rights>
+    </skos:ConceptScheme>
+
+<!-- Concept: interactive  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofin/T1001" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofin"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6951"/>
+      <skos:prefLabel xml:lang="en">interactive</skos:prefLabel>
+      <skos:definition xml:lang="en">The content responds to actions performed by the user (e.g., searches, commands, selections).</skos:definition>
+    <skos:definition xml:lang="nl">De content reageert op acties uitgevoerd door de gebruiker (bijv. zoekacties, commando's, selecties).</skos:definition>
+        <skos:prefLabel xml:lang="nl">interactief</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">interaktiivinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö vastaa käyttäjän toimintoja (esim. hakuja, komentoja, valintoja).</skos:definition>
+    <skos:prefLabel xml:lang="ar">التفاعل</skos:prefLabel>
+        <skos:definition xml:lang="ar">يستجيب المحتوى للإجراءات التي يقوم بها المستخدم (مثل عمليات البحث والأوامر والاختيارات).</skos:definition>
+        <skos:prefLabel xml:lang="de">interaktiv</skos:prefLabel>
+        <skos:definition xml:lang="de">Der Inhalt reagiert auf die vom Benutzenden durchgeführten Aktionen (zum Beispiel Suchen, Befehle, Auswahl).</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">交互式</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">内容对使用者的行为（检索、使用命令、做出选择）作出响应</skos:definition>
+        <skos:prefLabel xml:lang="fr">interactif</skos:prefLabel>
+        <skos:definition xml:lang="fr">Le contenu répond aux actions effectuées par l’usager (par exemple, des recherches, des commandes, des choix).</skos:definition>
+        <skos:prefLabel xml:lang="hu">interaktív</skos:prefLabel>
+        <skos:definition xml:lang="hu">A tartalom válaszol a felhasználó által végrehajtott műveletekre (pl. keresés, utasítás, kiválasztás).</skos:definition>
+        <skos:prefLabel xml:lang="tr">etkileşimli</skos:prefLabel>
+        <skos:definition xml:lang="tr">İçerik, kullanıcı tarafından gerçekleştirilen eylemlere (ör. aramalar, komutlar, seçimler) yanıt verir.</skos:definition>
+        <skos:prefLabel xml:lang="es">interactivo</skos:prefLabel>
+        <skos:definition xml:lang="es">El contenido responde a acciones realizadas por el usuario (por ejemplo, búsquedas, comandos, selecciones).</skos:definition>
+    </skos:Concept>
+<!-- Concept: non-interactive  -->
+    <skos:Concept rdf:about="http://rdaregistry.info/termList/rofin/T1002" xml:lang="en">
+      <skos:inScheme rdf:resource="http://rdaregistry.info/termList/rofin"/>
+      <reg:status rdf:resource="http://metadataregistry.org/uri/RegStatus/1001"/>
+      <reg:identifier rdf:resource="http://metadataregistry.org/concepts/6952"/>
+      <skos:prefLabel xml:lang="en">non-interactive</skos:prefLabel>
+      <skos:definition xml:lang="en">The content does not respond to actions performed by the user.</skos:definition>
+    <skos:definition xml:lang="nl">De content reageert niet op acties uitgevoerd door de gebruiker.</skos:definition>
+        <skos:prefLabel xml:lang="nl">niet interactief</skos:prefLabel>
+        <skos:prefLabel xml:lang="fi">ei-interaktiivinen</skos:prefLabel>
+        <skos:definition xml:lang="fi">Sisältö ei vastaa käyttäjän toimintoja.</skos:definition>
+    <skos:prefLabel xml:lang="ar">غير تفاعلي</skos:prefLabel>
+        <skos:definition xml:lang="ar">المحتوى لا يستجيب للإجراءات التي يقوم بها المستخدم.</skos:definition>
+        <skos:prefLabel xml:lang="de">nicht interaktiv</skos:prefLabel>
+        <skos:definition xml:lang="de">Der Inhalt reagiert nicht auf die vom Benutzenden durchgeführten Aktionen.</skos:definition>
+    <skos:prefLabel xml:lang="zh-Hans-CN">非交互式</skos:prefLabel>
+        <skos:definition xml:lang="zh-Hans-CN">内容不对使用者的行为作出响应。</skos:definition>
+        <skos:prefLabel xml:lang="fr">non interactif</skos:prefLabel>
+        <skos:definition xml:lang="fr">Le contenu ne répond pas aux actions effectuées par l’usager.</skos:definition>
+        <skos:prefLabel xml:lang="hu">nem-interaktív</skos:prefLabel>
+        <skos:definition xml:lang="hu">A tartalom nem válaszol a felhasználó által végrehajtott műveletekre.</skos:definition>
+        <skos:prefLabel xml:lang="tr">Etkileşimsiz</skos:prefLabel>
+        <skos:definition xml:lang="tr">İçerik, kullanıcı tarafından gerçekleştirilen işlemlere yanıt vermez.</skos:definition>
+        <skos:prefLabel xml:lang="es">No interactivo</skos:prefLabel>
+        <skos:definition xml:lang="es">El contenido no responde a acciones realizadas por el usuario.</skos:definition>
+    </skos:Concept>
+
+<!-- Status properties used in this document  -->
+    <skos:Concept rdf:about="http://metadataregistry.org/uri/RegStatus/1001">
+        <skos:prefLabel xml:lang="en">Published</skos:prefLabel>
+    </skos:Concept>
+
+</rdf:RDF>

@@ -1,0 +1,1215 @@
+Prefix(:=<https://w3id.org/mocho/imports/mo_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/mo_import.owl>
+<https://w3id.org/mocho/releases/2026-12-16/imports/mo_import.owl>
+Annotation(owl:versionInfo "2026-12-16")
+
+Declaration(Class(<http://purl.org/NET/c4dm/event.owl#Event>))
+Declaration(Class(<http://purl.org/ontology/mo/AnalogSignal>))
+Declaration(Class(<http://purl.org/ontology/mo/Arrangement>))
+Declaration(Class(<http://purl.org/ontology/mo/Arranger>))
+Declaration(Class(<http://purl.org/ontology/mo/Composer>))
+Declaration(Class(<http://purl.org/ontology/mo/Composition>))
+Declaration(Class(<http://purl.org/ontology/mo/Conductor>))
+Declaration(Class(<http://purl.org/ontology/mo/CorporateBody>))
+Declaration(Class(<http://purl.org/ontology/mo/DigitalSignal>))
+Declaration(Class(<http://purl.org/ontology/mo/Label>))
+Declaration(Class(<http://purl.org/ontology/mo/Libretto>))
+Declaration(Class(<http://purl.org/ontology/mo/Listener>))
+Declaration(Class(<http://purl.org/ontology/mo/Lyrics>))
+Declaration(Class(<http://purl.org/ontology/mo/Membership>))
+Declaration(Class(<http://purl.org/ontology/mo/Movement>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicArtist>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicGroup>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalExpression>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalItem>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalManifestation>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalWork>))
+Declaration(Class(<http://purl.org/ontology/mo/Performance>))
+Declaration(Class(<http://purl.org/ontology/mo/Performer>))
+Declaration(Class(<http://purl.org/ontology/mo/PublishedLibretto>))
+Declaration(Class(<http://purl.org/ontology/mo/PublishedLyrics>))
+Declaration(Class(<http://purl.org/ontology/mo/PublishedScore>))
+Declaration(Class(<http://purl.org/ontology/mo/Record>))
+Declaration(Class(<http://purl.org/ontology/mo/Recording>))
+Declaration(Class(<http://purl.org/ontology/mo/RecordingSession>))
+Declaration(Class(<http://purl.org/ontology/mo/Release>))
+Declaration(Class(<http://purl.org/ontology/mo/ReleaseEvent>))
+Declaration(Class(<http://purl.org/ontology/mo/ReleaseStatus>))
+Declaration(Class(<http://purl.org/ontology/mo/ReleaseType>))
+Declaration(Class(<http://purl.org/ontology/mo/Score>))
+Declaration(Class(<http://purl.org/ontology/mo/Signal>))
+Declaration(Class(<http://purl.org/ontology/mo/SignalGroup>))
+Declaration(Class(<http://purl.org/ontology/mo/SoloMusicArtist>))
+Declaration(Class(<http://purl.org/ontology/mo/Sound>))
+Declaration(Class(<http://purl.org/ontology/mo/SoundEngineer>))
+Declaration(Class(<http://purl.org/ontology/mo/Track>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Agent>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Group>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Organization>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Person>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#agent>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#factor>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#isAgentIn>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#isFactorOf>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#producedIn>))
+Declaration(ObjectProperty(<http://purl.org/NET/c4dm/event.owl#product>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/arranged_in>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/arrangement_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/artist>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/availableAs>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/available_as>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/compilation_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/compiled>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/compiler>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/composed_in>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/composer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/conducted>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/conductor>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/derived_from>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/djmixed>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/djmixed_by>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/engineer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/engineered>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/exchange_item>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/group>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/has_track>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/interpreter>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/item>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/listened>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/listener>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/lyrics>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/movement>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/other_release_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/performed>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/performer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/possess_item>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/preview>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/produced>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/produced_signal>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/produced_signal_group>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/produced_sound>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/produced_work>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/producer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/producesSignal>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/producesSound>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/producesWork>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/productOfComposition>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/publicationOf>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/publication_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/published>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/publishedAs>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/published_as>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/publisher>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/record>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/recordedAs>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/recorded_as>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/recorded_in>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/recording_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/records>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/release>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/remixed>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/remixer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sampled>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sampledVersionOf>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sampled_version>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sampled_version_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sampler>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/sell_item>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/signal>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/singer>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/track>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/translation_of>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/tribute_to>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/usedInRecording>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/usesSound>))
+Declaration(ObjectProperty(<http://purl.org/ontology/mo/want_item>))
+Declaration(ObjectProperty(<http://purl.org/vocab/bio/0.1/event>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/album>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/audiobook>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/bootleg>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/compilation>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/ep>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/interview>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/live>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/official>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/promotion>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/remix>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/single>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/soundtrack>))
+Declaration(NamedIndividual(<http://purl.org/ontology/mo/spokenword>))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://purl.org/ontology/mo/arranged_in> (arranged in)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/arranged_in> "
+        Associates a work to an arrangement event where it was arranged
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/arranged_in> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/arranged_in> "arranged in")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/arranged_in> <http://purl.org/NET/c4dm/event.owl#isFactorOf>)
+InverseObjectProperties(<http://purl.org/ontology/mo/arranged_in> <http://purl.org/ontology/mo/arrangement_of>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/arranged_in> <http://purl.org/ontology/mo/MusicalWork>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/arranged_in> <http://purl.org/ontology/mo/Arrangement>)
+
+# Object Property: <http://purl.org/ontology/mo/arrangement_of> (arrangement of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/arrangement_of> "
+                Associates an arrangement event to a work
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/arrangement_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/arrangement_of> "arrangement of")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/arrangement_of> <http://purl.org/NET/c4dm/event.owl#factor>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/arrangement_of> <http://purl.org/ontology/mo/Arrangement>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/arrangement_of> <http://purl.org/ontology/mo/MusicalWork>)
+
+# Object Property: <http://purl.org/ontology/mo/artist> (artist)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/artist> "Relates a membership event with the corresponding artist")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/artist> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/artist> "artist")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/artist> <http://purl.org/ontology/mo/Membership>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/artist> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/availableAs> (<http://purl.org/ontology/mo/availableAs>)
+
+EquivalentObjectProperties(<http://purl.org/ontology/mo/availableAs> <http://purl.org/ontology/mo/available_as>)
+
+# Object Property: <http://purl.org/ontology/mo/available_as> (<http://purl.org/ontology/mo/available_as>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/available_as> "
+        Relates a musical manifestation to a musical item (this album, and my particular cd). By using
+        this property, there is no assumption on wether the full content is available on the linked item.
+        To be explicit about this, you can use a sub-property, such as mo:item (the full manifestation
+        is available on that item) or mo:preview (only a part of the manifestation is available on
+        that item).
+
+        This is a subproperty of frbr:examplar.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/available_as> <http://purl.org/ontology/mo/>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/available_as> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/available_as> <http://purl.org/ontology/mo/MusicalItem>)
+
+# Object Property: <http://purl.org/ontology/mo/compilation_of> (compilation_of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/compilation_of> "Indicates that a musical manifestation is a compilation of several Signals.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/compilation_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/compilation_of> "compilation_of")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/compilation_of> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/compilation_of> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/compiled> (compiled)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/compiled> "Used to relate an person or a group of person who compiled the manifestation of a musical work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/compiled> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/compiled> "compiled")
+InverseObjectProperties(<http://purl.org/ontology/mo/compiled> <http://purl.org/ontology/mo/compiler>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/compiled> <http://purl.org/ontology/mo/MusicArtist>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/compiled> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Object Property: <http://purl.org/ontology/mo/compiler> (compiler)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/compiler> "Used to relate the manifestation of a musical work to a person or a group of person who compiled it.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/compiler> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/compiler> "compiler")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/compiler> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/compiler> <http://purl.org/ontology/mo/MusicArtist>)
+
+# Object Property: <http://purl.org/ontology/mo/composed_in> (composed in)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/composed_in> "
+        Associates a MusicalWork to the Composition event pertaining
+        to its creation. For example, I might use this property to associate
+        the Magic Flute to its composition event, occuring during 1782 and having as
+        a mo:composer Mozart.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/composed_in> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/composed_in> "composed in")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/composed_in> <http://purl.org/ontology/mo/productOfComposition>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/composed_in> <http://purl.org/NET/c4dm/event.owl#producedIn>)
+InverseObjectProperties(<http://purl.org/ontology/mo/composed_in> <http://purl.org/ontology/mo/produced_work>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/composed_in> <http://purl.org/ontology/mo/MusicalWork>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/composed_in> <http://purl.org/ontology/mo/Composition>)
+
+# Object Property: <http://purl.org/ontology/mo/composer> (composer)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/composer> "
+        Associates a composition event to the actual composer. For example,
+        this property could link the event corresponding to the composition of the
+        Magic Flute in 1782 to Mozart himself (who obviously has a FOAF profile:-) ).
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/composer> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/composer> "composer")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/composer> <http://purl.org/NET/c4dm/event.owl#agent>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/composer> <http://purl.org/ontology/mo/Composition>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/composer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/conducted> (conducted)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/conducted> "Relates agents to the performances they were conducting")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/conducted> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/conducted> "conducted")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/conducted> <http://purl.org/NET/c4dm/event.owl#isAgentIn>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/conducted> <http://purl.org/vocab/bio/0.1/event>)
+InverseObjectProperties(<http://purl.org/ontology/mo/conducted> <http://purl.org/ontology/mo/conductor>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/conducted> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/conducted> <http://purl.org/ontology/mo/Performance>)
+
+# Object Property: <http://purl.org/ontology/mo/conductor> (<http://purl.org/ontology/mo/conductor>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/conductor> "Relates a performance to the conductor involved")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/conductor> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/conductor> <http://purl.org/NET/c4dm/event.owl#agent>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/conductor> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/conductor> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/derived_from> (derived from)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/derived_from> "A related signal from which the described signal is derived.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/derived_from> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/derived_from> "derived from")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/derived_from> <http://purl.org/ontology/mo/Signal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/derived_from> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/djmixed> (djmixed)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/djmixed> "Used to relate an artist who djmixed a musical work or the expression of a musical work. 
+    
+The artist usually selected the tracks, chose their sequence, and slightly changed them by fading (so that one track blends in smoothly with the other) or pitching (so that the tempo of one track matches the tempo of the following track). This applies to a 'Mixtape' in which all tracks were DJ-mixed together into one single long track. ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/djmixed> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/djmixed> "djmixed")
+InverseObjectProperties(<http://purl.org/ontology/mo/djmixed> <http://purl.org/ontology/mo/djmixed_by>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/djmixed> <http://purl.org/ontology/mo/MusicArtist>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/djmixed> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/djmixed_by> (djmixed_by)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/djmixed_by> "Used to relate a work or the expression of a work to an artist who djmixed it. 
+    
+The artist usually selected the tracks, chose their sequence, and slightly changed them by fading (so that one track blends in smoothly with the other) or pitching (so that the tempo of one track matches the tempo of the following track). This applies to a 'Mixtape' in which all tracks were DJ-mixed together into one single long track. ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/djmixed_by> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/djmixed_by> "djmixed_by")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/djmixed_by> <http://purl.org/ontology/mo/Signal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/djmixed_by> <http://purl.org/ontology/mo/MusicArtist>)
+
+# Object Property: <http://purl.org/ontology/mo/engineer> (<http://purl.org/ontology/mo/engineer>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/engineer> "Relates a performance or a recording to the engineer involved")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/engineer> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/engineer> <http://purl.org/NET/c4dm/event.owl#agent>)
+InverseObjectProperties(<http://purl.org/ontology/mo/engineer> <http://purl.org/ontology/mo/engineered>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/engineer> ObjectUnionOf(<http://purl.org/ontology/mo/Performance> <http://purl.org/ontology/mo/Recording> <http://purl.org/ontology/mo/RecordingSession>))
+ObjectPropertyRange(<http://purl.org/ontology/mo/engineer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/engineered> (engineered)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/engineered> "Relates agents to the performances/recordings they were engineering in")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/engineered> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/engineered> "engineered")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/engineered> <http://purl.org/NET/c4dm/event.owl#isAgentIn>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/engineered> <http://purl.org/vocab/bio/0.1/event>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/engineered> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/engineered> ObjectUnionOf(<http://purl.org/ontology/mo/Performance> <http://purl.org/ontology/mo/Recording> <http://purl.org/ontology/mo/RecordingSession>))
+
+# Object Property: <http://purl.org/ontology/mo/exchange_item> (exchange_item)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/exchange_item> "A person, a group of person or an organization exchanging an exemplar of a single manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/exchange_item> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/exchange_item> "exchange_item")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/exchange_item> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/group> (group)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/group> "Relates a membership event with the corresponding group")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/group> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/group> "group")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/group> <http://purl.org/ontology/mo/Membership>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/group> <http://xmlns.com/foaf/0.1/Group>)
+
+# Object Property: <http://purl.org/ontology/mo/has_track> (<http://purl.org/ontology/mo/has_track>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/has_track> <http://purl.org/ontology/mo/>)
+EquivalentObjectProperties(<http://purl.org/ontology/mo/has_track> <http://purl.org/ontology/mo/track>)
+
+# Object Property: <http://purl.org/ontology/mo/interpreter> (has interpeter)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/interpreter> "Adds an involved music artist, who interpreted, remixed, or otherwise modified an existing signal, which resulted in the signal that is here the subject of this relation.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/interpreter> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/interpreter> "has interpeter")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/interpreter> <http://purl.org/ontology/mo/Signal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/interpreter> <http://purl.org/ontology/mo/MusicArtist>)
+
+# Object Property: <http://purl.org/ontology/mo/item> (<http://purl.org/ontology/mo/item>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/item> "
+                Relates a musical manifestation to a musical item (this album, and my particular cd) holding the
+                entire manifestation, and not just a part of it.
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/item> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/item> <http://purl.org/ontology/mo/available_as>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/item> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/item> <http://purl.org/ontology/mo/MusicalItem>)
+
+# Object Property: <http://purl.org/ontology/mo/listened> (listened)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/listened> "Relates agents to the performances they were listening in")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/listened> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/listened> "listened")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/listened> <http://purl.org/NET/c4dm/event.owl#isAgentIn>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/listened> <http://purl.org/vocab/bio/0.1/event>)
+InverseObjectProperties(<http://purl.org/ontology/mo/listened> <http://purl.org/ontology/mo/listener>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/listened> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/listened> <http://purl.org/ontology/mo/Performance>)
+
+# Object Property: <http://purl.org/ontology/mo/listener> (<http://purl.org/ontology/mo/listener>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/listener> "Relates a performance to the listener involved")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/listener> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/listener> <http://purl.org/NET/c4dm/event.owl#agent>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/listener> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/listener> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/lyrics> (lyrics)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/lyrics> "Associates lyrics with a musical work")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/lyrics> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/lyrics> "lyrics")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/lyrics> <http://purl.org/ontology/mo/MusicalWork>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/lyrics> <http://purl.org/ontology/mo/Lyrics>)
+
+# Object Property: <http://purl.org/ontology/mo/movement> (has_movement)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/movement> "Indicates that a musical work has movements")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/movement> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/movement> "has_movement")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/movement> <http://purl.org/ontology/mo/MusicalWork>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/movement> <http://purl.org/ontology/mo/Movement>)
+
+# Object Property: <http://purl.org/ontology/mo/other_release_of> (other_release_of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/other_release_of> "Indicates that two musical manifestations are essentially the same.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/other_release_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/other_release_of> "other_release_of")
+SymmetricObjectProperty(<http://purl.org/ontology/mo/other_release_of>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/other_release_of> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/other_release_of> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Object Property: <http://purl.org/ontology/mo/performed> (performed)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/performed> "Relates agents to the performances they were performing in")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/performed> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/performed> "performed")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/performed> <http://purl.org/NET/c4dm/event.owl#isAgentIn>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/performed> <http://purl.org/vocab/bio/0.1/event>)
+InverseObjectProperties(<http://purl.org/ontology/mo/performed> <http://purl.org/ontology/mo/performer>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/performed> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/performed> <http://purl.org/ontology/mo/Performance>)
+
+# Object Property: <http://purl.org/ontology/mo/performer> (<http://purl.org/ontology/mo/performer>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/performer> "Relates a performance to the performers involved")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/performer> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/performer> <http://purl.org/NET/c4dm/event.owl#agent>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/performer> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/performer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/possess_item> (possess_item)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/possess_item> "A person, a group of person or an organization possessing an exemplar of a single manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/possess_item> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/possess_item> "possess_item")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/possess_item> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/preview> (<http://purl.org/ontology/mo/preview>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/preview> "
+                Relates a musical manifestation to a musical item (this album, and my particular cd), which holds
+                a preview of the manifestation (eg. one track for an album, or a snippet for a track)
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/preview> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/preview> <http://purl.org/ontology/mo/available_as>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/preview> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/preview> <http://purl.org/ontology/mo/MusicalItem>)
+
+# Object Property: <http://purl.org/ontology/mo/produced> (produced)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/produced> "Used to relate an person or a group of person who produced the manifestation of a work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/produced> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/produced> "produced")
+InverseObjectProperties(<http://purl.org/ontology/mo/produced> <http://purl.org/ontology/mo/producer>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/produced> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/produced> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Object Property: <http://purl.org/ontology/mo/produced_signal> (produced signal)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/produced_signal> "
+                Associates a Recording to the outputted signal.
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/produced_signal> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/produced_signal> "produced signal")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/produced_signal> <http://purl.org/ontology/mo/producesSignal>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/produced_signal> <http://purl.org/NET/c4dm/event.owl#product>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/produced_signal> <http://purl.org/ontology/mo/Recording>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/produced_signal> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/produced_signal_group> (produced signal group)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/produced_signal_group> "Associates a recording session with a group of master signals produced by it.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/produced_signal_group> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/produced_signal_group> "produced signal group")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/produced_signal_group> <http://purl.org/NET/c4dm/event.owl#product>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/produced_signal_group> <http://purl.org/ontology/mo/RecordingSession>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/produced_signal_group> <http://purl.org/ontology/mo/SignalGroup>)
+
+# Object Property: <http://purl.org/ontology/mo/produced_sound> (produced sound)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/produced_sound> "
+                Associates a Performance to a physical Sound that is being produced by it.
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/produced_sound> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/produced_sound> "produced sound")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/produced_sound> <http://purl.org/ontology/mo/producesSound>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/produced_sound> <http://purl.org/NET/c4dm/event.owl#product>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/produced_sound> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/produced_sound> <http://purl.org/ontology/mo/Sound>)
+
+# Object Property: <http://purl.org/ontology/mo/produced_work> (produced work)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/produced_work> "
+                Associates a composition event to the produced MusicalWork. For example,
+                this property could link the event corresponding to the composition of the
+                Magic Flute in 1782 to the Magic Flute musical work itself. This musical work
+                can then be used in particular performances.
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/produced_work> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/produced_work> "produced work")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/produced_work> <http://purl.org/ontology/mo/producesWork>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/produced_work> <http://purl.org/NET/c4dm/event.owl#product>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/produced_work> <http://purl.org/ontology/mo/Composition>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/produced_work> <http://purl.org/ontology/mo/MusicalWork>)
+
+# Object Property: <http://purl.org/ontology/mo/producer> (producer)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/producer> "Used to relate the manifestation of a work to a person or a group of person who produced it.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/producer> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/producer> "producer")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/producer> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/producer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/producesSignal> (<http://purl.org/ontology/mo/producesSignal>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/producesSignal> <http://purl.org/ontology/mo/>)
+
+# Object Property: <http://purl.org/ontology/mo/producesSound> (<http://purl.org/ontology/mo/producesSound>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/producesSound> <http://purl.org/ontology/mo/>)
+
+# Object Property: <http://purl.org/ontology/mo/productOfComposition> (<http://purl.org/ontology/mo/productOfComposition>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/productOfComposition> <http://purl.org/ontology/mo/>)
+
+# Object Property: <http://purl.org/ontology/mo/publicationOf> (<http://purl.org/ontology/mo/publicationOf>)
+
+EquivalentObjectProperties(<http://purl.org/ontology/mo/publicationOf> <http://purl.org/ontology/mo/publication_of>)
+
+# Object Property: <http://purl.org/ontology/mo/publication_of> (publication of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/publication_of> "Link a particular manifestation to the related signal, score, libretto, or lyrics")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/publication_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/publication_of> "publication of")
+InverseObjectProperties(<http://purl.org/ontology/mo/publication_of> <http://purl.org/ontology/mo/published_as>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/publication_of> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/publication_of> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Object Property: <http://purl.org/ontology/mo/published> (published)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/published> "Used to relate an person or a group of person who published the manifestation of a work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/published> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/published> "published")
+InverseObjectProperties(<http://purl.org/ontology/mo/published> <http://purl.org/ontology/mo/publisher>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/published> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/published> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Object Property: <http://purl.org/ontology/mo/publishedAs> (<http://purl.org/ontology/mo/publishedAs>)
+
+EquivalentObjectProperties(<http://purl.org/ontology/mo/publishedAs> <http://purl.org/ontology/mo/published_as>)
+
+# Object Property: <http://purl.org/ontology/mo/published_as> (published as)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/published_as> "
+        Links a musical expression (e.g. a signal or a score) to one of its manifestations (e.g. a track on a particular record or a published score).
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/published_as> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/published_as> "published as")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/published_as> <http://purl.org/ontology/mo/MusicalExpression>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/published_as> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Object Property: <http://purl.org/ontology/mo/publisher> (publisher)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/publisher> "Used to relate a musical manifestation to a person or a group of person who published it.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/publisher> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/publisher> "publisher")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/publisher> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/publisher> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/record> (released record)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/record> "Associates a release with the records it contains. A single release can be associated with multiple records, for example for a multi-disc release.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/record> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/record> "released record")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/record> <http://purl.org/ontology/mo/Release>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/record> <http://purl.org/ontology/mo/Record>)
+
+# Object Property: <http://purl.org/ontology/mo/recordedAs> (<http://purl.org/ontology/mo/recordedAs>)
+
+EquivalentObjectProperties(<http://purl.org/ontology/mo/recordedAs> <http://purl.org/ontology/mo/recorded_as>)
+InverseObjectProperties(<http://purl.org/ontology/mo/recordedAs> <http://purl.org/ontology/mo/records>)
+
+# Object Property: <http://purl.org/ontology/mo/recorded_as> (recorded as)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/recorded_as> "
+        This is a shortcut property, allowing to bypass all the Sound/Recording steps. This property
+        allows to directly link a Performance to the recorded Signal. This is recommended for \"normal\"
+        users. However, advanced users wanting to express things such as the location of the microphone will
+        have to create this shortcut as well as the whole workflow, in order to let the \"normal\" users access
+        simply the, well, simple information:-) .
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/recorded_as> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/recorded_as> "recorded as")
+InverseObjectProperties(<http://purl.org/ontology/mo/recorded_as> <http://purl.org/ontology/mo/records>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/recorded_as> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/recorded_as> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/recorded_in> (recorded in)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/recorded_in> "
+            Associates a physical Sound to a Recording event where it is being used 
+        in order to produce a signal. For example, I might use this property to 
+        associate the sound produced by a particular performance of the magic flute
+        to a given recording, done using my cell-phone.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/recorded_in> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/recorded_in> "recorded in")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/recorded_in> <http://purl.org/ontology/mo/usedInRecording>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/recorded_in> <http://purl.org/NET/c4dm/event.owl#isFactorOf>)
+InverseObjectProperties(<http://purl.org/ontology/mo/recorded_in> <http://purl.org/ontology/mo/recording_of>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/recorded_in> <http://purl.org/ontology/mo/Sound>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/recorded_in> <http://purl.org/ontology/mo/Recording>)
+
+# Object Property: <http://purl.org/ontology/mo/recording_of> (recorded sound)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/recording_of> "
+            Associates a Recording event to a physical Sound being recorded.
+                For example, I might use this property to
+                associate a given recording, done using my cell phone, to the 
+        sound produced by a particular performance of the magic flute.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/recording_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/recording_of> "recorded sound")
+EquivalentObjectProperties(<http://purl.org/ontology/mo/recording_of> <http://purl.org/ontology/mo/usesSound>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/recording_of> <http://purl.org/NET/c4dm/event.owl#factor>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/recording_of> <http://purl.org/ontology/mo/Recording>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/recording_of> <http://purl.org/ontology/mo/Sound>)
+
+# Object Property: <http://purl.org/ontology/mo/records> (records)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/records> "
+        This is the inverse of the shortcut property recordedAs, allowing to relate directly a performance
+        to a signal.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/records> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/records> "records")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/records> <http://purl.org/ontology/mo/Signal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/records> <http://purl.org/ontology/mo/Performance>)
+
+# Object Property: <http://purl.org/ontology/mo/release> (release)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/release> "Associates a release with the corresponding release event")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/release> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/release> "release")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/release> <http://purl.org/NET/c4dm/event.owl#product>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/release> <http://purl.org/ontology/mo/ReleaseEvent>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/release> <http://purl.org/ontology/mo/Release>)
+
+# Object Property: <http://purl.org/ontology/mo/remixed> (remixed)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/remixed> "Used to relate an artist who remixed a musical work or the expression of a musical work. 
+    
+This involves taking just one other musical work and using audio editing to make it sound like a significantly different, but usually still recognisable, song. It can be used to link an artist to a single song that they remixed, or, if they remixed an entire musical work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/remixed> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/remixed> "remixed")
+InverseObjectProperties(<http://purl.org/ontology/mo/remixed> <http://purl.org/ontology/mo/remixer>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/remixed> <http://purl.org/ontology/mo/MusicArtist>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/remixed> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/remixer> (remixer)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/remixer> "Used to relate a musical work or the expression of a musical work to an artist who remixed it. 
+    
+This involves taking just one other musical work and using audio editing to make it sound like a significantly different, but usually still recognisable, song. It can be used to link an artist to a single song that they remixed, or, if they remixed an entire musical work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/remixer> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/remixer> "remixer")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/remixer> <http://purl.org/ontology/mo/interpreter>)
+
+# Object Property: <http://purl.org/ontology/mo/sampled> (sampled)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/sampled> "Used to relate an artist who sampled a Signal.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sampled> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/sampled> "sampled")
+InverseObjectProperties(<http://purl.org/ontology/mo/sampled> <http://purl.org/ontology/mo/sampler>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/sampled> <http://purl.org/ontology/mo/MusicArtist>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/sampled> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/sampledVersionOf> (<http://purl.org/ontology/mo/sampledVersionOf>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sampledVersionOf> <http://purl.org/ontology/mo/>)
+EquivalentObjectProperties(<http://purl.org/ontology/mo/sampledVersionOf> <http://purl.org/ontology/mo/sampled_version_of>)
+
+# Object Property: <http://purl.org/ontology/mo/sampled_version> (sampled version)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/sampled_version> "
+        Associates an analog signal with a sampled version of it
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sampled_version> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/sampled_version> "sampled version")
+InverseObjectProperties(<http://purl.org/ontology/mo/sampled_version> <http://purl.org/ontology/mo/sampled_version_of>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/sampled_version> <http://purl.org/ontology/mo/AnalogSignal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/sampled_version> <http://purl.org/ontology/mo/DigitalSignal>)
+
+# Object Property: <http://purl.org/ontology/mo/sampled_version_of> (sampled version of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/sampled_version_of> "
+        Associates a digital signal with the analog version of it
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sampled_version_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/sampled_version_of> "sampled version of")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/sampled_version_of> <http://purl.org/ontology/mo/derived_from>)
+FunctionalObjectProperty(<http://purl.org/ontology/mo/sampled_version_of>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/sampled_version_of> <http://purl.org/ontology/mo/DigitalSignal>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/sampled_version_of> <http://purl.org/ontology/mo/AnalogSignal>)
+
+# Object Property: <http://purl.org/ontology/mo/sampler> (sampler)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/sampler> "Used to relate the signal of a musical work to an artist who sampled it.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sampler> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/sampler> "sampler")
+SubObjectPropertyOf(<http://purl.org/ontology/mo/sampler> <http://purl.org/ontology/mo/interpreter>)
+
+# Object Property: <http://purl.org/ontology/mo/sell_item> (sell_item)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/sell_item> "A person, a group of person or an organization selling an exemplar of a single manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/sell_item> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/sell_item> "sell_item")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/sell_item> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/signal> (signal)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/signal> "Associates a group of signals with one of the signals it contains")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/signal> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/signal> "signal")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/signal> <http://purl.org/ontology/mo/SignalGroup>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/signal> <http://purl.org/ontology/mo/Signal>)
+
+# Object Property: <http://purl.org/ontology/mo/singer> (<http://purl.org/ontology/mo/singer>)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/singer> "Relates a performance to an involved singer")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/singer> <http://purl.org/ontology/mo/>)
+SubObjectPropertyOf(<http://purl.org/ontology/mo/singer> <http://purl.org/ontology/mo/performer>)
+ObjectPropertyDomain(<http://purl.org/ontology/mo/singer> <http://purl.org/ontology/mo/Performance>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/singer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://purl.org/ontology/mo/track> (track)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/track> "Indicates a part of a musical manifestation - in this particular case, a track.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/track> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/track> "track")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/track> <http://purl.org/ontology/mo/Record>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/track> <http://purl.org/ontology/mo/Track>)
+
+# Object Property: <http://purl.org/ontology/mo/translation_of> (translation_of)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/translation_of> "Indicates that a work or the expression of a work has translated or transliterated into another expression of a work.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/translation_of> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/translation_of> "translation_of")
+
+# Object Property: <http://purl.org/ontology/mo/tribute_to> (tribute_to)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/tribute_to> "Indicates a musical work or the expression of a musical work that is a tribute to an artist - normally consisting of music being composed by the artist but performed by other artists. ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/tribute_to> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/tribute_to> "tribute_to")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/tribute_to> <http://purl.org/ontology/mo/MusicalManifestation>)
+ObjectPropertyRange(<http://purl.org/ontology/mo/tribute_to> <http://purl.org/ontology/mo/MusicArtist>)
+
+# Object Property: <http://purl.org/ontology/mo/usedInRecording> (<http://purl.org/ontology/mo/usedInRecording>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/usedInRecording> <http://purl.org/ontology/mo/>)
+
+# Object Property: <http://purl.org/ontology/mo/usesSound> (<http://purl.org/ontology/mo/usesSound>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/usesSound> <http://purl.org/ontology/mo/>)
+
+# Object Property: <http://purl.org/ontology/mo/want_item> (want_item)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/want_item> "A person, a group of person or an organization wanting an exemplar of a single manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/want_item> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/want_item> "want_item")
+ObjectPropertyDomain(<http://purl.org/ontology/mo/want_item> <http://xmlns.com/foaf/0.1/Agent>)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.org/ontology/mo/AnalogSignal> (analogue signal)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/AnalogSignal> "
+        An analog signal.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/AnalogSignal> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/AnalogSignal> "analogue signal")
+SubClassOf(<http://purl.org/ontology/mo/AnalogSignal> <http://purl.org/ontology/mo/Signal>)
+DisjointClasses(<http://purl.org/ontology/mo/AnalogSignal> <http://purl.org/ontology/mo/DigitalSignal>)
+
+# Class: <http://purl.org/ontology/mo/Arrangement> (arrangement)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Arrangement> "
+        An arrangement event.
+        Takes as agent the arranger, and produces a score (informational object, not the actually published score).
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Arrangement> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Arrangement> "arrangement")
+SubClassOf(<http://purl.org/ontology/mo/Arrangement> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/Arranger> (arranger)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Arranger> "arranger")
+EquivalentClasses(<http://purl.org/ontology/mo/Arranger> ObjectSomeValuesFrom(<http://purl.org/NET/c4dm/event.owl#isAgentIn> <http://purl.org/ontology/mo/Arrangement>))
+SubClassOf(<http://purl.org/ontology/mo/Arranger> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/Composer> (composer)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Composer> "composer")
+EquivalentClasses(<http://purl.org/ontology/mo/Composer> ObjectSomeValuesFrom(<http://purl.org/NET/c4dm/event.owl#isAgentIn> <http://purl.org/ontology/mo/Composition>))
+SubClassOf(<http://purl.org/ontology/mo/Composer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/Composition> (composition)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Composition> "
+        A composition event.
+        Takes as agent the composer himself.
+        It produces a MusicalWork, or a MusicalExpression (when the initial \"product\" is a score, for example), or both...
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Composition> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Composition> "composition")
+SubClassOf(<http://purl.org/ontology/mo/Composition> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/Conductor> (conductor)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Conductor> "conductor")
+EquivalentClasses(<http://purl.org/ontology/mo/Conductor> ObjectSomeValuesFrom(<http://purl.org/ontology/mo/conducted> <http://purl.org/ontology/mo/Performance>))
+SubClassOf(<http://purl.org/ontology/mo/Conductor> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/CorporateBody> (corporate body)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/CorporateBody> "Organization or group of individuals and/or other organizations involved in the music market.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/CorporateBody> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/CorporateBody> "corporate body")
+SubClassOf(<http://purl.org/ontology/mo/CorporateBody> <http://xmlns.com/foaf/0.1/Organization>)
+
+# Class: <http://purl.org/ontology/mo/DigitalSignal> (digital signal)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/DigitalSignal> "
+        A digital signal
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/DigitalSignal> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/DigitalSignal> "digital signal")
+SubClassOf(<http://purl.org/ontology/mo/DigitalSignal> <http://purl.org/ontology/mo/Signal>)
+
+# Class: <http://purl.org/ontology/mo/Label> (label)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Label> "Trade name of a company that produces musical works or expression of musical works.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Label> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Label> "label")
+SubClassOf(<http://purl.org/ontology/mo/Label> <http://purl.org/ontology/mo/CorporateBody>)
+
+# Class: <http://purl.org/ontology/mo/Libretto> (libretto)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Libretto> "
+                Libretto
+        ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Libretto> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Libretto> "libretto")
+SubClassOf(<http://purl.org/ontology/mo/Libretto> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/Listener> (listened)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Listener> "listened")
+EquivalentClasses(<http://purl.org/ontology/mo/Listener> ObjectSomeValuesFrom(<http://purl.org/ontology/mo/listened> <http://purl.org/ontology/mo/Performance>))
+SubClassOf(<http://purl.org/ontology/mo/Listener> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/Lyrics> (lyrics)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Lyrics> "
+        Lyrics
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Lyrics> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Lyrics> "lyrics")
+SubClassOf(<http://purl.org/ontology/mo/Lyrics> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/Membership> (membership)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Membership> "A membership event, where one or several people belongs to a group during a particular time period.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Membership> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Membership> "membership")
+SubClassOf(<http://purl.org/ontology/mo/Membership> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/Movement> (movement)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Movement> "A movement is a self-contained part of a musical work. While individual or selected movements from a composition are sometimes performed separately, a performance of the complete work requires all the movements to be performed in succession.
+
+Often a composer attempts to interrelate the movements thematically, or sometimes in more subtle ways, in order that the individual
+movements exert a cumulative effect. In some forms, composers sometimes link the movements, or ask for them to be played without a
+pause between them.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Movement> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Movement> "movement")
+SubClassOf(<http://purl.org/ontology/mo/Movement> <http://purl.org/ontology/mo/MusicalWork>)
+
+# Class: <http://purl.org/ontology/mo/MusicArtist> (music artist)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicArtist> "
+        A person or a group of people (or a computer :-) ), whose musical 
+        creative work shows sensitivity and imagination 
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicArtist> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicArtist> "music artist")
+SubClassOf(<http://purl.org/ontology/mo/MusicArtist> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/MusicGroup> (music group)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicGroup> "Group of musicians, or musical ensemble, usually popular or folk, playing parts of or improvising off of a musical arrangement. ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicGroup> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicGroup> "music group")
+SubClassOf(<http://purl.org/ontology/mo/MusicGroup> <http://purl.org/ontology/mo/MusicArtist>)
+SubClassOf(<http://purl.org/ontology/mo/MusicGroup> <http://xmlns.com/foaf/0.1/Group>)
+
+# Class: <http://purl.org/ontology/mo/MusicalExpression> (musical expression)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicalExpression> "
+The intellectual or artistic realization of a work in the form of alpha-numeric, musical, or choreographic notation, sound, etc., or any combination of such forms.    
+
+
+For example:
+
+Work #1 Franz Schubert's Trout quintet
+
+    * Expression #1 the composer's score
+    * Expression #2 sound issued from the performance by the Amadeus Quartet and Hephzibah Menuhin on piano
+    * Expression #3 sound issued from the performance by the Cleveland Quartet and Yo-Yo Ma on the cello
+    * . . . . 
+
+The Music Ontology defines the following sub-concepts of a MusicalExpression, which should be used instead of MusicalExpression itself: Score (the
+result of an arrangement), Sound (produced during a performance), Signal. However, it is possible to stick to FRBR and bypass the worflow
+mechanism this ontology defines by using the core FRBR properties on such objects. But it is often better to use events to interconnect such 
+expressions (allowing to go deeply into the production process - `this performer was playing this particular instrument at that
+particular time').
+    
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicalExpression> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicalExpression> "musical expression")
+
+# Class: <http://purl.org/ontology/mo/MusicalItem> (MusicalItem)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicalItem> "A single exemplar of a musical expression.
+    
+For example, it could be a single exemplar of a CD. This is normally an single object (a CD) possessed by somebody.
+
+From the FRBR final report: The entity defined as item is a concrete entity. It is in many instances a single physical object (e.g., a copy of a one-volume monograph, a single audio cassette, etc.). There are instances, however, where the entity defined as item comprises more than one physical object (e.g., a monograph issued as two separately bound volumes, a recording issued on three separate compact discs, etc.).
+
+In terms of intellectual content and physical form, an item exemplifying a manifestation is normally the same as the manifestation itself. However, variations may occur from one item to another, even when the items exemplify the same manifestation, where those variations are the result of actions external to the intent of the producer of the manifestation (e.g., damage occurring after the item was produced, binding performed by a library, etc.). 
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicalItem> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicalItem> "MusicalItem")
+
+# Class: <http://purl.org/ontology/mo/MusicalManifestation> (musical manifestation)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicalManifestation> "
+
+This entity is related to the edition/production/publication of a musical expression (musical manifestation are closely related with the music industry (their terms, concepts, definitions, methods (production, publication, etc.), etc.)
+    
+From the FRBR final report: The entity defined as manifestation encompasses a wide range of materials, including manuscripts, books, periodicals, maps, posters, sound recordings, films, video recordings, CD-ROMs, multimedia kits, etc. As an entity, manifestation represents all the physical objects that bear the same characteristics, in respect to both intellectual content and physical form.
+
+
+Work #1 J. S. Bach's Six suites for unaccompanied cello
+
+    * Expression #1 sound issued during the performance by Janos Starker recorded in 1963 and 1965
+          o Manifestation #1 recordings released on 33 1/3 rpm sound discs in 1965 by Mercury
+          o Manifestation #2 recordings re-released on compact disc in 1991 by Mercury 
+    * Expression #2 sound issued during the performances by Yo-Yo Ma recorded in 1983
+          o Manifestation #1 recordings released on 33 1/3 rpm sound discs in 1983 by CBS Records
+          o Manifestation #2 recordings re-released on compact disc in 1992 by CBS Records 
+
+          
+Changes that occur deliberately or even inadvertently in the production process that affect the copies result, strictly speaking, in a new manifestation. A manifestation resulting from such a change may be identified as a particular \"state\" or \"issue\" of the publication.
+
+Changes that occur to an individual copy after the production process is complete (e.g., the loss of a page, rebinding, etc.) are not considered to result in a new manifestation. That copy is simply considered to be an exemplar (or item) of the manifestation that deviates from the copy as produced.
+
+With the entity defined as manifestation we can describe the physical characteristics of a set of items and the characteristics associated with the production and distribution of that set of items that may be important factors in enabling users to choose a manifestation appropriate to their physical needs and constraints, and to identify and acquire a copy of that manifestation.
+
+Defining manifestation as an entity also enables us to draw relationships between specific manifestations of a work. We can use the relationships between manifestations to identify, for example, the specific publication that was used to create a microreproduction.          
+
+")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicalManifestation> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicalManifestation> "musical manifestation")
+
+# Class: <http://purl.org/ontology/mo/MusicalWork> (musical work)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/MusicalWork> "
+    Distinct intellectual or artistic musical creation.
+    
+From the FRBR final report: A work is an abstract entity; there is no single material object one can point to as the work. We recognize the work through individual realizations or expressions of the work, but the work itself exists only in the commonality of
+content between and among the various expressions of the work. When we speak of Homer's Iliad as a work, our point of reference is not a particular recitation or text of the work, but the intellectual creation that lies behind all the various expressions of the work.     
+
+For example:
+
+work #1 J. S. Bach's The art of the fugue
+
+    
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/MusicalWork> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/MusicalWork> "musical work")
+
+# Class: <http://purl.org/ontology/mo/Performance> (performance)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Performance> "
+        A performance event. 
+        It might include as agents performers, engineers, conductors, or even listeners.
+        It might include as factors a score, a MusicalWork, musical instruments. 
+        It might produce a sound:-)
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Performance> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Performance> "performance")
+SubClassOf(<http://purl.org/ontology/mo/Performance> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/Performer> (performer)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Performer> "performer")
+EquivalentClasses(<http://purl.org/ontology/mo/Performer> ObjectSomeValuesFrom(<http://purl.org/ontology/mo/performed> <http://purl.org/ontology/mo/Performance>))
+SubClassOf(<http://purl.org/ontology/mo/Performer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/PublishedLibretto> (published libretto)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/PublishedLibretto> "A published libretto")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/PublishedLibretto> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/PublishedLibretto> "published libretto")
+SubClassOf(<http://purl.org/ontology/mo/PublishedLibretto> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Class: <http://purl.org/ontology/mo/PublishedLyrics> (published lyrics)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/PublishedLyrics> "Published lyrics, as a book or as a text file, for example")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/PublishedLyrics> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/PublishedLyrics> "published lyrics")
+SubClassOf(<http://purl.org/ontology/mo/PublishedLyrics> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Class: <http://purl.org/ontology/mo/PublishedScore> (published score)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/PublishedScore> "A published score (subclass of MusicalManifestation)")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/PublishedScore> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/PublishedScore> "published score")
+SubClassOf(<http://purl.org/ontology/mo/PublishedScore> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Class: <http://purl.org/ontology/mo/Record> (record)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Record> "A published record (manifestation which first aim is to render the product of a recording)")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Record> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Record> "record")
+SubClassOf(<http://purl.org/ontology/mo/Record> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Class: <http://purl.org/ontology/mo/Recording> (recording)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Recording> "
+        A recording event.
+        Takes a sound as a factor to produce a signal (analog or digital).
+        The location of such events (if any) is the actual location of the corresponding
+        microphone or the \"recording device\".
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Recording> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Recording> "recording")
+SubClassOf(<http://purl.org/ontology/mo/Recording> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/RecordingSession> (recording session)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/RecordingSession> "A set of performances/recordings/mastering events. This event can be decomposed in its constituent events using event:sub_event")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/RecordingSession> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/RecordingSession> "recording session")
+SubClassOf(<http://purl.org/ontology/mo/RecordingSession> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/Release> (release)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Release> "A specific release, with barcode, box, liner notes, cover art, and a number of records")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Release> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Release> "release")
+SubClassOf(<http://purl.org/ontology/mo/Release> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+# Class: <http://purl.org/ontology/mo/ReleaseEvent> (release event)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/ReleaseEvent> "A release event, in a particular place (e.g. a country) at a particular time. Other factors of this event might include cover art, liner notes, box, etc. or a release grouping all these.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/ReleaseEvent> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/ReleaseEvent> "release event")
+SubClassOf(<http://purl.org/ontology/mo/ReleaseEvent> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <http://purl.org/ontology/mo/ReleaseStatus> (release status)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/ReleaseStatus> "Musical manifestation release status.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/ReleaseStatus> "release status")
+
+# Class: <http://purl.org/ontology/mo/ReleaseType> (Release type)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/ReleaseType> "
+        Release type of a particular manifestation, such as \"album\" or \"interview\"...
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/ReleaseType> "Release type")
+
+# Class: <http://purl.org/ontology/mo/Score> (score)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Score> "
+        Here, we are dealing with the informational object (the MusicalExpression), not the actually \"published\" score.
+        This may be, for example, the product of an arrangement process.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Score> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Score> "score")
+SubClassOf(<http://purl.org/ontology/mo/Score> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/Signal> (signal)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Signal> "
+        A subclass of MusicalExpression, representing a signal, for example a master signal produced by a performance and a recording.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Signal> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Signal> "signal")
+SubClassOf(<http://purl.org/ontology/mo/Signal> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/SignalGroup> (signal group)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/SignalGroup> "
+        A musical expression representing a group of signals, for example a set of masters resulting from a whole recording/mastering session.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/SignalGroup> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/SignalGroup> "signal group")
+SubClassOf(<http://purl.org/ontology/mo/SignalGroup> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/SoloMusicArtist> (solo music artist)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/SoloMusicArtist> "Single person whose musical creative work shows sensitivity and imagination.")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/SoloMusicArtist> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/SoloMusicArtist> "solo music artist")
+SubClassOf(<http://purl.org/ontology/mo/SoloMusicArtist> <http://purl.org/ontology/mo/MusicArtist>)
+SubClassOf(<http://purl.org/ontology/mo/SoloMusicArtist> <http://xmlns.com/foaf/0.1/Person>)
+
+# Class: <http://purl.org/ontology/mo/Sound> (sound)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Sound> "
+        A subclass of MusicalExpression, representing a sound. Realisation of a MusicalWork during a musical Performance.
+    ")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Sound> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Sound> "sound")
+SubClassOf(<http://purl.org/ontology/mo/Sound> <http://purl.org/NET/c4dm/event.owl#Event>)
+SubClassOf(<http://purl.org/ontology/mo/Sound> <http://purl.org/ontology/mo/MusicalExpression>)
+
+# Class: <http://purl.org/ontology/mo/SoundEngineer> (sound engineer)
+
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/SoundEngineer> "sound engineer")
+EquivalentClasses(<http://purl.org/ontology/mo/SoundEngineer> ObjectSomeValuesFrom(<http://purl.org/ontology/mo/engineered> <http://purl.org/ontology/mo/Performance>))
+SubClassOf(<http://purl.org/ontology/mo/SoundEngineer> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://purl.org/ontology/mo/Track> (track)
+
+AnnotationAssertion(rdfs:comment <http://purl.org/ontology/mo/Track> "A track on a particular record")
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/Track> <http://purl.org/ontology/mo/>)
+AnnotationAssertion(rdfs:label <http://purl.org/ontology/mo/Track> "track")
+SubClassOf(<http://purl.org/ontology/mo/Track> <http://purl.org/ontology/mo/MusicalManifestation>)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://purl.org/ontology/mo/album> (<http://purl.org/ontology/mo/album>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/album> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/album>)
+
+# Individual: <http://purl.org/ontology/mo/audiobook> (<http://purl.org/ontology/mo/audiobook>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/audiobook> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/audiobook>)
+
+# Individual: <http://purl.org/ontology/mo/bootleg> (<http://purl.org/ontology/mo/bootleg>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/bootleg> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/bootleg>)
+
+# Individual: <http://purl.org/ontology/mo/compilation> (<http://purl.org/ontology/mo/compilation>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/compilation> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/compilation>)
+
+# Individual: <http://purl.org/ontology/mo/ep> (<http://purl.org/ontology/mo/ep>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/ep> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/ep>)
+
+# Individual: <http://purl.org/ontology/mo/interview> (<http://purl.org/ontology/mo/interview>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/interview> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/interview>)
+
+# Individual: <http://purl.org/ontology/mo/live> (<http://purl.org/ontology/mo/live>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/live> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/live>)
+
+# Individual: <http://purl.org/ontology/mo/official> (<http://purl.org/ontology/mo/official>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/official> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/official>)
+
+# Individual: <http://purl.org/ontology/mo/promotion> (<http://purl.org/ontology/mo/promotion>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/promotion> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/promotion>)
+
+# Individual: <http://purl.org/ontology/mo/remix> (<http://purl.org/ontology/mo/remix>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/remix> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/remix>)
+
+# Individual: <http://purl.org/ontology/mo/single> (<http://purl.org/ontology/mo/single>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/single> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/single>)
+
+# Individual: <http://purl.org/ontology/mo/soundtrack> (<http://purl.org/ontology/mo/soundtrack>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/soundtrack> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/soundtrack>)
+
+# Individual: <http://purl.org/ontology/mo/spokenword> (<http://purl.org/ontology/mo/spokenword>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/spokenword> <http://purl.org/ontology/mo/>)
+ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/spokenword>)
+
+
+)

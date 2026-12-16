@@ -1,0 +1,454 @@
+Prefix(:=<https://w3id.org/mocho/imports/aco_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/aco_import.owl>
+<https://w3id.org/mocho/releases/2.0/imports/aco_import.owl>
+Annotation(owl:versionInfo "2026-12-15")
+
+Declaration(Class(<http://purl.org/NET/c4dm/event.owl#Event>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalExpression>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalItem>))
+Declaration(Class(<http://purl.org/ontology/mo/MusicalManifestation>))
+Declaration(Class(<http://purl.org/ontology/mo/Record>))
+Declaration(Class(<http://web.resource.org/cc/Work>))
+Declaration(Class(<http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#MediaResource>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Agent>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AnalogSignal>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioClip>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollection>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollectionLastNode>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollectionNode>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioExpression>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioFile>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioItem>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioManifestation>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#AudioPublication>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#DigitalSignal>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#Recording>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#Signal>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#SignalProduction>))
+Declaration(Class(<https://w3id.org/ac-ontology/aco#Sound>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#author>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#availableAs>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#availableItemOf>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#collectionAsList>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#compiled>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#containerNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#encodes>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#firstNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#isEncodedBy>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#lastNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#memberNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#nextNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#nodeContent>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#originalFile>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#previousNode>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#producedSignal>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#productionFrom>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#publicationOf>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#published>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#publishedAs>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#publishedAudioManifestation>))
+Declaration(ObjectProperty(<https://w3id.org/ac-ontology/aco#recordingOf>))
+Declaration(DataProperty(<https://w3id.org/ac-ontology/aco#nodeIndex>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <https://w3id.org/ac-ontology/aco#author> (author)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#author> "Used to relate a person or a group of people who authored an audio manifestation.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#author> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#author> "author")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#author> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#author> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#availableAs> (available as)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#availableAs> "Relates an audio manifestation to an audio item (e.g., a media file).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#availableAs> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#availableAs> "available as")
+InverseObjectProperties(<https://w3id.org/ac-ontology/aco#availableAs> <https://w3id.org/ac-ontology/aco#availableItemOf>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#availableAs> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#availableAs> <https://w3id.org/ac-ontology/aco#AudioItem>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#availableItemOf> (available item of)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#availableItemOf> "Relates an audio item (e.g., a media file) to the corresponding audio manifestation.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#availableItemOf> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#availableItemOf> "available item of")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#availableItemOf> <https://w3id.org/ac-ontology/aco#AudioItem>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#availableItemOf> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#collectionAsList> (collection as list)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#collectionAsList> "Convenience alias of ac:firstNode to attache an ac:AudioCollection to an rdf:List that holds the members")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#collectionAsList> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#collectionAsList> "collection as list")
+EquivalentObjectProperties(<https://w3id.org/ac-ontology/aco#collectionAsList> <https://w3id.org/ac-ontology/aco#firstNode>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#collectionAsList>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#collectionAsList> <https://w3id.org/ac-ontology/aco#AudioCollection>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#compiled> (compiled)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#compiled> "Used to relate a person or a group of people who compiled an audio manifestation.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#compiled> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#compiled> "compiled")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#compiled> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#compiled> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#containerNode> (container node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#containerNode> "Associates an audio manifestation with the collection nodes that contain it.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#containerNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#containerNode> "container node")
+InverseObjectProperties(<https://w3id.org/ac-ontology/aco#containerNode> <https://w3id.org/ac-ontology/aco#nodeContent>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#containerNode> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#containerNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#encodes> (encodes)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#encodes> "Associates a MusicalItem (a track on a particular CD, an audio file, a stream somewhere) to the signal it encodes.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#encodes> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#encodes> "encodes")
+InverseObjectProperties(<https://w3id.org/ac-ontology/aco#encodes> <https://w3id.org/ac-ontology/aco#isEncodedBy>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#encodes>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#encodes> <https://w3id.org/ac-ontology/aco#AudioItem>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#encodes> <https://w3id.org/ac-ontology/aco#DigitalSignal>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#firstNode> (first node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#firstNode> "Associates an audio collection to its first node.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#firstNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#firstNode> "first node")
+SubObjectPropertyOf(<https://w3id.org/ac-ontology/aco#firstNode> <https://w3id.org/ac-ontology/aco#memberNode>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#firstNode>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#firstNode> <https://w3id.org/ac-ontology/aco#AudioCollection>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#firstNode> <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#isEncodedBy> (is encoded by)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#isEncodedBy> "Associates a signal to a MusicalItem (a track on a particular CD, an audio file, a stream somewhere) that encodes it.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#isEncodedBy> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#isEncodedBy> "is encoded by")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#isEncodedBy> <https://w3id.org/ac-ontology/aco#DigitalSignal>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#isEncodedBy> <https://w3id.org/ac-ontology/aco#AudioItem>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#lastNode> (last node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#lastNode> "Associates an audio collection to its last node.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#lastNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#lastNode> "last node")
+SubObjectPropertyOf(<https://w3id.org/ac-ontology/aco#lastNode> <https://w3id.org/ac-ontology/aco#memberNode>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#lastNode>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#lastNode> <https://w3id.org/ac-ontology/aco#AudioCollection>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#lastNode> <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#memberNode> (member node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#memberNode> "Associates an audio collection to its nodes.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#memberNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#memberNode> "member node")
+InverseFunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#memberNode>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#memberNode> <https://w3id.org/ac-ontology/aco#AudioCollection>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#memberNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#nextNode> (next node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#nextNode> "Associates a node with the next node in the collection.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#nextNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#nextNode> "next node")
+InverseObjectProperties(<https://w3id.org/ac-ontology/aco#nextNode> <https://w3id.org/ac-ontology/aco#previousNode>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#nextNode>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#nextNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#nextNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#nodeContent> (node content)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#nodeContent> "Associates a node with the actual content (an audio manifestation).")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#nodeContent> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#nodeContent> "node content")
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#nodeContent>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#nodeContent> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#nodeContent> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#originalFile> (original file)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#originalFile> "Relates an audio clip to the original published audio file (if there is such thing).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#originalFile> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#originalFile> "original file")
+SubObjectPropertyOf(<https://w3id.org/ac-ontology/aco#originalFile> <https://w3id.org/ac-ontology/aco#availableAs>)
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#originalFile>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#originalFile> <https://w3id.org/ac-ontology/aco#AudioClip>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#originalFile> <https://w3id.org/ac-ontology/aco#AudioFile>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#previousNode> (previous node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#previousNode> "Associates a node with the previous node in the collection.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#previousNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#previousNode> "previous node")
+FunctionalObjectProperty(<https://w3id.org/ac-ontology/aco#previousNode>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#previousNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#previousNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#producedSignal> (produced signal)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#producedSignal> "Associates a signal production event to the produced signal.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#producedSignal> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#producedSignal> "produced signal")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#producedSignal> <https://w3id.org/ac-ontology/aco#SignalProduction>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#producedSignal> <https://w3id.org/ac-ontology/aco#Signal>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#productionFrom> (production from)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#productionFrom> "Associates a signal production act to a sound from which the signal was produced (e.g., if recording, the recorded sound).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#productionFrom> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#productionFrom> "production from")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#productionFrom> <https://w3id.org/ac-ontology/aco#SignalProduction>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#productionFrom> <https://w3id.org/ac-ontology/aco#Sound>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#publicationOf> (publication of)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#publicationOf> "Link a particular manifestation to the related expression (e.g., a signal or a sound).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#publicationOf> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#publicationOf> "publication of")
+InverseObjectProperties(<https://w3id.org/ac-ontology/aco#publicationOf> <https://w3id.org/ac-ontology/aco#publishedAs>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#publicationOf> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#publicationOf> <https://w3id.org/ac-ontology/aco#AudioExpression>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#published> (published)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#published> "Used to relate a person or a group of people who published an audio manifestation.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#published> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#published> "published")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#published> <http://xmlns.com/foaf/0.1/Agent>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#published> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#publishedAs> (published as)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#publishedAs> "Link an expression to its publication as manifestation.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#publishedAs> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#publishedAs> "published as")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#publishedAs> <https://w3id.org/ac-ontology/aco#AudioExpression>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#publishedAs> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#publishedAudioManifestation> (published audio manifestation)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#publishedAudioManifestation> "Associates a publishing act to the audio manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#publishedAudioManifestation> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#publishedAudioManifestation> "published audio manifestation")
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#publishedAudioManifestation> <https://w3id.org/ac-ontology/aco#AudioPublication>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#publishedAudioManifestation> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Object Property: <https://w3id.org/ac-ontology/aco#recordingOf> (recording of)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#recordingOf> "Associates a recording act to the recorded (physical) sound.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#recordingOf> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#recordingOf> "recording of")
+SubObjectPropertyOf(<https://w3id.org/ac-ontology/aco#recordingOf> <https://w3id.org/ac-ontology/aco#productionFrom>)
+ObjectPropertyDomain(<https://w3id.org/ac-ontology/aco#recordingOf> <https://w3id.org/ac-ontology/aco#Recording>)
+ObjectPropertyRange(<https://w3id.org/ac-ontology/aco#recordingOf> <https://w3id.org/ac-ontology/aco#Sound>)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <https://w3id.org/ac-ontology/aco#nodeIndex> (node index)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#nodeIndex> "Associates a node with its position in the collection.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#nodeIndex> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#nodeIndex> "node index")
+FunctionalDataProperty(<https://w3id.org/ac-ontology/aco#nodeIndex>)
+DataPropertyDomain(<https://w3id.org/ac-ontology/aco#nodeIndex> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+DataPropertyRange(<https://w3id.org/ac-ontology/aco#nodeIndex> xsd:int)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.org/ontology/mo/MusicalExpression> (<http://purl.org/ontology/mo/MusicalExpression>)
+
+SubClassOf(<http://purl.org/ontology/mo/MusicalExpression> <https://w3id.org/ac-ontology/aco#AudioExpression>)
+
+# Class: <http://purl.org/ontology/mo/MusicalItem> (<http://purl.org/ontology/mo/MusicalItem>)
+
+SubClassOf(<http://purl.org/ontology/mo/MusicalItem> <https://w3id.org/ac-ontology/aco#AudioItem>)
+
+# Class: <http://purl.org/ontology/mo/MusicalManifestation> (<http://purl.org/ontology/mo/MusicalManifestation>)
+
+SubClassOf(<http://purl.org/ontology/mo/MusicalManifestation> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Class: <http://purl.org/ontology/mo/Record> (<http://purl.org/ontology/mo/Record>)
+
+SubClassOf(<http://purl.org/ontology/mo/Record> <https://w3id.org/ac-ontology/aco#AudioCollection>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AnalogSignal> (Analog signal)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AnalogSignal> "An analog signal.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AnalogSignal> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AnalogSignal> "Analog signal")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AnalogSignal> <https://w3id.org/ac-ontology/aco#Signal>)
+DisjointClasses(<https://w3id.org/ac-ontology/aco#AnalogSignal> <https://w3id.org/ac-ontology/aco#DigitalSignal>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioClip> (Audio clip)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioClip> "An audio segment that has been somehow published or uploaded for consumption (e.g., a track in a music label's repository or a sound in an audio repository, library or archive).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioClip> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioClip> "Audio clip")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioClip> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollection> (Audio collection)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollection> "A collection of audio manifestations (e.g., a sound pack, an album, a result set of a search over a repository of audio content). As an audio collection is an audio manifestation too, collections may be nested. An audio collection is composed of nodes.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollection> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollection> "Audio collection")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollection> <https://w3id.org/ac-ontology/aco#AudioManifestation>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollection> ObjectExactCardinality(1 <https://w3id.org/ac-ontology/aco#firstNode>))
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollection> ObjectExactCardinality(1 <https://w3id.org/ac-ontology/aco#lastNode>))
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> (First node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> "A node that is the first in the containing audio collection")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> "First node")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> ObjectExactCardinality(1 ObjectInverseOf(<https://w3id.org/ac-ontology/aco#firstNode>)))
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> (Last node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> "A node that is the last in the containing audio collection")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> "Last node")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> ObjectExactCardinality(1 ObjectInverseOf(<https://w3id.org/ac-ontology/aco#lastNode>)))
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollectionNode> (Node)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollectionNode> "A node of an audio collection. It encapsulates the actual content (ac:nodeContent), the position in the collection (ac:nodeIndex), and links to the previous and following node in the collection (ac:previousNode and ac:nextNode).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollectionNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollectionNode> "Node")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNode> ObjectExactCardinality(1 <https://w3id.org/ac-ontology/aco#nodeContent>))
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNode> DataExactCardinality(1 <https://w3id.org/ac-ontology/aco#nodeIndex>))
+DisjointUnion(<https://w3id.org/ac-ontology/aco#AudioCollectionNode> <https://w3id.org/ac-ontology/aco#AudioCollectionFirstNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode>)
+DisjointUnion(<https://w3id.org/ac-ontology/aco#AudioCollectionNode> <https://w3id.org/ac-ontology/aco#AudioCollectionLastNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> (Any node but the first)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> "A node that is not the first in the containing audio collection")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> "Any node but the first")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNonFirstNode> ObjectExactCardinality(1 <https://w3id.org/ac-ontology/aco#previousNode>))
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> (Any node but the last)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> "A node that is not the last in the containing audio collection")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> "Any node but the last")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> <https://w3id.org/ac-ontology/aco#AudioCollectionNode>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioCollectionNonLastNode> ObjectExactCardinality(1 <https://w3id.org/ac-ontology/aco#nextNode>))
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioExpression> (Audio expression)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioExpression> "The specific intellectual or artistic form that a work takes each time it is 	“realized”, in the audio domain (e.g., the recording or synthesis of music or sounds).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioExpression> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioExpression> "Audio expression")
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioFile> (Audio file)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioFile> "A concrete audio file (encoded in some format)")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioFile> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioFile> "Audio file")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioFile> <http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#MediaResource>)
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioFile> <https://w3id.org/ac-ontology/aco#AudioItem>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioItem> (Audio item)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioItem> "A concrete exemplar of an audio manifestation (e.g., a copy of a CD or a specific media file).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioItem> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioItem> "Audio item")
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioManifestation> (Audio manifestation)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioManifestation> "The physical embodiment of an audio expression (e.g., a musical track, a sound, an album).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioManifestation> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioManifestation> "Audio manifestation")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioManifestation> <http://web.resource.org/cc/Work>)
+
+# Class: <https://w3id.org/ac-ontology/aco#AudioPublication> (Audio publication)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#AudioPublication> "The act of publishing some audio content as an audio manifestation.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#AudioPublication> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#AudioPublication> "Audio publication")
+SubClassOf(<https://w3id.org/ac-ontology/aco#AudioPublication> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <https://w3id.org/ac-ontology/aco#DigitalSignal> (Digital signal)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#DigitalSignal> "A digital signal.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#DigitalSignal> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#DigitalSignal> "Digital signal")
+SubClassOf(<https://w3id.org/ac-ontology/aco#DigitalSignal> <https://w3id.org/ac-ontology/aco#Signal>)
+
+# Class: <https://w3id.org/ac-ontology/aco#Recording> (Recording)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#Recording> "The act of recording some sound to produce a signal.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#Recording> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#Recording> "Recording")
+SubClassOf(<https://w3id.org/ac-ontology/aco#Recording> <https://w3id.org/ac-ontology/aco#SignalProduction>)
+
+# Class: <https://w3id.org/ac-ontology/aco#Signal> (Signal)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#Signal> "A subclass of AudioExpression, representing a signal, for example a master signal produced by a performance and a recording.
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#Signal> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#Signal> "Signal")
+SubClassOf(<https://w3id.org/ac-ontology/aco#Signal> <https://w3id.org/ac-ontology/aco#AudioExpression>)
+
+# Class: <https://w3id.org/ac-ontology/aco#SignalProduction> (Signal production)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#SignalProduction> "The act of producing a signal (e.g., through a recording or a synthesis).
+")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#SignalProduction> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#SignalProduction> "Signal production")
+SubClassOf(<https://w3id.org/ac-ontology/aco#SignalProduction> <http://purl.org/NET/c4dm/event.owl#Event>)
+
+# Class: <https://w3id.org/ac-ontology/aco#Sound> (Physical sound)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/ac-ontology/aco#Sound> "A subclass of AudioExpression, representing a (physical) sound.")
+AnnotationAssertion(rdfs:isDefinedBy <https://w3id.org/ac-ontology/aco#Sound> <https://w3id.org/ac-ontology/aco>)
+AnnotationAssertion(rdfs:label <https://w3id.org/ac-ontology/aco#Sound> "Physical sound")
+SubClassOf(<https://w3id.org/ac-ontology/aco#Sound> <https://w3id.org/ac-ontology/aco#AudioExpression>)
+
+
+)

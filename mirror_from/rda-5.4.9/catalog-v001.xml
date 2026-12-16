@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="http://rdaregistry.info/Elements/u/" uri="xml/Elements/u.xml"/>
+    <uri id="Imports Wizard Entry" name="http://rdaregistry.info/Elements/w/" uri="xml/Elements/w.xml"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/a/" uri="xml/Elements/a.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/a/datatype/" uri="xml/Elements/a/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/a/object/" uri="xml/Elements/a/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/c/" uri="xml/Elements/c.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/e/" uri="xml/Elements/e.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/e/datatype/" uri="xml/Elements/e/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/e/object/" uri="xml/Elements/e/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/i/" uri="xml/Elements/i.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/i/datatype/" uri="xml/Elements/i/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/i/object/" uri="xml/Elements/i/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/m/" uri="xml/Elements/m.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/m/datatype/" uri="xml/Elements/m/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/m/object/" uri="xml/Elements/m/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/n/" uri="xml/Elements/n.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/n/datatype/" uri="xml/Elements/n/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/n/object/" uri="xml/Elements/n/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/p/" uri="xml/Elements/p.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/p/datatype/" uri="xml/Elements/p/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/p/object/" uri="xml/Elements/p/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/rof/" uri="xml/Elements/rof.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/t/" uri="xml/Elements/t.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/t/datatype/" uri="xml/Elements/t/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/t/object/" uri="xml/Elements/t/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/u/" uri="xml/Elements/u.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/w/" uri="xml/Elements/w.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/w/datatype/" uri="xml/Elements/w/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/w/object/" uri="xml/Elements/w/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/x/" uri="xml/Elements/x.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/x/datatype/" uri="xml/Elements/x/datatype.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/x/object/" uri="xml/Elements/x/object.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://rdaregistry.info/Elements/z/" uri="xml/Elements/z.xml"/>
+        <uri id="Automatically generated entry, Timestamp=1762624228211" name="http://www.semanticweb.org/ann/ontologies/2025/10/untitled-ontology-15" uri="rda_all.owl"/>
+    </group>
+</catalog>

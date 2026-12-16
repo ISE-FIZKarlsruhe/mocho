@@ -1,0 +1,1916 @@
+Prefix(:=<https://w3id.org/mocho/imports/rico_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/mocho/imports/rico_import.owl>
+<https://w3id.org/mocho/releases/2.0/imports/rico_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <https://www.ica.org/standards/RiC/ontology/1.1>)
+Annotation(owl:versionInfo "2026-12-15")
+
+Declaration(Class(<http://purl.org/vocommons/voaf#Vocabulary>))
+Declaration(Class(<http://www.w3.org/2004/02/skos/core#Concept>))
+Declaration(Class(<http://www.w3.org/2004/02/skos/core#ConceptScheme>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Activity>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Agent>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Appellation>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Concept>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#CorporateBody>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#DocumentaryFormType>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Event>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Group>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Identifier>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Instantiation>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Language>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Name>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Person>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Record>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#RecordPart>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#RecordResource>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#RecordSet>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#RecordSetType>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Rule>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Thing>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Title>))
+Declaration(Class(<https://www.ica.org/standards/RiC/ontology#Type>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#broader>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#hasTopConcept>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#inScheme>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#narrower>))
+Declaration(ObjectProperty(<http://www.w3.org/2004/02/skos/core#topConceptOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#directlyIncludes>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#followsInTime>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#followsOrFollowed>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hadComponent>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hadPart>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasCopy>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasCreator>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasDirectPart>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadName>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadPart>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadSubject>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadTitle>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrHadType>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasRecordSetType>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasReply>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#includesTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isCopyOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isCreatorOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isDirectComponentOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isDirectPartOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isEquivalentTo>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasNameOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isRelatedTo>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isReplyTo>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#migratedFrom>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#migratedInto>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#precedesInTime>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#precedesOrPreceded>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#wasComponentOf>))
+Declaration(ObjectProperty(<https://www.ica.org/standards/RiC/ontology#wasPartOf>))
+Declaration(DataProperty(<http://www.w3.org/ns/dcat#version>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#beginningDate>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#creationDate>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#date>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#identifier>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#name>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#note>))
+Declaration(DataProperty(<https://www.ica.org/standards/RiC/ontology#title>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/ontology>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds>))
+Declaration(NamedIndividual(<https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://purl.org/dc/terms/description> (<http://purl.org/dc/terms/description>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/dc/terms/description> <http://purl.org/dc/terms/>)
+
+# Annotation Property: <http://purl.org/dc/terms/title> (<http://purl.org/dc/terms/title>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/dc/terms/title> <http://purl.org/dc/terms/>)
+
+# Annotation Property: <http://www.w3.org/2004/02/skos/core#definition> (<http://www.w3.org/2004/02/skos/core#definition>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/2004/02/skos/core>)
+
+# Annotation Property: <http://www.w3.org/2004/02/skos/core#example> (<http://www.w3.org/2004/02/skos/core#example>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#example> <http://www.w3.org/2004/02/skos/core>)
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#broader> (<http://www.w3.org/2004/02/skos/core#broader>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#broader> <http://www.w3.org/2004/02/skos/core>)
+InverseObjectProperties(<http://www.w3.org/2004/02/skos/core#broader> <http://www.w3.org/2004/02/skos/core#narrower>)
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#hasTopConcept> (<http://www.w3.org/2004/02/skos/core#hasTopConcept>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://www.w3.org/2004/02/skos/core>)
+InverseObjectProperties(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <http://www.w3.org/2004/02/skos/core#topConceptOf>)
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#inScheme> (<http://www.w3.org/2004/02/skos/core#inScheme>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#inScheme> <http://www.w3.org/2004/02/skos/core>)
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#narrower> (<http://www.w3.org/2004/02/skos/core#narrower>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#narrower> <http://www.w3.org/2004/02/skos/core>)
+
+# Object Property: <http://www.w3.org/2004/02/skos/core#topConceptOf> (<http://www.w3.org/2004/02/skos/core#topConceptOf>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#topConceptOf> <http://www.w3.org/2004/02/skos/core>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#directlyIncludes> (directly includes)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#directlyIncludes> "Connects a Record Set to a Record or Record Set which it includes
+         directly."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#directlyIncludes> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#directlyIncludes> "directly includes"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#directlyIncludes> "inclut directement"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#directlyIncludes> "incluye directamente"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#directlyIncludes> <https://www.ica.org/standards/RiC/ontology#hasDirectPart>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#directlyIncludes> <https://www.ica.org/standards/RiC/ontology#includesTransitive>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#directlyIncludes> <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#directlyIncludes> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#directlyIncludes> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#followsInTime> (suit dans le temps)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#followsInTime> "Inverse of 'precedes in time' object property. This is a
+         transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#followsInTime> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsInTime> "follows in time"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsInTime> "sigue en el tiempo a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsInTime> "suit dans le temps"@fr)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#followsInTime> <https://www.ica.org/standards/RiC/ontology#followsOrFollowed>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#followsInTime> <https://www.ica.org/standards/RiC/ontology#precedesInTime>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#followsInTime>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#followsInTime> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#followsInTime> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> (suit ou a suivi)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> "Inverse of 'precedes or preceded' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> "follows or followed"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> "sigue o seguía a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#followsOrFollowed> "suit ou a suivi"@fr)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#followsOrFollowed> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#followsOrFollowed> <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#followsOrFollowed> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#followsOrFollowed> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hadComponent> (had component)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hadComponent> "Connects an Instantiation to another Instantiation that was its
+         component in the past."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadComponent> "a eu pour composant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadComponent> "had component"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadComponent> "tenía como componente"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology#hadPart>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology#wasComponentOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hadComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hadPart> (tenía como parte)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hadPart> "Connects a Thing to a Thing that was a constitutive or component
+         part of that Thing in the past."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hadPart> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadPart> "a eu pour partie"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadPart> "had part"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hadPart> "tenía como parte"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hadPart> <https://www.ica.org/standards/RiC/ontology#hasOrHadPart>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hadPart> <https://www.ica.org/standards/RiC/ontology#wasPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hadPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hadPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> (has component transitive)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> "Connects an Instantiation to another Instantiation that is,
+         directly or indirectly, a component of that Instantiation. This is a transitive
+         relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> "a pour composant transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> "has component transitive"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> "tiene como componente transitivo"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology#hasPartTransitive>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasComponentTransitive> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasCopy> (has copy)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasCopy> "Connects a Record Resource to a copy of that Record
+         Resource."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCopy> "a pour copie"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCopy> "has copy"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCopy> "tiene como copia"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasCopy> "Is both a temporal and genetic relation between the two Record
+         Resources."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology#precedesInTime>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology#isCopyOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasCopy> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasCreator> (tiene como creador a)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasCreator> "Connects a Record Resource or an Instantiation to an Agent that is
+         either responsible for all or some of the content of the Record Resource or is a
+         contributor to the genesis or production of an Instantiation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasCreator> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCreator> "a pour créateur"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCreator> "has creator"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasCreator> "tiene como creador a"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasCreator> "Covers the definition of author in diplomatics, and any
+         contribution to the intellectual content of a Record Resource."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasCreator> <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasCreator> <https://www.ica.org/standards/RiC/ontology#isCreatorOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasCreator> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasCreator> <https://www.ica.org/standards/RiC/ontology#Agent>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> (has direct component)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> "Connects an Instantiation to another Instantiation that is its
+         direct component."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> "a directement pour composant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> "has direct component"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectComponent> "tiene directamente como componente"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology#hasComponentTransitive>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology#hasDirectPart>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasDirectComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasDirectPart> (has direct part)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasDirectPart> "Connects a Thing to a Thing that is a direct constitutive or
+         component part of that Thing."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasDirectPart> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectPart> "a directement pour partie"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectPart> "has direct part"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasDirectPart> "tiene directamente como parte"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasDirectPart> "To be used only when the current partitive relation is direct,
+         without any intermediate node between the related things."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasDirectPart> <https://www.ica.org/standards/RiC/ontology#hasPartTransitive>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasDirectPart> <https://www.ica.org/standards/RiC/ontology#isDirectPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasDirectPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasDirectPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> (has genetic link to record resource)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> "Connects two Record Resources when there is a genetic link between
+         them. Genetic in this sense is as defined by diplomatics, i.e. the process by which a
+         Record Resource is developed. This relation is symmetric."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> "a une relation génétique avec la ressource
+         archivistique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> "has genetic link to record resource"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> "tiene vínculo de origen con recurso documental"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> "Use to connect two Record Resources only if it is not possible
+         to use a narrower, more specific, asymmetric Record Resource to Record Resource relation,
+         for example is original of."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> (a ou a eu pour instanciation analogique)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> "Connects a record resource to one of its analogue instantiations,
+         whether it exists or has been lost or destroyed."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> "a ou a eu pour instanciation analogique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> "has or had analogue instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> "tiene o tenía como instanciación analogica"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> "In some situations, it may be useful or necessary to connect a
+         record resource to an analogue instantiation that no longer exists or has been
+         lost."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadAnalogueInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> (a ou a eu pour appellation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> "Connects a Thing to an Appellation that is or was used for
+         designating it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> "a ou a eu pour appellation"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> "has or had appellation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> "tiene o tenía como denominación"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation> <https://www.ica.org/standards/RiC/ontology#Appellation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> (a ou a eu pour composant)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> "Connects an Instantiation to one of its present or past component
+         instantiations."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> "a ou a eu pour composant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> "has or had component"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> "tiene o tenía como componente"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology#hasOrHadPart>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadComponent> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> (a ou a eu pour instanciation dérivée)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> "Connects an instantiation to an instantiation that is derived from
+         it, whether it exists or has been lost or destroyed."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> "a ou a eu pour instanciation dérivée"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> "has or had derived instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> "tiene o tenía como instanciación derivada"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> "In some situations, it may be useful or necessary to connect an
+         instantiation to an instantiation that was derived from it but no longer exists or or has
+         been lost."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology#precedesInTime>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> (has or had digital instantiation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> "Connects a record resource to one of its digital instantiations,
+         whether it exists or has been lost or destroyed."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> "a ou a eu pour instanciation numérique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> "has or had digital instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> "tiene o tenía como instanciación digital"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> "This property can be used, among other cases, when you want to
+         convert findings aids encoded in EAD/XML and need a simple and accurate migration path to
+         process dao or daogrp EAD elements. Also, in some situations, it may be useful or necessary
+         to connect a record resource to a digital instantiation that no longer exists or or has
+         been lost."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadDigitalInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> (tiene o tenía como identificador)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> "Connects a Thing to one of its past or present
+         Identifiers."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> "a ou a eu pour identifiant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> "has or had identifier"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> "tiene o tenía como identificador"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadIdentifier> <https://www.ica.org/standards/RiC/ontology#Identifier>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> (tiene o tenía como instanciación)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> "Connects a Record Resource to an Instantiation, which either may
+         exist or may have been lost or destroyed."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> "a ou a eu pour instanciation"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> "has or had instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> "tiene o tenía como instanciación"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> "In some situations, it may be useful or necessary to connect a
+         record resource to an instantiation that no longer exists or or has been lost, when some of
+         its characteristics are known from some source, like an old finding aid."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> (a ou a eu pour langue)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> "Connects an Agent, Record or Record Part to a Language that uses
+         or used it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> "a ou a eu pour langue"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> "has or had language"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> "tiene o tenía como lengua"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Agent> <https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordPart>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadLanguage> <https://www.ica.org/standards/RiC/ontology#Language>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadName> (has or had name)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadName> "Connects a Thing to one of its past or present
+         Names."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadName> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadName> "a ou a eu pour nom"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadName> "has or had name"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadName> "tiene o tenía como nombre"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadName> <https://www.ica.org/standards/RiC/ontology#hasOrHadAppellation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadName> <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadName> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadName> <https://www.ica.org/standards/RiC/ontology#Name>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> (a ou a eu pour partie)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> "Connects a Thing to a constitutive or component part of that
+         Thing."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> "a ou a eu pour partie"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> "has or had part"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> "tiene o tenía como parte"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadPart> "Use to connect a Thing to another Thing that is or was a part of
+         the whole Thing only if it is not possible to use a narrower, more specific whole/part
+         relation, for example has or had constituent. The end of existence of a whole/part relation
+         may affect the integrity or nature of the domain entity."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadPart> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadPart> <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadPart> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> (has or had subject)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> "Connects a Record Resource to a Thing that is or was its
+         subject."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> "a ou a eu pour sujet"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> "has or had subject"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> "tiene o tenía como materia"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> "The subject of a Record Set may be affected if the Record Set
+         loses some of the Records."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadSubject> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> (has or had title)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> "Connects a Record Resource, Instantiation or Rule to a title that
+         is or was used for designating it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> "a ou a eu pour intitulé"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> "has or had title"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> "tiene o tenía como título"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> <https://www.ica.org/standards/RiC/ontology#hasOrHadName>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource> <https://www.ica.org/standards/RiC/ontology#Rule>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadTitle> <https://www.ica.org/standards/RiC/ontology#Title>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrHadType> (a ou a eu pour type)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrHadType> "Connects a Thing to a Type that categorizes or categorized
+         it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrHadType> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadType> "a ou a eu pour type"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadType> "has or had type"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrHadType> "tiene o tenía como tipo"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrHadType> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrHadType> <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrHadType> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrHadType> <https://www.ica.org/standards/RiC/ontology#Type>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> (a pour provenance organique ou fonctionnelle)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> "Connects a Record Resource or an Instantiation to an Agent that
+         creates or accumulates it, receives it, or sends it, or to an Activity that generates
+         it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> "a pour provenance organique ou fonctionnelle"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> "has organic or functional provenance"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> "tiene como procedencia orgánica o funcional"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Activity> <https://www.ica.org/standards/RiC/ontology#Agent>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> (tiene como procedencia orgánica)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> "Connects a Record Resource or an Instantiation to an Agent that
+         creates or accumulates the Record Resource, receives it, or sends it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> "a pour provenance organique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> "has organic provenance"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> "tiene como procedencia orgánica"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> "This is the most general organic provenance relation. Use it to
+         connect a Record Resource or Instantiation with an Agent only if it is not possible to use
+         a narrower, more specific relation, for example has creator."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> <https://www.ica.org/standards/RiC/ontology#hasOrganicOrFunctionalProvenance>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasOrganicProvenance> <https://www.ica.org/standards/RiC/ontology#Agent>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> (a pour partie transitif)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> "Connects a Thing to a Thing that is, directly or indirectly, a
+         constitutive or component part of that Thing. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> "a pour partie transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> "has part transitive"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> "tiene como parte transitivo"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#hasPartTransitive> "To be used, either to infer, then query or browse, relations
+         from existing direct 'hasDirectPart' relations between things, or to record a current
+         partitive relation when you do not know if there are intermediate nodes between the related
+         things."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive> <https://www.ica.org/standards/RiC/ontology#hasOrHadPart>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive> <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasPartTransitive> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> (has record set type)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> "Connects a Record Set to a Record Set Type that categorizes
+         it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> "a pour type d’ensemble d’objets informationnels"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> "has record set type"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasRecordSetType> "tiene como tipo de agrupación documental"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasRecordSetType> <https://www.ica.org/standards/RiC/ontology#hasOrHadType>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasRecordSetType> <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasRecordSetType> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasRecordSetType> <https://www.ica.org/standards/RiC/ontology#RecordSetType>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#hasReply> (a pour réponse)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#hasReply> "Connects a Record Resource to a reply, usually in the form of
+         correspondence."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasReply> "a pour réponse"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasReply> "has reply"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#hasReply> "tiene como contestación"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology#precedesInTime>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology#isReplyTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#hasReply> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> (inclut ou a inclus)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> "Connects a Record Set to a Record or Record Set it aggregates, or
+         aggregated in the past."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> "includes or included"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> "inclut ou a inclus"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> "incluye o incluía"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#includesOrIncluded> "A Record or Record Set can be aggregated in one or many Record
+         Sets simultaneously or through time."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded> <https://www.ica.org/standards/RiC/ontology#hasOrHadPart>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded> <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#includesOrIncluded> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#includesTransitive> (includes transitive)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#includesTransitive> "Connects a Record Set to a Record or Record Set which it includes
+         directly or indirectly. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#includesTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesTransitive> "includes transitive"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesTransitive> "inclut transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#includesTransitive> "incluye transitivo"@es)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#includesTransitive> <https://www.ica.org/standards/RiC/ontology#hasPartTransitive>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#includesTransitive> <https://www.ica.org/standards/RiC/ontology#includesOrIncluded>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#includesTransitive> <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#includesTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#includesTransitive> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#includesTransitive> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> (is component of transitive)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> "Connects an Instantiation to another Instantiation of which it is,
+         directly or indirectly, a component. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> "es componente de transitivo"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> "est un composant de transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> "is component of transitive"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isCopyOf> (is copy of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isCopyOf> "Inverse of 'has copy' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isCopyOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCopyOf> "es copia de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCopyOf> "est la copie de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCopyOf> "is copy of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isCopyOf> <https://www.ica.org/standards/RiC/ontology#followsInTime>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isCopyOf> <https://www.ica.org/standards/RiC/ontology#hasGeneticLinkToRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isCopyOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isCopyOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isCreatorOf> (is creator of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isCreatorOf> "Inverse of 'has creator' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isCreatorOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCreatorOf> "es creador(a) de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCreatorOf> "est le créateur de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isCreatorOf> "is creator of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isCreatorOf> <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isCreatorOf> <https://www.ica.org/standards/RiC/ontology#Agent>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isCreatorOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> (es componente directo de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> "Connects an Instantiation to another Instantiation of which it is
+         a direct component."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> "es componente directo de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> "est le composant direct de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> "is direct component of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> <https://www.ica.org/standards/RiC/ontology#isComponentOfTransitive>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> <https://www.ica.org/standards/RiC/ontology#isDirectPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isDirectComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> (is direct part of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> "Connects a Thing to a Thing of which it is direct constitutive or
+         component part."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> "es parte directa de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> "fait directement partie de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> "is direct part of"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isDirectPartOf> "To be used only when the current partitive relation is direct,
+         without any intermediate node between the related things."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isDirectPartOf> <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isDirectPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isDirectPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> (is directly included in)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> "Connects a Record to a Record or Record Set in which it is
+         directly included."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> "est directement inclus dans"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> "está directamente incluido en"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> "is directly included in"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> <https://www.ica.org/standards/RiC/ontology#isDirectPartOf>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isDirectlyIncludedIn> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> (est l’équivalent de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> "Connects two Things that are considered equivalent."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> "equivale a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> "est l’équivalent de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isEquivalentTo> "is equivalent to"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isEquivalentTo> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#isEquivalentTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isEquivalentTo> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isEquivalentTo> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> (est fonctionnellement équivalente à)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> "Connects two Instantiations which may be considered as equivalent.
+         This relation is symmetric."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> "equivale funcionalmente a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> "est fonctionnellement équivalente à"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> "is functionally equivalent to"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> "Two Instantiations, from some point of view, may be considered
+         as equivalent. This equivalence is usually based upon the fact that the Instantiations have
+         at least the same intellectual content (they instantiate the same Record
+         Resource)."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> <https://www.ica.org/standards/RiC/ontology#isEquivalentTo>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isFunctionallyEquivalentTo> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> (is included in transitive)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> "Connects a Record to a Record or Record Set in which it is
+         directly or indirectly included. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> "est inclus dans transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> "está incluido en transitivo"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> "is included in transitive"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isIncludedInTransitive> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> (est associée à l’instanciation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> "Connects two Instantiations. This relation is
+         symmetric."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> "est associée à l’instanciation"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> "is instantiation associated with instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> "se asocia con la instanciación"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> "Use only if it is not possible to specify a narrower
+         Instantiation to Instantiation relation, for example is functionally equivalent
+         to."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> (is or was analogue instantiation of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> "Inverse of 'has or had analogue instantiation' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> "es or era instanciación analogica de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> "est ou a été une instanciation analogique de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> "is or was analogue instantiation of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasAnalogueInstantiationOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> (es o era la denominación de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> "Connects an Appellation to a Thing that it designates or
+         designated."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> "es o era la denominación de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> "est ou a été l’appellation de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> "is or was appellation of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> <https://www.ica.org/standards/RiC/ontology#Appellation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> (est ou a été un composant de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> "Inverse of 'has or had component' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> "es o era componente de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> "est ou a été un composant de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> "is or was component of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> (is or was derived from instantiation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> "Inverse of 'has or had derived instantiation' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> "es o era un derivado de instanciación"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> "est ou a été une instanciation dérivée de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> "is or was derived from instantiation"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> <https://www.ica.org/standards/RiC/ontology#followsInTime>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> <https://www.ica.org/standards/RiC/ontology#isInstantiationAssociatedWithInstantiation>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> (is or was digital instantiation of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> "Inverse of 'has or had digital instantiation' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> "es o era instanciación digital de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> "est ou a été une instanciation numérique de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> "is or was digital instantiation of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasDigitalInstantiationOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> (is or was identifier of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> "Connects an Identifier to a Thing that it identified or
+         identifies."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> "es o era identificador de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> "est ou a été l’identifiant de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> "is or was identifier of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> <https://www.ica.org/standards/RiC/ontology#Identifier>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasIdentifierOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> (está o estaba incluido en)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> "Inverse of 'includes or included' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> "est ou a été inclus dans"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> "está o estaba incluido en"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> "is or was included in"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordSet>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasIncludedIn> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> (es o era instanciación de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> "Inverse of 'has or had instantiation' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> "es o era instanciación de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> "est ou a été une instanciation de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> "is or was instantiation of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasInstantiationOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> (est ou a été la langue de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> "Connects a Language to an Agent, Record or Record Part that uses
+         or used it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> "es o era lengua de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> "est ou a été la langue de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> "is or was language of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> <https://www.ica.org/standards/RiC/ontology#Language>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasLanguageOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Agent> <https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordPart>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> (es o era nombre de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> "Connects a Name to a Thing that it designated or
+         designates."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> "es o era nombre de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> "est ou a été le nom de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> "is or was name of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> <https://www.ica.org/standards/RiC/ontology#isOrWasAppellationOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> <https://www.ica.org/standards/RiC/ontology#Name>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasNameOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> (is or was part of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> "Inverse of 'has or had part' relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> "es o era parte de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> "est ou a été une partie de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> "is or was part of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> (es o era materia de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> "Inverse of 'has or had subject' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> "es o era materia de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> "est ou a été le sujet de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> "is or was subject of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasSubjectOf> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> (is or was title of)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> "Connects a Title to a Record Resource, Instantiation or Rule that
+         it designated or designates."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> "es o era título de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> "est ou a été l’intitulé de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> "is or was title of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> <https://www.ica.org/standards/RiC/ontology#isOrWasNameOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> <https://www.ica.org/standards/RiC/ontology#Title>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasTitleOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource> <https://www.ica.org/standards/RiC/ontology#Rule>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> (est ou a été le type de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> "Connects a Type to a Thing that it categorizes or
+         categorized."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> "es o era lo tipo de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> "est ou a été le type de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> "is or was type of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> <https://www.ica.org/standards/RiC/ontology#Type>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> (es procedencia orgánica o funcional de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> "Inverse of 'has organic or functional provenance' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> "es procedencia orgánica o funcional de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> "est la provenance organique ou fonctionnelle de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> "is organic or functional provenance of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Activity> <https://www.ica.org/standards/RiC/ontology#Agent>))
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> (est la provenance organique de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> "Inverse of 'has organic provenance' object
+         property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> "es procedencia orgánica de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> "est la provenance organique de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> "is organic provenance of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> <https://www.ica.org/standards/RiC/ontology#isOrganicOrFunctionalProvenanceOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> <https://www.ica.org/standards/RiC/ontology#Agent>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isOrganicProvenanceOf> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> (is part of transitive)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> "Connects a Thing to a Thing of which it is a a constitutive or
+         component part, directly or indirectly. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> "es parte de transitivo"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> "est une partie de transitif"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> "is part of transitive"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> "To be used, either to infer, then query or browse, relations
+         from existing direct 'isDirectPartOf' relations between things, or to record a current
+         partitive relation when you do not know if there are intermediate nodes between the related
+         things."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#isPartOfTransitive>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isPartOfTransitive> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> (est une ressource archivistique associée avec la ressource
+#          archivistique)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> "Connects two Record Resources. This relation is
+         symmetric."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> "es recurso documental asociado con"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> "est une ressource archivistique associée avec la ressource
+         archivistique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> "is record resource associated with record resource"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> "Use to connect two Record Resources only if it is not possible
+         to use a narrower, more specific relation, for example has genetic link
+         to."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> (est le type d’ensemble d’objets informationnels de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> "Connects a Record Set Type to a Record Set that it
+         categorizes."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> "es tipo de agrupación documental de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> "est le type d’ensemble d’objets informationnels de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> "is record set type of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> <https://www.ica.org/standards/RiC/ontology#isOrWasTypeOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> <https://www.ica.org/standards/RiC/ontology#RecordSetType>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isRecordSetTypeOf> <https://www.ica.org/standards/RiC/ontology#RecordSet>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isRelatedTo> (is related to)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isRelatedTo> "The most generic relation, is related to, connects any Thing to
+         any other Thing. This relation is symmetric."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isRelatedTo> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRelatedTo> "est relié à"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRelatedTo> "está relacionado con"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isRelatedTo> "is related to"@en)
+SymmetricObjectProperty(<https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isRelatedTo> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isRelatedTo> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isReplyTo> (es contestación de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isReplyTo> "Inverse of 'has reply' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isReplyTo> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isReplyTo> "es contestación de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isReplyTo> "est une réponse à"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isReplyTo> "is reply to"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isReplyTo> <https://www.ica.org/standards/RiC/ontology#followsInTime>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isReplyTo> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isReplyTo> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isReplyTo> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> (is source of information of Record Resource)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> "Connects a Record Resource to a Record Resource, when the first is
+         used as a source of information for producing the content of the second one."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> "es fuente de información de recurso documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> "est une source d’information de la ressource
+         archivistique"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> "is source of information of Record Resource"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> "Can be used, for example, for a Record Resource used to produce
+         a Record having documentary form type Authority Record or Finding Aid. Not to be confused
+         with the 'hasGeneticLinkToRecordResource' object property."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#isSourceOfInformationOfRecordResource> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#migratedFrom> (migrated from)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#migratedFrom> "Inverse of 'migrated into' object property."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#migratedFrom> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedFrom> "a été produite par migration de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedFrom> "migrado desde"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedFrom> "migrated from"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#migratedFrom> <https://www.ica.org/standards/RiC/ontology#isOrWasDerivedFromInstantiation>)
+InverseObjectProperties(<https://www.ica.org/standards/RiC/ontology#migratedFrom> <https://www.ica.org/standards/RiC/ontology#migratedInto>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#migratedFrom> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#migratedFrom> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#migratedInto> (migrado a)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#migratedInto> "Connects an Instantiation to a version it has been migrated
+         into."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#migratedInto> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedInto> "a été migrée vers"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedInto> "migrado a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#migratedInto> "migrated into"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#migratedInto> "Use for digital instantiations."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#migratedInto> <https://www.ica.org/standards/RiC/ontology#hasOrHadDerivedInstantiation>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#migratedInto> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#migratedInto> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#precedesInTime> (precedes in time)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#precedesInTime> "Connects a Thing to a Thing that follows it in chronological
+         order. This is a transitive relation."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#precedesInTime> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesInTime> "precede en el tiempo a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesInTime> "precedes in time"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesInTime> "précède dans le temps"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#precedesInTime> "There may actually be zero to many intermediate Entities,
+         ignored or unknown, in the chronological sequence between the two connected
+         Entities."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#precedesInTime> <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded>)
+TransitiveObjectProperty(<https://www.ica.org/standards/RiC/ontology#precedesInTime>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#precedesInTime> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#precedesInTime> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> (precede o precedía secuencialmente a)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> "Connects a Thing to a Thing that follows or followed it in some
+         sequence."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> "precede o precedía secuencialmente a"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> "precedes or preceded"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> "précède ou a précédé"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> "The relation does not specify by itself what criteria are used
+         for ordering the sequence. There may actually be zero to many intermediate Entities,
+         ignored or unkown, in the sequence between the two connected Things. Can be used, for
+         example, for specifying that some Record 'precedes' (has next) some Record within a Record
+         Set."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> <https://www.ica.org/standards/RiC/ontology#isRelatedTo>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#precedesOrPreceded> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> (recurso documental tiene como fuente de información)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> "Connects a Record Resource to a Record Resource, when the second
+         one is used as a source of information for producing the content of the first
+         one."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> "Record Resource has source of information"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> "est une ressource archivistique qui a pour source
+         d’information"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> "recurso documental tiene como fuente de información"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> "Can be used, for example, to connect a Record that has
+         documentary form type Authority Record or Finding Aid, and a Record Resource used as a
+         source of information for it. Not to be confused with the 'hasGeneticLinkToRecordResource'
+         object property."@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> <https://www.ica.org/standards/RiC/ontology#isRecordResourceAssociatedWithRecordResource>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#recordResourceHasSourceOfInformation> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#wasComponentOf> (a été le composant de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#wasComponentOf> "Connects an Instantiation to another Instantiation of which it was
+         a component in the past."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#wasComponentOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasComponentOf> "a été le composant de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasComponentOf> "era componente de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasComponentOf> "was component of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#wasComponentOf> <https://www.ica.org/standards/RiC/ontology#isOrWasComponentOf>)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#wasComponentOf> <https://www.ica.org/standards/RiC/ontology#wasPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#wasComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#wasComponentOf> <https://www.ica.org/standards/RiC/ontology#Instantiation>)
+
+# Object Property: <https://www.ica.org/standards/RiC/ontology#wasPartOf> (era parte de)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#wasPartOf> "Connects a Thing to a Thing of which it was a constitutive or
+         component part in the past."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#wasPartOf> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasPartOf> "a fait partie de"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasPartOf> "era parte de"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#wasPartOf> "was part of"@en)
+SubObjectPropertyOf(<https://www.ica.org/standards/RiC/ontology#wasPartOf> <https://www.ica.org/standards/RiC/ontology#isOrWasPartOf>)
+ObjectPropertyDomain(<https://www.ica.org/standards/RiC/ontology#wasPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+ObjectPropertyRange(<https://www.ica.org/standards/RiC/ontology#wasPartOf> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://www.w3.org/ns/dcat#version> (<http://www.w3.org/ns/dcat#version>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/ns/dcat#version> <http://www.w3.org/ns/dcat>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#beginningDate> (date de début)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#beginningDate> "Date at which something began."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#beginningDate> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#beginningDate> "beginning date"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#beginningDate> "date de début"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#beginningDate> "fecha de inicio"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#beginningDate> "Provided for usability reasons. May be deprecated and removed
+         later on. Use only if you don't use Date classes for handling dates."@en)
+SubDataPropertyOf(<https://www.ica.org/standards/RiC/ontology#beginningDate> <https://www.ica.org/standards/RiC/ontology#date>)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#beginningDate> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#creationDate> (creation date)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#creationDate> "Date at which a Record Resource or Instantiation was or will be
+         created."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#creationDate> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#creationDate> "creation date"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#creationDate> "date de création"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#creationDate> "fecha de creación"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#creationDate> "Provided for usability reasons. May be deprecated and removed
+         later on. Use only if you don't use Date classes for handling dates."@en)
+SubDataPropertyOf(<https://www.ica.org/standards/RiC/ontology#creationDate> <https://www.ica.org/standards/RiC/ontology#beginningDate>)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#creationDate> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource>))
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#date> (date)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#date> "Chronological information associated with an entity that
+         contributes to its identification and contextualization."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#date> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#date> "date"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#date> "date"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#date> "fecha"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#date> "Provided for usability reasons, like its subproperties. May be
+         deprecated and removed later on. Use only if you don't use Date classes for handling
+         dates."@en)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#date> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#identifier> (identifier)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#identifier> "A word, number, letter, symbol, or any combination of these used
+         to uniquely identify or reference an individual instance of an entity within a specific
+         information domain. Can include Global Persistent Identifiers (globally unique and
+         persistently resolvable identifier for the entity) and/or Local Identifiers. Both the
+         domain within which the identifier is unique, and the rules used in forming the identifier
+         value should be provided with the identifier value."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#identifier> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#identifier> "identifiant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#identifier> "identificador"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#identifier> "identifier"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "B-000091 (example of a unique identifier for an instantiation
+         assigned by a repository)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "BUD-01-F002 (example of a classification number from a corporate
+         file plan)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "F 1204 (example of a local identifier for a record set assigned by
+         a repository)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "NAS1/A/1.1 (example of a local identifier for a
+         record)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "http://isni.org/0000000073572182 (example of a persistent
+         International Standard Name Identifier for a person)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "http://n2t.net/ark:/99166/w6tz44ht (example of an Archival
+         Resource Key for a person)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#identifier> "http://n2t.net/ark:/99166/w6v1266v (example of an Archival
+         Resource Key for a record)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#identifier> "Use only if you don't use Identifier class for handling
+         identifiers. Within a given domain (a closed system), identifiers are used to uniquely
+         reference instances of an entity. Identifiers are instruments of control that facilitate
+         management of the entities within the domain. The formulation of identifiers commonly is
+         based on rules. In addition to an identifier needing to be unique within a domain, it is
+         also highly desirable that it be persistent, that is, that the identifier uniquely
+         identifies the entity over time. A variety of organizations provide rules for the formation
+         of identifiers, and services designed to facilitate the persistence of identifiers. Such
+         identifiers are commonly referred to as Persistent Identifiers (or PIDs). PIDs conform to
+         RFC 3986, but impose additional rules. Common examples are Archival Resource Keys (ARKs)
+         and Digital Object Identifiers (DOIs). Within the global environment of the Internet, there
+         are special rules for the formation of identifiers to ensure that they are unique within
+         the domain of the Internet. Such identifiers must conform to the Internet Engineering Task
+         Force (IETF) Uniform Resource Identifier rules (RFC 3986)."@en)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#identifier> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#name> (name)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#name> "A label, title or term designating an entity in order to make it
+         distinguishable from other similar entities."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#name> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#name> "name"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#name> "nom"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#name> "nombre"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "D-Day (about a Date or Event)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Digital copy of the Pomarius archival inventory from 1575 (about
+         an Instantiation)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Fundraising, University of Glasgow (about an
+         Activity)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Halloween 2016 (about a Date)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Nelson Mandela (about a Person)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Papers of the Earls of Liverpool (about a Record
+         Set)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Paris (about a Place)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Prime Minister (about a Position)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Providing hearing services (about an Activity)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "Sketch Map of the Qatar Peninsula (about a Record)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://www.ica.org/standards/RiC/ontology#name> "The Letter of Neacsu from Campulung to the Mayor of Brasov (about
+         a Record)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#name> "Use only if you don't use Name class for handling names.
+         Provides brief information about the content or other individual characteristics of the
+         entity being described, necessary to distinguish it from other perhaps similar
+         entities."@en)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#name> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#note> (note)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#note> "A short textual statement, that gives a little information on a
+         specific feature of a Thing."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#note> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#note> "nota"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#note> "note"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#note> "note"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#note> "Not to be confused with the rico:generalDescription datatype
+         property, which is used to provide a textual description of a Thing. Use the subproperties
+         of rico:note when they are appropriate."@en)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#note> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Data Property: <https://www.ica.org/standards/RiC/ontology#title> (title)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#title> "An identifying name of a Record Resource, Instantiation or
+         Rule."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#title> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#title> "intitulé"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#title> "title"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#title> "título"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#title> "Use only if you don't use Title class for handling
+         titles."@en)
+SubDataPropertyOf(<https://www.ica.org/standards/RiC/ontology#title> <https://www.ica.org/standards/RiC/ontology#name>)
+DataPropertyDomain(<https://www.ica.org/standards/RiC/ontology#title> ObjectUnionOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#RecordResource> <https://www.ica.org/standards/RiC/ontology#Rule>))
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.org/vocommons/voaf#Vocabulary> (<http://purl.org/vocommons/voaf#Vocabulary>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/vocommons/voaf#Vocabulary> <http://purl.org/vocommons/voaf>)
+
+# Class: <http://www.w3.org/2004/02/skos/core#Concept> (<http://www.w3.org/2004/02/skos/core#Concept>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/2004/02/skos/core>)
+
+# Class: <http://www.w3.org/2004/02/skos/core#ConceptScheme> (<http://www.w3.org/2004/02/skos/core#ConceptScheme>)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/2004/02/skos/core>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Activity> (Actividad)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Activity> "The doing of something for some human purpose."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Activity> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Activity> "Actividad"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Activity> "Activity"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Activity> "Activité"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Activity> "Aktivität"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Activity> "Activity is a kind of Event. Activity is specifically used to
+         designate purposeful human activity. Activity may be understood from two perspectives.
+         First it can be understood as leading to an end. The end is the purpose of the Activity, or
+         why the Activity is performed. Second, it can be understood in terms of the processes that
+         lead to achieving the end, how the end is realized through coordinated actions. Purpose and
+         process are complementary understandings of Activity. Together the two perspectives address
+         why the Activity is performed, the expected ends or outcomes; and how the Activity fulfills
+         the purpose. While activity has an intended end, it also has unintended consequences and
+         results, or side-effects. By and large, these may not be the focus of the description, but
+         they are, unquestionably, context. |In a corporate or government context an Activity may
+         also be called a 'function'. An Activity exists in a specific social and cultural context,
+         and within that context is subject to change over time. An Activity may be composed of
+         other Activities."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Activity> <https://www.ica.org/standards/RiC/ontology#Event>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Agent> (Akteur)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Agent> "A Person, or Group, or an entity created by a Person or Group
+         (Mechanism), or a Position, that acts in the world."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Agent> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Agent> "Agent"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Agent> "Agent"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Agent> "Agente"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Agent> "Akteur"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Agent> "An Agent may have one or more identities; an identity is a
+         constellation of properties or relations that together “identify” the Agent. A Person or
+         Group commonly has one identity, though each also may have one or more alternative
+         identities. Such alternative identities may be shared by more than one Person or Group.
+         Alternative identities include but are not limited to pseudonyms, heteronyms, DBA (Doing
+         Business As), and trade identities. An alternative identity should not be confused with a
+         Position in a Group, for example, presidents, prime ministers, governors, popes, royalty,
+         or bishops. Nor should an alternative identity be confused with a variant name or
+         identifier of the same identity. Agent also includes entities created by a Person or Group
+         that act on behalf of the creating Agent in an autonomous or semi-autonomous manner.
+         Examples of a Mechanism include software agents, robots, and space and underwater probes
+         that generate data (records) in the course of Activity assigned to and in conformance with
+         the instructions given to them by the creating Person or Group."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Agent> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Appellation> (Appellation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Appellation> "A concept of any kind that is used for designating an Entity and
+         referring to it."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Appellation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Appellation> "Appellation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Appellation> "Appellation"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Appellation> "Bezeichnung"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Appellation> "Denominación"@es)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Appellation> <https://www.ica.org/standards/RiC/ontology#Concept>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Concept> (Concept)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Concept> "An idea, unit of thought, abstract cultural object or
+         category"@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Concept> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Concept> "Concept"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Concept> "Concept"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Concept> "Concepto"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Concept> "Konzept"@de)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Concept> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#CorporateBody> (Institución)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#CorporateBody> "An organized group of persons that act together as an Agent, and
+         that has a recognized legal or social status."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#CorporateBody> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#CorporateBody> "Collectivité"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#CorporateBody> "Corporate Body"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#CorporateBody> "Institución"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#CorporateBody> "Körperschaft"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#CorporateBody> "Corporate body is a kind of Group (RiC-E09). By exception,
+         within some legal contexts, a sole trader or sole proprietor may be recognized as a
+         corporate body, even when the economic enterprise does not have additional members.
+         Corporate bodies often have a mandate giving them the authority to act within their area(s)
+         of competence. They will also usually act within a particular jurisdiction being governed
+         by legal and other rule-based frameworks. A corporate body though may be constituted in a
+         more informal manner and exist as an entity by virtue of its recognition as such by its
+         members."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#CorporateBody> <https://www.ica.org/standards/RiC/ontology#Group>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> (Dokumentenkategorie)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Categorization of a Record or Record Part with respect to its
+         extrinsic and intrinsic elements that together communicate its content, administrative and
+         documentary context, and authority."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Documentary Form Type"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Dokumentenkategorie"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Tipo documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Type de document"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> "Documentary Form Type plays an important role in determining the
+         type of information a Record may comprise, its status of perfection, and its authenticity
+         and reliability. Documentary form types exist in a specific social and cultural context,
+         and within that context, are subject to change over time."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> <https://www.ica.org/standards/RiC/ontology#Type>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Event> (Ereignis)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Event> "Something that happens or occurs in time and space."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Event> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Event> "Ereignis"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Event> "Event"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Event> "Evento"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Event> "Événement"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Event> "An event may be caused by nature, an agent, or a combination of
+         nature and agent. Events have temporal and spatial boundaries. An event may actively
+         involve some agent(s) and affect any entity. An event may be discrete, happening at a
+         specific moment in time, or may occur over an extended period of time. Events may have
+         events as parts, and events may precede or follow one another. Multiple agents may
+         participate in the same event, and in different roles."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Event> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Group> (Group)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Group> "Two or more Agents that act together as an Agent."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Group> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Group> "Group"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Group> "Groupe d’agents"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Group> "Grupo de agentes"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Group> "Gruppe"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Group> "Group is a kind of Agent. A Group has a socially recognized
+         identity. Each member of the Group plays a particular role or roles (that is has a
+         particular Position) in the coordinated activity of the Group. Corporate bodies and
+         families are kinds of groups, though other kinds of groups are possible. For example, the
+         “electorate” -- all of the voters in a given election. Complex, large groups may be
+         subdivided into other groups."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Group> <https://www.ica.org/standards/RiC/ontology#Agent>)
+DisjointClasses(<https://www.ica.org/standards/RiC/ontology#Group> <https://www.ica.org/standards/RiC/ontology#Person>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Identifier> (Identifikator)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Identifier> "A word, number, letter, symbol, or any combination of these used
+         to uniquely identify or reference an individual instance of an entity within a specific
+         information domain."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Identifier> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Identifier> "Identifiant"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Identifier> "Identificador"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Identifier> "Identifier"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Identifier> "Identifikator"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Identifier> "Can include Global Persistent Identifiers (globally unique and
+         persistently resolvable identifier for the entity) and/or Local Identifiers. Both the
+         domain within which the identifier is unique, and the rules used in forming the identifier
+         value should be provided with the identifier value."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Identifier> <https://www.ica.org/standards/RiC/ontology#Appellation>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Instantiation> (Instanciation)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Instantiation> "The inscription of information made by an Agent on a physical
+         carrier in any persistent, recoverable form as a means of communicating information through
+         time and space."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Instantiation> "Instanciación"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Instantiation> "Instanciation"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Instantiation> "Instantiation"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Instantiation> "Repräsentation oder Instanz"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Instantiation> "A Record or Record Part must have been instantiated at least
+         once, though this instantiation may no longer exist at the moment of description. An
+         instantiation might also exist at the moment of description, but be destroyed at a later
+         moment in time, when, for example, a derived instantiation might become the only remaining
+         instantiation. A Record Set may have an instantiation, which is to say that it is not a
+         necessary condition. An Instantiation may be derived from another Instantiation. A Record
+         Resource may have many Instantiations simultaneously (for instance, a record printed and
+         saved in the same time as DOCX and PDF/A would have 3 concurrent instantiations) or through
+         time (for example, copy of a record). Depending on the context, a new instantiation may be
+         seen as a new or as the same record resource. During in the process of re-instantiation
+         something is lost and something is preserved, but it is up to the context and the Agent
+         that produces or uses that Instantiation to assess whether the two instantiations are
+         functionally equivalent or not. For instance, a postcard representing a town map from 1874
+         (Instantiation 1) is digitized and kept as a JPEG file (Instantiation 2). The digital copy
+         may be considered as instantiating the \"same\" Record by an Agent considering the
+         information transmitted by the Record (e.g., the urban landscape displayed), but as a\"
+         different\" Record by an antiquarian more focused on the materiality of the carrier.
+         Successive instantiations may change the perceivable boundaries of a Record Resource. For
+         instance, a case file comprising many records may be digitized and saved as one single PDF
+         file, which, from management perspective, may be treated as one Record. Similarly, a large
+         Record Set (a fonds or a series) may be maintained as one database. On the other hand, one
+         record (main document and its annexes) may be digitized in separate files and each one may
+         be managed as a discrete “physical” item. Instantiations may require mediation to
+         communicate the information in the Record Resource. While a traditional Record on paper can
+         simply be read by an Agent in order to understand the information, a vinyl recording, a
+         video cassette or a digital file needs a device (mediator) to codify or decodify the
+         information conveyed. This mediator may imply simple physical components (a turntable
+         needle, for example), or a complex gallery of software and hardware elements.
+         Instantiations are more than the mere informational content of Record Resource and may be
+         the focus of preservation and physical management of records. The use of particular
+         document types for records, such as a medieval charter, may have implications for the
+         authenticity of the records. Hence, the way a Record Resource is instantiated contributes
+         to the contextualizing of the content.record resource is instantiated contributes to the
+         contextualizing the content. Distinguishing the message conveyed (Record Resource) and its
+         physical representations (Instantiation) allows for the efficient management of their
+         descriptions, and preserve information about a Record Resource even when no physical
+         representation of it exists or is known to exist anymore. The relations between distinct
+         instantiations can then be expressed wherever they coexist, and they can be related to the
+         Record Resource they instantiate."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Instantiation> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Language> (Language)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Language> "A spoken or written human language represented in a Record
+         Resource or used by an Agent."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Language> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Language> "Language"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Language> "Langue"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Language> "Lengua"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Language> "Sprache"@de)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Language> <https://www.ica.org/standards/RiC/ontology#Concept>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Name> (Name)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Name> "A label, title or term designating an entity in order to make it
+         distinguishable from other similar entities."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Name> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Name> "Name"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Name> "Name"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Name> "Nom"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Name> "Nombre"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Name> "Provides brief information about the content or other individual
+         characteristics of the entity being described, necessary to distinguish it from other
+         perhaps similar entities."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Name> <https://www.ica.org/standards/RiC/ontology#Appellation>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Person> (Person)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Person> "An individual human being."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Person> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Person> "Person"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Person> "Person"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Person> "Persona"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Person> "Personne"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Person> "Person is a kind of Agent. Most commonly, a human being
+         (biological person) has a single socially constructed identity or persona. Less common
+         though not rare, one or more personae in addition to the original persona which emerges at
+         or near birth may be associated with the human being over the course of that human being’s
+         lifetime. Such \"alternative personae\" are most often created by the original person for
+         specific purposes. The original persona may, in everyday discourse, be regarded as “the
+         real person”. Under some circumstances, an alternative persona might eclipse or replace the
+         original person (Mark Twain eclipsing Samuel Clemens; John Wayne eclipsing Marion Mitchell
+         Morrison), that is, the alternative identity becomes the predominant identity. Less common
+         is when two or more persons collaborate to create a shared persona. A persona shared by two
+         or more persons constitutes a kind of group. Within the archival context, the description
+         of a person commonly will focus on the original associated persona, with alternative
+         personae noted. Exceptionally, an alternative persona may displace the original persona as
+         the focus of the description. Under some circumstances, for example, when record resources
+         are associated with two or more different personae of one person, describing the different
+         personae as separate though related persons may be desirable. Alternatively, a person may
+         change their identity over the course of their lifetime."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Person> <https://www.ica.org/standards/RiC/ontology#Agent>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Record> (Record)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Record> "Discrete information content formed and inscribed, at least once,
+         by any method on any carrier in any persistent, recoverable form by an Agent in the course
+         of life or work activity."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Record> "Documento"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Record> "Objet informationnel"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Record> "Record"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Record> "Record"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Record> "Record is a kind of Record Resource. A Record may itself contain
+         one or more Records, or may consist of one or more Record Parts. A Record must have or have
+         had at least one Instantiation. A Record may have more than one Instantiation. An
+         Instantiation derived from another Instantiation of a Record may be considered the
+         instantiation of the same Record or an instantiation of a new Record, depending on the
+         context. A Record may serve a variety of purposes, though it always documents or is
+         evidence of Activity."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Record> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#RecordPart> (Componente documental)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#RecordPart> "Component of a Record with independent information content that
+         contributes to the intellectual completeness of the Record."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#RecordPart> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordPart> "Componente documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordPart> "Partie d’objet informationnel"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordPart> "Record Part"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordPart> "Recordteil"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#RecordPart> "Record Part is a kind of Record Resource. A Record Part may
+         itself have Record Parts."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#RecordPart> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#RecordResource> (Recordressource)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#RecordResource> "Information produced or acquired and retained by an Agent in the
+         course of life or work activity."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#RecordResource> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordResource> "Record Resource"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordResource> "Recordressource"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordResource> "Recurso documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordResource> "Ressource archivistique"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#RecordResource> "Record resource is a kind of Thing. Producing a record resource
+         may imply either its initial creation or a reuse of previous existing information by
+         combination, rearrangement, selecting, reformatting, etc. Record set, record, and record
+         part are kinds of record resource. A record resource is evidence of the activity of an
+         agent. More than one agent may be involved in the creation of a record resource. The role
+         of the agent in creating the record resource may take different forms, for example,
+         authoring of an individual record, accumulating a record set, or arranging a record set.
+         Though a record, record set, and record part, under most circumstances, may be easily
+         distinguished from one another, identifying the boundary of each may frequently present
+         particular challenges. Documentary forms provide the rules governing the structure of many
+         types of records, providing criteria for identifying a record's boundary, and identifying
+         its essential parts. Many records, though, do not have well-established documentary forms,
+         particularly in the case of digital records, where it may be difficult to determine whether
+         individual elements represented in separate bitstreams are record parts, records, or record
+         sets. For example, is photographic information represented independently in a bitstream
+         embedded in a text document a record or a record part? Or is the same photographic
+         information attached to an email that maintains its independent representation, a record or
+         a record part? Information grouped for some purpose, for example, ZIP or TAR \"file
+         compression\" for saving storage space, presents a further challenge. One file comprises
+         multiple bitstreams subjected to techniques that remove bits that can be losslessly
+         recovered when decompressed. Under what circumstances is such a compressed bitstream a
+         record or a record set? Determining when an information object is a record, record set, or
+         record part is based on perspective and judgement exercised in a particular context. In one
+         context, the agent describing an information object may designate it a record, while
+         another agent in a different context may designate it a record part. Both designations are
+         supported by RiC-CM, and the significance of the difference for users of the records is
+         ameliorated by the fact that all of the attributes and relations employed in describing
+         record and record part are shared, as are many of the attributes and relations employed in
+         describing a record set."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#RecordResource> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#RecordSet> (Agrupación documental)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#RecordSet> "One or more records that are grouped together by an Agent based on
+         the records sharing one or more attributes or relations."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#RecordSet> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSet> "Agrupación documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSet> "Ensemble d’objets informationnels"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSet> "Record Set"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSet> "Recordgruppe"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#RecordSet> "Record set is a kind of Record Resource. The member records in a
+         Record Set may physically reside together, though physical proximity is not essential. In a
+         particular context, an Agent (for example, administrator, records manager, archivist,
+         end-user, etc.) may select the member records of a Record Set based on any shared attribute
+         or attributes, or any shared relation or relations. The grouping of the records serves a
+         purpose or purposes specific to the context of the Agent. For example, all member records
+         of a Record Set have been accumulated by the same Agent; have the same Documentary Form
+         Type; or are related to and document the same Activity. A Record Set may represent the act
+         of classifying the records in accordance with a formal classification scheme that may be
+         based on activity, subject, organizational structure, or other criteria; an act of archival
+         arrangement (for example, based on common provenance); or some other selection and grouping
+         that fulfils a particular purpose or purposes (for example, a classification that reflects
+         or supports the purposes of a researcher). By exception, some records are brought together
+         based on their not belonging in the context of selection to other designated groups: a
+         'Miscellaneous' series, for example. A Record Sset accumulated by an Agent in the course of
+         life or work activity should be described in a manner that preserves context and evidential
+         value. Record Sets may also contain other Record Sets. A Record Set or Record may
+         simultaneously be a member of more than one Record Set, and over the course of its
+         existence, a Record Set or Record may be a member of an indeterminate number of Record Sets
+         in an indeterminate number of contexts. Record Sets and Records contained within a Record
+         Set may be ordered into a sequence based on a common property or relation, or common
+         properties or relations (for example, alphabetical by agent or related place);
+         chronological order by creation date; or some other criterion (for example, an imposed
+         order by relevance)."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#RecordSet> <https://www.ica.org/standards/RiC/ontology#RecordResource>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#RecordSetType> (Record Set Type)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#RecordSetType> "A broad categorization of the type of Record Set."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSetType> "Record Set Type"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSetType> "Recordgruppenkategorie"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSetType> "Tipo de agrupación documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#RecordSetType> "Type d’ensemble d’objets informationnels"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#RecordSetType> "Four instances of Record Set Type are included for now in RiC-O;
+         they also are instances of skos:Concept and, as such, part of a SKOS vocabulary. Record Set
+         Type may also be used (or extended) to categorize types of Record Set that have not
+         traditionally been considered archival, e.g. search result list."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/ontology#Type>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Rule> (Regel)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Rule> "Conditions that govern the existence, responsibility, or authority
+         of an Agent; or the performance of an Activity by an Agent; or that contribute to the
+         distinct characteristics of things created or managed by an Agent."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Rule> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Rule> "Regel"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Rule> "Regla"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Rule> "Rule"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Rule> "Règle"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Rule> "Rule is a kind of Thing. Rule can be related directly to agent,
+         activity, or anything created or managed by agents, such as a record resource or
+         instantiation. A rule may be unwritten or written or otherwise documented. Unwritten rules
+         may include though are not limited to the following: social mores, customs, or community
+         expectations. Written rules may include though are not limited to the following:
+         constitutions, legislation, acts (legal), statutes, legal codes, ordinances, charters,
+         mission statements, regulations, policies, procedures, instructions, codes of conduct or
+         ethics, professional standards, work assignments, or work plans. The source or sources of
+         some rules governing the existence or activity of an agent may be external (for example,
+         expressed in elections, social mores, customs, community expectations, laws, regulations,
+         standards, and best practice codes), while others may be expressed within the immediate
+         context of an agent (for example, policies, or written or verbal instructions). The
+         evidence for identifying rules may be found in their entirety in one documentary source
+         (for example, a law or regulation) or may be found in two or more sources. Rule should not
+         be confused with the one or more documentary sources that serve as evidence of its
+         identity. A documentary source is a record."@en)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Rule> <https://www.ica.org/standards/RiC/ontology#Thing>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Thing> (Thing)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Thing> "Any idea, material thing, or event within the realm of human
+         experience."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Thing> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Thing> "Chose"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Thing> "Cosa"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Thing> "Ding"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Thing> "Thing"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/ontology#Thing> "Includes all RiC entities as well as any concept, material
+         thing, or event that may be the subject of a Record Resource or associated with an
+         Activity. Examples of entities not explicitly addressed in RiC includes but is not limited
+         to the following: abstract concepts; cultural movements, named periods and events; named
+         things, objects and works; legendary, mythical or fictitious figures, characters or
+         beings."@en)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Title> (Título)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Title> "A name that is used for a Record Resource or a Rule"@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Title> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Title> "Intitulé"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Title> "Titel"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Title> "Title"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Title> "Título"@es)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Title> <https://www.ica.org/standards/RiC/ontology#Name>)
+
+# Class: <https://www.ica.org/standards/RiC/ontology#Type> (Type)
+
+AnnotationAssertion(rdfs:comment <https://www.ica.org/standards/RiC/ontology#Type> "A superclass for any type of some thing. A type characterizes an
+         entity."@en)
+AnnotationAssertion(rdfs:isDefinedBy <https://www.ica.org/standards/RiC/ontology#Type> <https://www.ica.org/standards/RiC/ontology>)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Type> "Kategorie"@de)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Type> "Tipo"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Type> "Type"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/ontology#Type> "Type"@fr)
+SubClassOf(<https://www.ica.org/standards/RiC/ontology#Type> <https://www.ica.org/standards/RiC/ontology#Concept>)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <https://www.ica.org/standards/RiC/ontology> (<https://www.ica.org/standards/RiC/ontology>)
+
+ClassAssertion(<http://purl.org/vocommons/voaf#Vocabulary> <https://www.ica.org/standards/RiC/ontology>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> (Tipos documentales)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "Documentary Form Types"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "Tipos documentales"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "Types de documents"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "A vocabulary that provides URIs for describing documentary form
+         types of RiC Records and Record Parts."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "For now this vocabulary only defines three concepts; it should
+         hopefully be completed later. The concepts defined in this vocabulary can be used in
+         combination with RiC-O classes and properties, whenever necessary and appropriate, to
+         assign a documentary form type to a Record or a Record Part, using the
+         rico:hasDocumentaryFormType object property, or its inverse one. They also can be used to
+         specify that a rico:RecordSet included or includes members whose some
+         (rico:hasOrHadSomeMembersWithDocumentaryFormType) or all
+         (rico:hasOrHadAllMembersWithDocumentaryFormType) have some Documentary Form Type. Each
+         concept is both defined as a skos:Concept and a rico:DocumentaryFormType, so that it is
+         possible to extend the classic definition of such concepts using RiC-O properties. For
+         example, you can use rico:history, rico:date, or rico:isAssociatedWithPlace,
+         rico:precedesInTime, if you consider a documentary form type as being a historical entity,
+         known and used in some known space or time region."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#ConceptScheme> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid>)
+DataPropertyAssertion(<http://www.w3.org/ns/dcat#version> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes> "1.1")
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> (Record Set Types)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "Record Set Types"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "Tipos de agrupación documental"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "Types d’ensembles d’objets informationnels"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "A vocabulary that provides URIs for describing types of RiC
+         Record Sets."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "For now this vocabulary only defines four top concepts; it
+         should hopefully be completed later. The concepts defined in this vocabulary can be used in
+         combination with RiC-O classes and properties, whenever necessary and appropriate, to
+         assign a record set type to a Record Set, using the rico:hasRecordSetType object property,
+         or its inverse one. Each concept is both defined as a skos:Concept and a
+         rico:RecordSetType, so that it is possible to extend the classic definition of such
+         concepts using RiC-O properties. For example, you can use rico:history, rico:date, or
+         rico:isAssociatedWithPlace, rico:precedesInTime, if you consider a record set type as being
+         a historical entity, known and used in some known space or time region."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#ConceptScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series>)
+DataPropertyAssertion(<http://www.w3.org/ns/dcat#version> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes> "1.1")
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> (authority record)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> "authority record"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> "notice d’autorité"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> "registro de autoridad"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> "This category can be used for records that describe an
+         entity."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#AuthorityRecord> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> (finding aid)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> "finding aid"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> "instrument de recherche"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> "instrumento de descripción"@es)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> "This documentary form type can be used for records that
+         aggregate and organizes metadata on some record(s) or record set(s)."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#narrower> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> (IIIF manifest)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> "IIIF manifest"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> "manifeste IIIF"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> "Can be used to categorize records which describe collections of
+         cultural heritage objects, or of a single cultural object, and whose instantiations are
+         compliant to the IIIF Presentation API."@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#DocumentaryFormType> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#broader> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#FindingAid>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#IIIFManifest> <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> (collection)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> "colección"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> "collection"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> "collection"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> "An artificial assemblage of documents accumulated on the basis
+         of some common characteristic without regard to the provenance of those documents. Not to
+         be confused with an archival fonds. (From ICA ISAD(G))"@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> (file)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> "dossier"@fr)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> "expediente"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> "file"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> "An organized unit of documents grouped together either for
+         current use by the creator or in the process of archival arrangement, because they relate
+         to the same subject, activity, or transaction. A file is usually the basic unit within a
+         record series. (From ICA ISAD(G))"@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> (fondo)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> "fondo"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> "fonds"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> "fonds"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> "The whole of the records, regardless of form or medium,
+         organically created and/or accumulated and used by a particular person, family, or
+         corporate body in the course of that creator's activities and functions. (From ICA
+         ISAD(G))"@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+
+# Individual: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> (serie)
+
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> "serie"@es)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> "series"@en)
+AnnotationAssertion(rdfs:label <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> "série organique"@fr)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> "Documents arranged in accordance with a filing system or
+         maintained as a unit because they result from the same accumulation or filing process, or
+         the same activity; have a particular form; or because of some other relationship arising
+         out of their creation, receipt, or use. A series is also known as a records series. (From
+         ICA ISAD(G))"@en)
+ClassAssertion(<http://www.w3.org/2004/02/skos/core#Concept> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series>)
+ClassAssertion(<https://www.ica.org/standards/RiC/ontology#RecordSetType> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#inScheme> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+ObjectPropertyAssertion(<http://www.w3.org/2004/02/skos/core#topConceptOf> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series> <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes>)
+
+
+)
