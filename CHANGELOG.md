@@ -1,6 +1,6 @@
 # Changelog
 
-## [v2.0] — unreleased
+## [v2.0] — 2026-12-17
 
 v2.0 is not backward compatible with v1.x: the namespace, several property names and the set of source ontologies change. `mappings/v1-to-v2.sssom.tsv` maps each v1.x term to its v2.0 term; the v1.x IRIs are not kept in v2.0.
 
