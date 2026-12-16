@@ -1,0 +1,16 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://w3id.org/mocho/releases/2.0/mocho-full.owl> a prov:Entity;
+	 dc:title "Middle Ontology for Cultural Heritage Objects (MOCHO)";
+	 prov:wasAttributedTo :agent0;
+	 prov:wasAttributedTo :agent1;
+	 prov:wasAttributedTo :agent2;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://w3id.org/mocho/mocho-full.owl>;
+	 prov:wasRevisionOf <https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/mocho-full.owl>;
+.
+:agent0 a prov:Agent; foaf:name "Mary Ann Tan".
+:agent1 a prov:Agent; foaf:name "Genet Asefa Gesese".
+:agent2 a prov:Agent; foaf:name "Harald Sack".
