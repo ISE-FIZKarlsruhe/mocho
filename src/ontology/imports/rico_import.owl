@@ -7,9 +7,9 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<https://w3id.org/mocho/imports/rico_import.owl>
-<https://w3id.org/mocho/releases/2.0/imports/rico_import.owl>
+<https://w3id.org/mocho/releases/2.1/imports/rico_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <https://www.ica.org/standards/RiC/ontology/1.1>)
-Annotation(owl:versionInfo "2026-12-15")
+Annotation(owl:versionInfo "2.1")
 
 Declaration(Class(<http://purl.org/vocommons/voaf#Vocabulary>))
 Declaration(Class(<http://www.w3.org/2004/02/skos/core#Concept>))
