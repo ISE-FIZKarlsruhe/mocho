@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<https://w3id.org/mocho/imports/mo_import.owl>
-<https://w3id.org/mocho/releases/2026-12-16/imports/mo_import.owl>
-Annotation(owl:versionInfo "2026-12-16")
+<https://w3id.org/mocho/releases/2.1/imports/mo_import.owl>
+Annotation(owl:versionInfo "2.1")
 
 Declaration(Class(<http://purl.org/NET/c4dm/event.owl#Event>))
 Declaration(Class(<http://purl.org/ontology/mo/AnalogSignal>))
@@ -144,6 +144,7 @@ Declaration(NamedIndividual(<http://purl.org/ontology/mo/remix>))
 Declaration(NamedIndividual(<http://purl.org/ontology/mo/single>))
 Declaration(NamedIndividual(<http://purl.org/ontology/mo/soundtrack>))
 Declaration(NamedIndividual(<http://purl.org/ontology/mo/spokenword>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/title>))
 
 ############################
 #   Object Properties
@@ -1148,66 +1149,79 @@ SubClassOf(<http://purl.org/ontology/mo/Track> <http://purl.org/ontology/mo/Musi
 
 # Individual: <http://purl.org/ontology/mo/album> (<http://purl.org/ontology/mo/album>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/album> "album")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/album> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/album>)
 
 # Individual: <http://purl.org/ontology/mo/audiobook> (<http://purl.org/ontology/mo/audiobook>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/audiobook> "audio book")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/audiobook> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/audiobook>)
 
 # Individual: <http://purl.org/ontology/mo/bootleg> (<http://purl.org/ontology/mo/bootleg>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/bootleg> "bootleg")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/bootleg> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/bootleg>)
 
 # Individual: <http://purl.org/ontology/mo/compilation> (<http://purl.org/ontology/mo/compilation>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/compilation> "compilation")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/compilation> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/compilation>)
 
 # Individual: <http://purl.org/ontology/mo/ep> (<http://purl.org/ontology/mo/ep>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/ep> "ep")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/ep> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/ep>)
 
 # Individual: <http://purl.org/ontology/mo/interview> (<http://purl.org/ontology/mo/interview>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/interview> "interview")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/interview> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/interview>)
 
 # Individual: <http://purl.org/ontology/mo/live> (<http://purl.org/ontology/mo/live>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/live> "live")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/live> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/live>)
 
 # Individual: <http://purl.org/ontology/mo/official> (<http://purl.org/ontology/mo/official>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/official> "official")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/official> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/official>)
 
 # Individual: <http://purl.org/ontology/mo/promotion> (<http://purl.org/ontology/mo/promotion>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/promotion> "promotion")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/promotion> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseStatus> <http://purl.org/ontology/mo/promotion>)
 
 # Individual: <http://purl.org/ontology/mo/remix> (<http://purl.org/ontology/mo/remix>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/remix> "remix")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/remix> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/remix>)
 
 # Individual: <http://purl.org/ontology/mo/single> (<http://purl.org/ontology/mo/single>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/single> "single")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/single> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/single>)
 
 # Individual: <http://purl.org/ontology/mo/soundtrack> (<http://purl.org/ontology/mo/soundtrack>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/soundtrack> "soundtrack")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/soundtrack> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/soundtrack>)
 
 # Individual: <http://purl.org/ontology/mo/spokenword> (<http://purl.org/ontology/mo/spokenword>)
 
+AnnotationAssertion(<http://purl.org/dc/elements/1.1/title> <http://purl.org/ontology/mo/spokenword> "spoken word")
 AnnotationAssertion(rdfs:isDefinedBy <http://purl.org/ontology/mo/spokenword> <http://purl.org/ontology/mo/>)
 ClassAssertion(<http://purl.org/ontology/mo/ReleaseType> <http://purl.org/ontology/mo/spokenword>)
 

@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                767569832d62ae1cd02e35073d4d30818ad6946d0ead593f52382ff89fca183b
+CONFIG_HASH=                a43d07f482d052eb5aa404d3aaa7c0b89023a24c5a914bd7dfa9a361e3d7d7df
 
 
 # ----------------------------------------
@@ -420,14 +420,11 @@ $(IMPORTDIR)/ddbedm_import.owl: $(MIRRORDIR)/ddbedm.owl
 	@echo "       This rule needs to be overwritten in mocho.Makefile!"
 	@false
 
-## Module for ontology: openwemi (mirror)
-$(IMPORTDIR)/openwemi_import.owl: $(MIRRORDIR)/openwemi.owl | all_robot_plugins
-	$(ROBOT) annotate --input $< --remove-annotations \
-		 odk:normalize --base-iri https://w3id.org \
-		               --subset-decls true --synonym-decls true \
-		               --add-source true \
-		 repair --merge-axiom-annotations true \
-		 $(ANNOTATE_CONVERT_FILE)
+## Module for ontology: openwemi (custom)
+$(IMPORTDIR)/openwemi_import.owl: $(MIRRORDIR)/openwemi.owl
+	@echo "ERROR: You have configured openwemi as a custom module;"
+	@echo "       This rule needs to be overwritten in mocho.Makefile!"
+	@false
 
 endif # IMP=true
 

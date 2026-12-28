@@ -13,10 +13,11 @@
 id: mocho
 title: "Middle Ontology for Cultural Heritage Objects"
 description: >
-  An extension of the Europeana Data Model (EDM) that links the records of the
-  Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA,
-  Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology,
-  Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each
+  A middle ontology for the metadata of the Deutsche Digitale Bibliothek (DDB).
+  It links DDB records, which the DDB delivers in the Europeana Data Model
+  (EDM), to the standards the DDB sectors already use: RDA, Records in Contexts
+  (RiC-O), CIDOC CRM with LRMoo, the Music Ontology, the Audio Commons Ontology
+  and EBUCore Plus. mocho is a hub layer: each
   source class or property sits below a mocho hub, and each hub sits below a
   generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI
   levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI,
@@ -100,6 +101,11 @@ release_artefacts:
 primary_release: full
 
 ensure_valid_rdfxml: true
+
+# Only the QC workflow is synced by update_repo; docs.yml is dropped (MD-08 Docs/QC workflows broken, draft 28 §6.6).
+# The ODK v1.6 default is ['docs', 'qc'] (/tools/odk.py l.727).
+workflows:
+  - qc
 
 # ---------------------------------------------------------------------------
 # Namespaces considered home to this ontology
@@ -280,8 +286,10 @@ import_group:
     ##
     ## The source types its properties only as rdf:Property.  After every
     ## refresh, check how imports/openwemi_import.owl types them.
+    ## Custom module: built by the openwemi rule in mocho.Makefile, which also
+    ## drops the dct:creator/date/title declarations (MD-07).
     ## -----------------------------------------------------------------------
     - id: openwemi
       description: "OpenWEMI vocabulary (DCMI)"
       mirror_from: "file:///work/mirror_from/openwemi-20240119.ttl"
-      module_type: mirror
+      module_type: custom

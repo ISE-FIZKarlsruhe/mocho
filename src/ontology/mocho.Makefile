@@ -12,14 +12,16 @@
 ## ODK Makefile, plus one step: robot remove drops every axiom whose
 ## signature has a FRBR Core IRI (class parents, property parents, domains,
 ## ranges, declarations). --trim true is needed: with --trim false ROBOT
-## removes only axioms whose objects are all selected. This explicit rule
-## takes precedence over the generic pattern rule. After every update_repo,
-## compare this recipe with the generic one and carry over ODK changes.
-## The C1 strip rules (mocho/scripts/strip_import_axioms.py) still run after
-## a rebuild of mo_import.owl.
+## removes only axioms whose objects are all selected. These explicit rules
+## take precedence over the generic pattern rule. After every update_repo,
+## compare these recipes with the generic one and carry over ODK changes.
+## The mo rule has one more step: it drops dcterms:source, which MO types
+## as an ObjectProperty (parent of mo:derived_from); MOCHO keeps it an
+## annotation property (cls-D26 decision 2; stripped-terms.tsv row 2;
+## MD-07 Strip rules outside ODK). No script runs after a rebuild.
 ## -----------------------------------------------------------------------
 ifeq ($(IMP),true)
-$(IMPORTDIR)/mo_import.owl $(IMPORTDIR)/aco_import.owl: $(IMPORTDIR)/%_import.owl: \
+$(IMPORTDIR)/aco_import.owl: $(IMPORTDIR)/%_import.owl: \
 			   $(MIRRORDIR)/%.owl $(IMPORTDIR)/%_terms.txt \
 			   $(IMPORTSEED) | all_robot_plugins
 	$(ROBOT) annotate --input $< --remove-annotations \
@@ -36,6 +38,51 @@ $(IMPORTDIR)/mo_import.owl $(IMPORTDIR)/aco_import.owl: $(IMPORTDIR)/%_import.ow
 		 odk:normalize --base-iri $(URIBASE) \
 		               --subset-decls true --synonym-decls true \
 		 repair --merge-axiom-annotations true \
+		 $(ANNOTATE_CONVERT_FILE)
+
+$(IMPORTDIR)/mo_import.owl: $(IMPORTDIR)/%_import.owl: \
+			   $(MIRRORDIR)/%.owl $(IMPORTDIR)/%_terms.txt \
+			   $(IMPORTSEED) | all_robot_plugins
+	$(ROBOT) annotate --input $< --remove-annotations \
+		 odk:normalize --add-source true \
+		 extract --term-file $(IMPORTDIR)/$*_terms.txt $(T_IMPORTSEED) \
+		         --force true --copy-ontology-annotations true \
+		         --individuals include \
+		         --method BOT \
+		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
+		        --term-file $(IMPORTDIR)/$*_terms.txt $(T_IMPORTSEED) \
+		        --select complement --select annotation-properties \
+		 remove --select "<http://purl.org/vocab/frbr/core#*>" \
+		        --signature true --trim true --preserve-structure false \
+		 remove --term http://purl.org/dc/terms/source \
+		        --signature true --trim true --preserve-structure false \
+		 odk:normalize --base-iri $(URIBASE) \
+		               --subset-decls true --synonym-decls true \
+		 repair --merge-axiom-annotations true \
+		 $(ANNOTATE_CONVERT_FILE)
+endif
+
+## -----------------------------------------------------------------------
+## OpenWEMI module (yaml module_type: custom; MD-07 Strip rules outside ODK;
+## stripped-terms.tsv row 15). Same recipe as the generated "Module for
+## ontology: openwemi (mirror)" rule of ODK v1.6, plus one step: robot remove
+## drops the AnnotationProperty declarations of dct:creator, dct:date and
+## dct:title that the OpenWEMI ontology header leaves behind after
+## --remove-annotations. Full IRIs and "Declaration" as for ddbedm: ROBOT
+## does not read the input file's prefixes. After every update_repo,
+## compare this recipe with the generic mirror recipe.
+## -----------------------------------------------------------------------
+ifeq ($(IMP),true)
+$(IMPORTDIR)/openwemi_import.owl: $(MIRRORDIR)/openwemi.owl | all_robot_plugins
+	$(ROBOT) annotate --input $< --remove-annotations \
+		 odk:normalize --base-iri https://w3id.org \
+		               --subset-decls true --synonym-decls true \
+		               --add-source true \
+		 repair --merge-axiom-annotations true \
+		 remove --term http://purl.org/dc/terms/creator \
+		        --term http://purl.org/dc/terms/date \
+		        --term http://purl.org/dc/terms/title \
+		        --axioms Declaration \
 		 $(ANNOTATE_CONVERT_FILE)
 endif
 
