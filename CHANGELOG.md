@@ -6,6 +6,11 @@
 
 - The v2.0 entry says each renamed pair sits under its OpenWEMI relation. Only the WEMI pairs do (`expresses`, `embodies`, `exemplifies`, `represents` and their inverses); `adapts` / `adaptedBy` sit under `dcterms:relation` (`cls-D18`), `hasContributor` and `hasCreator` under DCMI properties and MOCHO's agent hubs, and `hasPublisher` under `mocho:hasContributor`.
 
+### Changed
+
+- The MO and AcO import modules are rebuilt from their seed; the v2.0 modules were stale and lacked ACO's `mo:available_as` ⊑ `aco:availableAs`, `mo:published_as` ⊑ `aco:publishedAs` and MO's `dc:title` annotations on 13 release types.
+- `dc:title` and `dcterms:alternative` are annotation properties (`cls-D78`): DCMI gives `dc:title` no range, and an alternative title is a kind of title; the sub-property axioms `rico:title` ⊑ `dc:title` and `dcterms:alternative` ⊑ `dc:title` are withdrawn.
+
 ## [v2.0] — 2026-12-17
 
 v2.0 is not backward compatible with v1.x: the namespace, several property names and the set of source ontologies change. `mappings/v1-to-v2.sssom.tsv` maps each v1.x term to its v2.0 term; the v1.x IRIs are not kept in v2.0.
