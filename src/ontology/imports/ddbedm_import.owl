@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<https://w3id.org/mocho/imports/ddbedm_import.owl>
-<https://w3id.org/mocho/releases/2026-12-15/imports/ddbedm_import.owl>
-Annotation(owl:versionInfo "2026-12-15")
+<https://w3id.org/mocho/releases/2.1/imports/ddbedm_import.owl>
+Annotation(owl:versionInfo "2.1")
 
 Declaration(Class(<http://www.europeana.eu/schemas/edm/Agent>))
 Declaration(Class(<http://www.europeana.eu/schemas/edm/Event>))
