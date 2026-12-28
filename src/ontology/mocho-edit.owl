@@ -47,7 +47,7 @@ Import(<https://w3id.org/mocho/imports/rdai_import.owl>)
 Import(<https://w3id.org/mocho/imports/rdam_import.owl>)
 Import(<https://w3id.org/mocho/imports/rdaw_import.owl>)
 Import(<https://w3id.org/mocho/imports/rico_import.owl>)
-Annotation(dcterms:description "An extension of the Europeana Data Model (EDM) that links the records of the Deutsche Digitale Bibliothek to the domain ontologies of its sectors: RDA, Records in Contexts Ontology (RiC-O), CIDOC CRM with LRMoo, Music Ontology, Audio Commons Ontology (ACO) and EBUCore Plus. mocho is a hub layer: each source class or property sits below a mocho hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level.")
+Annotation(dcterms:description "A middle ontology for the metadata of the Deutsche Digitale Bibliothek (DDB). It links DDB records, which the DDB delivers in the Europeana Data Model (EDM), to the standards the DDB sectors already use: RDA, Records in Contexts (RiC-O), CIDOC CRM with LRMoo, the Music Ontology, the Audio Commons Ontology and EBUCore Plus. mocho is a hub layer: each source class or property sits below a mocho hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level.")
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/deed.en>)
 Annotation(dcterms:title "Middle Ontology for Cultural Heritage Objects")
 Annotation(rdfs:comment "frbr:ResponsibleEntity, frbr:Person, frbr:CorporateBody, frbr:Place, frbr:Concept and frbr:Event are declared by IRI, without the FRBR Core import, as superclasses of MOCHO classes. Imported, FRBR Core's disjointness axioms (Work, Expression, Manifestation and Item pairwise; Person and Corporate Body; Concept, Event, Object and Place) would become part of MOCHO, where they make classes placed at two WEMI levels unsatisfiable and a resource typed both mocho:Concept and mocho:Place inconsistent. A consumer who loads FRBR Core gets these axioms back (cls-D04 FRBR Core retired)."@en)
@@ -258,8 +258,8 @@ Declaration(DataProperty(dc:contributor))
 Declaration(DataProperty(dc:creator))
 Declaration(DataProperty(dc:identifier))
 Declaration(DataProperty(dc:publisher))
-Declaration(DataProperty(dc:title))
-Declaration(DataProperty(dcterms:alternative))
+Declaration(AnnotationProperty(dc:title))
+Declaration(AnnotationProperty(dcterms:alternative))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/a/datatype/P50006>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40162>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30020>))
@@ -1360,16 +1360,15 @@ AnnotationAssertion(rdfs:label dc:identifier "Identifier"@en)
 AnnotationAssertion(rdfs:comment dc:publisher "An entity responsible for making the resource available."@en)
 AnnotationAssertion(rdfs:label dc:publisher "Publisher"@en)
 
-# Data Property: dc:title (Title)
+# Annotation Property: dc:title (Title)
 
 AnnotationAssertion(rdfs:comment dc:title "A name given to the resource."@en)
 AnnotationAssertion(rdfs:label dc:title "Title"@en)
 
-# Data Property: dcterms:alternative (Alternative Title)
+# Annotation Property: dcterms:alternative (Alternative Title)
 
 AnnotationAssertion(rdfs:comment dcterms:alternative "An alternative name for the resource."@en)
 AnnotationAssertion(rdfs:label dcterms:alternative "Alternative Title"@en)
-SubDataPropertyOf(dcterms:alternative dc:title)
 
 # Data Property: <http://rdaregistry.info/Elements/a/datatype/P50006> (has identifier for corporate body)
 
@@ -1420,9 +1419,6 @@ DataPropertyRange(mocho:mimeType xsd:string)
 
 SubDataPropertyOf(rico:identifier dc:identifier)
 
-# Data Property: rico:title (título)
-
-SubDataPropertyOf(rico:title dc:title)
 
 
 
