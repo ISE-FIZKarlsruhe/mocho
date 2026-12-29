@@ -13,6 +13,11 @@
 - The six FRBR Core class tops (`frbr:ResponsibleEntity`, `Person`, `CorporateBody`, `Place`, `Event`, `Concept`) are removed, so MOCHO declares no FRBR Core class; `mocho:Place` sits below `dcterms:Location`; `mocho:Event` has no generic top (`cls-D80`).
 - `mocho:Concept` is retired (`cls-D80`).
 - 29 MOCHO terms that had no definition (the agent, place, time-span and event classes, the WEMI link properties, and `depicts`, `depictedBy`, `isContributorOf`, `isDedicateeOf`, `isReproductionOf`, `hierarchyType`, `hasIdentifier`, `mimeType`) now carry a `skos:definition` and, except `mimeType`, its `dcterms:source`; the `rdfs:comment` of `mocho:mimeType` and the FRBR Core comments of `mocho:adapts` and `mocho:adaptedBy` are replaced by the definitions. `edm:begin` and `edm:end` carry EDM's definition and comment as `rdfs:comment` (`cls-D67`).
+- The definitions of `mocho:hasPlace` and its inverse `mocho:isPlaceOf` name events, as those of `mocho:hasTimeSpan` and `mocho:isTimeSpanOf` do. `crm:P11_had_participant`, `crm:P62_depicts` and `crm:P94_has_created` carry their CIDOC CRM label; these three and the two new members also carry a display label. `edm:hasType` has no label in DDB-EDM or EDM, so its label is MOCHO's (`cls-D83`).
+
+### Added
+
+- `crm:P7_took_place_at` and `crm:P4_has_time-span`, with their CIDOC CRM 7.1.3 label and definition, as members of `mocho:hasPlace` and `mocho:hasTimeSpan`, for the place and time span of sector 6 (Museum) event nodes; the event type is `edm:hasType` from DDB-EDM v1.0, without a MOCHO hub (`cls-D83`).
 
 ## [v2.0] — 2026-12-17
 

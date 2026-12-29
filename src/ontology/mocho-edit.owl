@@ -162,10 +162,13 @@ Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10256>))
 Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10287>))
 Declaration(ObjectProperty(crm:P109_has_current_or_former_curator))
 Declaration(ObjectProperty(crm:P11_had_participant))
+Declaration(ObjectProperty(crm:P4_has_time-span))
 Declaration(ObjectProperty(crm:P62_depicts))
 Declaration(ObjectProperty(crm:P70_documents))
+Declaration(ObjectProperty(crm:P7_took_place_at))
 Declaration(ObjectProperty(crm:P94_has_created))
 Declaration(ObjectProperty(edm:currentLocation))
+Declaration(ObjectProperty(edm:hasType))
 Declaration(ObjectProperty(edm:occurredAt))
 Declaration(ObjectProperty(openwemi:expressedBy))
 Declaration(ObjectProperty(openwemi:expresses))
@@ -775,22 +778,76 @@ SubObjectPropertyOf(<http://rdaregistry.info/Elements/w/object/P10287> mocho:has
 AnnotationAssertion(rdfs:label crm:P109_has_current_or_former_curator "crm:P109 \"has current or former curator\""@en)
 SubObjectPropertyOf(crm:P109_has_current_or_former_curator mocho:hasRelatedAgent)
 
-# Object Property: crm:P11_had_participant (crm:P11_had_participant)
+# Object Property: crm:P11_had_participant (P11 had participant)
 
+AnnotationAssertion(rdfs:label crm:P11_had_participant "P11 had participant"@en)
+AnnotationAssertion(rdfs:label crm:P11_had_participant "crm:P11 \"had participant\""@en)
 SubObjectPropertyOf(crm:P11_had_participant mocho:hasRelatedAgent)
 
-# Object Property: crm:P62_depicts (crm:P62_depicts)
+# Object Property: crm:P4_has_time-span (P4 has time-span)
 
+AnnotationAssertion(rdfs:comment crm:P4_has_time-span "Quantification: many to one, necessary (1,1:0,n)
+
+Scope note:
+This property associates an instance of E2 Temporal Entity with the instance of E52 Time-Span during which it was on-going. The associated instance of E52 Time-Span is understood as the real time-span during which the phenomena making up the temporal entity instance were active. More than one instance of E2 Temporal Entity may share a common instance of E52 Time-Span only if they come into being and end being due to identical declarations or events.
+
+Examples:
+- The Yalta Conference (E7) has time-span Yalta Conference time-span (E52). (Harbutt, 2010)
+
+In First Order Logic:
+- P4(x,y) ⇒ E2(x)
+- P4(x,y) ⇒ E52(y)
+"@en)
+AnnotationAssertion(rdfs:label crm:P4_has_time-span "P4 has time-span"@en)
+AnnotationAssertion(rdfs:label crm:P4_has_time-span "crm:P4 \"has time-span\""@en)
+SubObjectPropertyOf(crm:P4_has_time-span mocho:hasTimeSpan)
+
+# Object Property: crm:P62_depicts (P62 depicts)
+
+AnnotationAssertion(rdfs:label crm:P62_depicts "P62 depicts"@en)
+AnnotationAssertion(rdfs:label crm:P62_depicts "crm:P62 \"depicts\""@en)
 SubObjectPropertyOf(crm:P62_depicts mocho:depicts)
 
 # Object Property: crm:P70_documents (P70 documents)
 
 AnnotationAssertion(rdfs:label crm:P70_documents "P70 documents"@en)
 
+# Object Property: crm:P7_took_place_at (P7 took place at)
+
+AnnotationAssertion(rdfs:comment crm:P7_took_place_at "Quantification: many to many, necessary (1,n:0,n)
+
+Scope note:
+This property describes the spatial location of an instance of E4 Period. 
+The related instance of E53 Place should be seen as a wider approximation of the geometric area within which the phenomena that characterise the period in question occurred, see below. P7 took place at (witnessed) does not convey any meaning other than spatial positioning (frequently on the surface of the earth). For example, the period “Révolution française” can be said to have taken place in “France in 1789”; the “Victorian” period may be said to have taken place in “Britain from 1837-1901” and its colonies, as well as other parts of Europe and North America. An instance of E4 Period can take place at multiple non-contiguous, non-overlapping locations.
+Any place where something happened includes the spatial projection of the happening given in the same geometric reference system. For instance, HMS Victory, as place of Lord Nelson's dying, includes the location of his body relative to the hull of HMS Victory at his time of death as the most precise location of his death. By the definition of P161 has spatial projection, an instance of E4 Period takes place on all its spatial projections to respective reference systems, that is, instances of E53 Place. Therefore, this property implies the more fully developed path from E4 Period through P161 has spatial projection, E53 Place, P89 falls within to E53 Place, where both places are defined in the same geometric reference system. The relation between an instance of E53 Place and its reference system can conveniently be documented via the property P157 is at rest relative to (provides reference space for).
+Something that has happened at a given place can also be considered to have happened at a smaller place within it: for example, it is reasonable to say Caesar’s murder took place in Rome, but also on the Forum Romanum, and more precisely in the Curia. It is characteristic for different historical sources to use varying precision in such statements, without being in contradiction with each other. This may be due to lack of knowledge or to the relevance of the precision for the purpose of the statement. In information integration, the more precise statement improves the overall knowledge.
+
+Examples:
+- The period “Révolution française” (E4) took place at the area covered by France in 1789 (E53). (Bertaud, 2004)
+
+In First Order Logic:
+- P7(x,y) ⇒ E4(x)
+- P7(x,y) ⇒ E53(y)
+- P7(x,y) ⇒ (∃z,u) [P157(y,u) ˄ P157(z,u) ˄ P161(x,z) ˄ P89(z,y)]
+- [E4(x) ˄ P157(y,u) ˄ P157(v,u) ˄ P7(x,y) ˄ P161(x,z) ˄ P89(z,v) ˄ P89(v,y)] ⇒ P7(x,v)
+"@en)
+AnnotationAssertion(rdfs:label crm:P7_took_place_at "P7 took place at"@en)
+AnnotationAssertion(rdfs:label crm:P7_took_place_at "crm:P7 \"took place at\""@en)
+SubObjectPropertyOf(crm:P7_took_place_at mocho:hasPlace)
+
+# Object Property: crm:P94_has_created (P94 has created)
+
+AnnotationAssertion(rdfs:label crm:P94_has_created "P94 has created"@en)
+AnnotationAssertion(rdfs:label crm:P94_has_created "crm:P94 \"has created\""@en)
+
 # Object Property: edm:currentLocation (edm:currentLocation)
 
 AnnotationAssertion(rdfs:label edm:currentLocation "edm:currentLocation \"currentLocation\""@en)
 SubObjectPropertyOf(edm:currentLocation mocho:hasPlace)
+
+# Object Property: edm:hasType (edm:hasType)
+
+AnnotationAssertion(rdfs:label edm:hasType "edm:hasType"@en)
 
 # Object Property: edm:occurredAt (edm:occurredAt)
 
@@ -1064,7 +1121,7 @@ AnnotationAssertion(dcterms:source mocho:hasPlace rdam:P30087)
 AnnotationAssertion(dcterms:source mocho:hasPlace rdam:P30088)
 AnnotationAssertion(dcterms:source mocho:hasPlace rdaw:P10218)
 AnnotationAssertion(rdfs:label mocho:hasPlace "mocho:hasPlace"@en)
-AnnotationAssertion(skos:definition mocho:hasPlace "A work, expression, manifestation or item linked to a place from which it originated, where it was recorded, produced, manufactured or published, or where it is held."@en)
+AnnotationAssertion(skos:definition mocho:hasPlace "A work, expression, manifestation, item or event linked to a place from which it originated, where it was recorded, produced, manufactured or published, where it is held, or where it took place."@en)
 AnnotationAssertion(schema:rangeIncludes mocho:hasPlace mocho:Place)
 SubObjectPropertyOf(mocho:hasPlace dcterms:relation)
 InverseObjectProperties(mocho:hasPlace mocho:isPlaceOf)
@@ -1240,7 +1297,7 @@ AnnotationAssertion(dcterms:source mocho:isPlaceOf rdam:P30087)
 AnnotationAssertion(dcterms:source mocho:isPlaceOf rdam:P30088)
 AnnotationAssertion(dcterms:source mocho:isPlaceOf rdaw:P10218)
 AnnotationAssertion(rdfs:label mocho:isPlaceOf "mocho:isPlaceOf"@en)
-AnnotationAssertion(skos:definition mocho:isPlaceOf "A place linked to a work, expression, manifestation or item that originated, was recorded, produced, manufactured or published there, or is held there."@en)
+AnnotationAssertion(skos:definition mocho:isPlaceOf "A place linked to a work, expression, manifestation, item or event that originated, was recorded, produced, manufactured or published there, is held there, or took place there."@en)
 AnnotationAssertion(schema:domainIncludes mocho:isPlaceOf mocho:Place)
 
 # Object Property: mocho:isPublisherOf (mocho:isPublisherOf)
