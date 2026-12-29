@@ -9,9 +9,14 @@
 ### Changed
 
 - The MO and AcO import modules are rebuilt from their seed; the v2.0 modules were stale and lacked ACO's `mo:available_as` ⊑ `aco:availableAs`, `mo:published_as` ⊑ `aco:publishedAs` and MO's `dc:title` annotations on 13 release types.
-- `dc:title` and `dcterms:alternative` are annotation properties (`cls-D78`): DCMI gives `dc:title` no range, and an alternative title is a kind of title; the sub-property axioms `rico:title` ⊑ `dc:title` and `dcterms:alternative` ⊑ `dc:title` are withdrawn.
+- `dc:title` and `dcterms:alternative` are annotation properties (`cls-D78`): DCMI gives `dc:title` no range, and an alternative title is a kind of title; the sub-property axioms `rico:title` ⊑ `dc:title` and `dcterms:alternative` ⊑ `dc:title` are withdrawn, and `rico:title` maps to `dc:title` by `skos:broadMatch` in the member SSSOM set.
 - The six FRBR Core class tops (`frbr:ResponsibleEntity`, `Person`, `CorporateBody`, `Place`, `Event`, `Concept`) are removed, so MOCHO declares no FRBR Core class; `mocho:Place` sits below `dcterms:Location`; `mocho:Event` has no generic top (`cls-D80`).
-- `mocho:Concept` is retired (`cls-D80`).
+- `mocho:Concept` is retired; `rico:Concept`, `crm:E55_Type` and `mo:ReleaseType` map to `skos:Concept` by `skos:closeMatch` in the member SSSOM set instead of sitting below `mocho:Concept` (`cls-D80`).
+- The member SSSOM set `mappings/mocho-members.sssom.tsv` has 138 rows (v2.0: 127): 11 `skos:closeMatch` rows for the FRBR Core and FaBiO link properties that v2.0 announced but lacked (`frbr:embodiment`, `embodimentOf`, `exemplar`, `exemplarOf`, `realization`, `realizationOf`, `relatedEndeavour`; `fabio:hasManifestation`, `isManifestationOf`, `hasRepresentation`, `isRepresentationOf`; `cls-D04`, `cls-D79`), the `rico:title` row (`cls-D78`), and three `skos:Concept` rows in place of the four `mocho:Concept` member rows (`cls-D80`). Its description explains a warning of sssom-py 0.4.16 on the two extension columns, which the file declares as the SSSOM schema requires.
+
+### Added
+
+- `mappings/v2.0-to-v2.1.sssom.tsv` maps the v2.0 terms that v2.1 retires: `mocho:Concept` `skos:closeMatch` `skos:Concept` (`cls-D80`); `mappings/v1-to-v2.sssom.tsv` stays at v2.0.
 
 ## [v2.0] — 2026-12-17
 

@@ -18,6 +18,7 @@ Documentation: <https://w3id.org/mocho>
 | Version 2.0 | `https://w3id.org/mocho/releases/2.0/<file>` |
 | Import modules | `https://w3id.org/mocho/imports/<name>_import.owl` |
 | Mapping v1.x → v2.0 | `https://w3id.org/mocho/mappings/v1-to-v2.sssom.tsv` |
+| Mapping v2.0 → v2.1 | `https://w3id.org/mocho/mappings/v2.0-to-v2.1.sssom.tsv` |
 
 The IRIs follow the [Ontology Development Kit](https://github.com/INCATools/ontology-development-kit) (ODK) with base `https://w3id.org/mocho`.
 `https://w3id.org/mocho` and every term IRI resolve to the documentation in a browser and to the ontology for RDF clients (content negotiation: Turtle, RDF/XML, JSON-LD).
@@ -41,6 +42,7 @@ Each [release](https://github.com/ISE-FIZKarlsruhe/mocho/releases) carries nine 
 | 1.0, 1.1 | `https://ise-fizkarlsruhe.github.io/ddbkg/mocho#` | <https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.0/>, <https://ise-fizkarlsruhe.github.io/ddbkg/mocho/releases/1.1/> (archived) |
 
 v1.x term IRIs stay valid; [`mappings/v1-to-v2.sssom.tsv`](mappings/v1-to-v2.sssom.tsv) maps each v1.x term to its v2.0 term.
+[`mappings/v2.0-to-v2.1.sssom.tsv`](mappings/v2.0-to-v2.1.sssom.tsv) maps the one v2.0 term that v2.1 retires, `mocho:Concept`, to `skos:Concept`.
 Changes per version are in [CHANGELOG.md](CHANGELOG.md).
 
 ## 4. Repository layout
@@ -52,7 +54,7 @@ Changes per version are in [CHANGELOG.md](CHANGELOG.md).
 | `src/ontology/mirror/` | mirrored copies the ODK build reads |
 | `mirror_from/` | the source files of the imported ontologies ([README](mirror_from/README.md): source, version, licence) |
 | `widoco-sections/` | text and configuration of the Widoco documentation |
-| `mappings/` | the v1.x → v2.0 mapping |
+| `mappings/` | the SSSOM sets: v1.x → v2.0, v2.0 → v2.1, and the hub members (`mocho-members.sssom.tsv`; sssom-py 0.4.16 warns on its two extension columns, see its description) |
 
 ## 5. Build
 
