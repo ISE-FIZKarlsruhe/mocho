@@ -819,31 +819,41 @@ SubObjectPropertyOf(aco:publishedAs mocho:embodiedBy)
 
 # Object Property: mocho:adaptedBy (mocho:adaptedBy)
 
-AnnotationAssertion(rdfs:comment mocho:adaptedBy "A work/expression adapted in another one.
-
-This property describe the modification of an original work that is sufficient in degree to warrant their being considered as new works, rather than simply different expressions of the same work. If there exists a relation of this kind among two different expressions, they always refer to different works."@en)
+AnnotationAssertion(dcterms:source mocho:adaptedBy rdae:P20153)
+AnnotationAssertion(dcterms:source mocho:adaptedBy rdaw:P10155)
 AnnotationAssertion(rdfs:label mocho:adaptedBy "mocho:adaptedBy"@en)
+AnnotationAssertion(skos:definition mocho:adaptedBy "A work or expression linked to a work or expression that modifies it for a purpose, use or medium other than the one originally intended."@en)
 SubObjectPropertyOf(mocho:adaptedBy dcterms:relation)
 InverseObjectProperties(mocho:adaptedBy mocho:adapts)
 
 # Object Property: mocho:adapts (mocho:adapts)
 
-AnnotationAssertion(rdfs:comment mocho:adapts "It identifies the work/expression of an adapted one."@en)
+AnnotationAssertion(dcterms:source mocho:adapts rdae:P20152)
+AnnotationAssertion(dcterms:source mocho:adapts rdaw:P10142)
 AnnotationAssertion(rdfs:label mocho:adapts "mocho:adapts"@en)
+AnnotationAssertion(skos:definition mocho:adapts "A work or expression linked to a work or expression that it modifies for a purpose, use or medium other than the one originally intended."@en)
 SubObjectPropertyOf(mocho:adapts dcterms:relation)
 
 # Object Property: mocho:depictedBy (mocho:depictedBy)
 
+AnnotationAssertion(dcterms:source mocho:depictedBy crm:P62i_is_depicted_by)
+AnnotationAssertion(dcterms:source mocho:depictedBy foaf:depiction)
 AnnotationAssertion(rdfs:label mocho:depictedBy "mocho:depictedBy"@en)
+AnnotationAssertion(skos:definition mocho:depictedBy "Something linked to a resource that shows it in visual form."@en)
 InverseObjectProperties(mocho:depictedBy mocho:depicts)
 
 # Object Property: mocho:depicts (mocho:depicts)
 
+AnnotationAssertion(dcterms:source mocho:depicts crm:P62_depicts)
+AnnotationAssertion(dcterms:source mocho:depicts foaf:depicts)
 AnnotationAssertion(rdfs:label mocho:depicts "mocho:depicts"@en)
+AnnotationAssertion(skos:definition mocho:depicts "A resource linked to something it shows in visual form, such as an agent, place, object, event or work."@en)
 
 # Object Property: mocho:embodiedBy (mocho:embodiedBy)
 
+AnnotationAssertion(dcterms:source mocho:embodiedBy openwemi:manifestedBy)
 AnnotationAssertion(rdfs:label mocho:embodiedBy "mocho:embodiedBy"@en)
+AnnotationAssertion(skos:definition mocho:embodiedBy "An expression linked to a manifestation that embodies it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:embodiedBy mocho:Expression)
 AnnotationAssertion(schema:rangeIncludes mocho:embodiedBy mocho:Manifestation)
 SubObjectPropertyOf(mocho:embodiedBy openwemi:manifestedBy)
@@ -851,14 +861,18 @@ InverseObjectProperties(mocho:embodiedBy mocho:embodies)
 
 # Object Property: mocho:embodies (mocho:embodies)
 
+AnnotationAssertion(dcterms:source mocho:embodies openwemi:manifests)
 AnnotationAssertion(rdfs:label mocho:embodies "mocho:embodies"@en)
+AnnotationAssertion(skos:definition mocho:embodies "A manifestation linked to the expression it embodies."@en)
 AnnotationAssertion(schema:domainIncludes mocho:embodies mocho:Manifestation)
 AnnotationAssertion(schema:rangeIncludes mocho:embodies mocho:Expression)
 SubObjectPropertyOf(mocho:embodies openwemi:manifests)
 
 # Object Property: mocho:exemplifiedBy (mocho:exemplifiedBy)
 
+AnnotationAssertion(dcterms:source mocho:exemplifiedBy openwemi:instantiatedBy)
 AnnotationAssertion(rdfs:label mocho:exemplifiedBy "mocho:exemplifiedBy"@en)
+AnnotationAssertion(skos:definition mocho:exemplifiedBy "A manifestation linked to an item that is an exemplar of it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:exemplifiedBy mocho:Manifestation)
 AnnotationAssertion(schema:rangeIncludes mocho:exemplifiedBy mocho:Item)
 SubObjectPropertyOf(mocho:exemplifiedBy openwemi:instantiatedBy)
@@ -866,7 +880,9 @@ InverseObjectProperties(mocho:exemplifiedBy mocho:exemplifies)
 
 # Object Property: mocho:exemplifies (mocho:exemplifies)
 
+AnnotationAssertion(dcterms:source mocho:exemplifies openwemi:instantiates)
 AnnotationAssertion(rdfs:label mocho:exemplifies "mocho:exemplifies"@en)
+AnnotationAssertion(skos:definition mocho:exemplifies "An item linked to the manifestation of which it is an exemplar."@en)
 AnnotationAssertion(schema:domainIncludes mocho:exemplifies mocho:Item)
 AnnotationAssertion(schema:rangeIncludes mocho:exemplifies mocho:Manifestation)
 SubObjectPropertyOf(mocho:exemplifies openwemi:instantiates)
@@ -882,7 +898,9 @@ InverseObjectProperties(mocho:exemplifiesWork mocho:workExemplifiedBy)
 
 # Object Property: mocho:expressedBy (mocho:expressedBy)
 
+AnnotationAssertion(dcterms:source mocho:expressedBy openwemi:expressedBy)
 AnnotationAssertion(rdfs:label mocho:expressedBy "mocho:expressedBy"@en)
+AnnotationAssertion(skos:definition mocho:expressedBy "A work linked to an expression that expresses it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:expressedBy mocho:Work)
 AnnotationAssertion(schema:rangeIncludes mocho:expressedBy mocho:Expression)
 SubObjectPropertyOf(mocho:expressedBy openwemi:expressedBy)
@@ -890,7 +908,9 @@ InverseObjectProperties(mocho:expressedBy mocho:expresses)
 
 # Object Property: mocho:expresses (mocho:expresses)
 
+AnnotationAssertion(dcterms:source mocho:expresses openwemi:expresses)
 AnnotationAssertion(rdfs:label mocho:expresses "mocho:expresses"@en)
+AnnotationAssertion(skos:definition mocho:expresses "An expression linked to the work it expresses."@en)
 AnnotationAssertion(schema:domainIncludes mocho:expresses mocho:Expression)
 AnnotationAssertion(schema:rangeIncludes mocho:expresses mocho:Work)
 SubObjectPropertyOf(mocho:expresses openwemi:expresses)
@@ -1108,8 +1128,10 @@ InverseObjectProperties(mocho:hasTimeSpan mocho:isTimeSpanOf)
 
 # Object Property: mocho:hierarchyType (mocho:hierarchyType)
 
+AnnotationAssertion(dcterms:source mocho:hierarchyType ddb:hierarchyType)
 AnnotationAssertion(rdfs:comment mocho:hierarchyType "Links a DDB ProvidedCHO to its DDB hierarchy type concept (vocnet hierarchietyp, http://ddb.vocnet.org/hierarchietyp/). Replaces ddb:hierarchyType, which DDB-EDM declares a datatype property although the transform writes concept IRIs as its values."@en)
 AnnotationAssertion(rdfs:label mocho:hierarchyType "mocho:hierarchyType"@en)
+AnnotationAssertion(skos:definition mocho:hierarchyType "A resource linked to the DDB hierarchy type (vocnet hierarchietyp) that states what kind of unit it is within an archival or bibliographic hierarchy, such as holding, file, volume, issue or article."@en)
 ObjectPropertyRange(mocho:hierarchyType skos:Concept)
 
 # Object Property: mocho:isArchitectOf (mocho:isArchitectOf)
@@ -1138,7 +1160,9 @@ AnnotationAssertion(schema:domainIncludes mocho:isCommissionerOf mocho:Agent)
 
 # Object Property: mocho:isContributorOf (mocho:isContributorOf)
 
+AnnotationAssertion(dcterms:source mocho:isContributorOf dcterms:contributor)
 AnnotationAssertion(rdfs:label mocho:isContributorOf "mocho:isContributorOf"@en)
+AnnotationAssertion(skos:definition mocho:isContributorOf "An agent linked to a resource to which it made contributions."@en)
 AnnotationAssertion(schema:domainIncludes mocho:isContributorOf mocho:Agent)
 
 # Object Property: mocho:isCreatorOf (mocho:isCreatorOf)
@@ -1150,7 +1174,10 @@ AnnotationAssertion(schema:domainIncludes mocho:isCreatorOf mocho:Agent)
 
 # Object Property: mocho:isDedicateeOf (mocho:isDedicateeOf)
 
+AnnotationAssertion(dcterms:source mocho:isDedicateeOf rdai:P40025)
+AnnotationAssertion(dcterms:source mocho:isDedicateeOf rdaw:P10069)
 AnnotationAssertion(rdfs:label mocho:isDedicateeOf "mocho:isDedicateeOf"@en)
+AnnotationAssertion(skos:definition mocho:isDedicateeOf "An agent linked to a work or item dedicated to it, in acknowledgement of that agent's inspiration or support."@en)
 AnnotationAssertion(schema:domainIncludes mocho:isDedicateeOf mocho:Agent)
 
 # Object Property: mocho:isDedicatorOf (mocho:isDedicatorOf)
@@ -1231,7 +1258,9 @@ AnnotationAssertion(schema:domainIncludes mocho:isRelatedAgentOf mocho:Agent)
 
 # Object Property: mocho:isReproductionOf (mocho:isReproductionOf)
 
+AnnotationAssertion(dcterms:source mocho:isReproductionOf dcterms:isFormatOf)
 AnnotationAssertion(rdfs:label mocho:isReproductionOf "mocho:isReproductionOf"@en)
+AnnotationAssertion(skos:definition mocho:isReproductionOf "A manifestation linked to the item or manifestation whose content it reproduces in another format, such as a full digitisation."@en)
 AnnotationAssertion(schema:domainIncludes mocho:isReproductionOf mocho:Manifestation)
 SubObjectPropertyOf(mocho:isReproductionOf dcterms:isFormatOf)
 
@@ -1260,7 +1289,9 @@ AnnotationAssertion(schema:domainIncludes mocho:isTimeSpanOf mocho:TimeSpan)
 
 # Object Property: mocho:manifestedBy (mocho:manifestedBy)
 
+AnnotationAssertion(dcterms:source mocho:manifestedBy openwemi:manifestedBy)
 AnnotationAssertion(rdfs:label mocho:manifestedBy "mocho:manifestedBy"@en)
+AnnotationAssertion(skos:definition mocho:manifestedBy "A work linked directly to a manifestation that manifests it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:manifestedBy mocho:Work)
 AnnotationAssertion(schema:rangeIncludes mocho:manifestedBy mocho:Manifestation)
 SubObjectPropertyOf(mocho:manifestedBy openwemi:manifestedBy)
@@ -1268,7 +1299,9 @@ InverseObjectProperties(mocho:manifestedBy mocho:manifests)
 
 # Object Property: mocho:manifests (mocho:manifests)
 
+AnnotationAssertion(dcterms:source mocho:manifests openwemi:manifests)
 AnnotationAssertion(rdfs:label mocho:manifests "mocho:manifests"@en)
+AnnotationAssertion(skos:definition mocho:manifests "A manifestation linked directly to the work it manifests."@en)
 AnnotationAssertion(schema:domainIncludes mocho:manifests mocho:Manifestation)
 AnnotationAssertion(schema:rangeIncludes mocho:manifests mocho:Work)
 SubObjectPropertyOf(mocho:manifests openwemi:manifests)
@@ -1282,13 +1315,17 @@ ObjectPropertyRange(mocho:mediaType skos:Concept)
 
 # Object Property: mocho:relatedEndeavor (mocho:relatedEndeavor)
 
+AnnotationAssertion(dcterms:source mocho:relatedEndeavor dcterms:relation)
 AnnotationAssertion(rdfs:label mocho:relatedEndeavor "mocho:relatedEndeavor"@en)
+AnnotationAssertion(skos:definition mocho:relatedEndeavor "A work, expression, manifestation or item linked to another work, expression, manifestation or item to which it is related in some way."@en)
 SubObjectPropertyOf(mocho:relatedEndeavor dcterms:relation)
 SymmetricObjectProperty(mocho:relatedEndeavor)
 
 # Object Property: mocho:representedBy (mocho:representedBy)
 
+AnnotationAssertion(dcterms:source mocho:representedBy openwemi:instantiatedBy)
 AnnotationAssertion(rdfs:label mocho:representedBy "mocho:representedBy"@en)
+AnnotationAssertion(skos:definition mocho:representedBy "An expression linked to an item that represents it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:representedBy mocho:Expression)
 AnnotationAssertion(schema:rangeIncludes mocho:representedBy mocho:Item)
 SubObjectPropertyOf(mocho:representedBy openwemi:instantiatedBy)
@@ -1296,7 +1333,9 @@ InverseObjectProperties(mocho:representedBy mocho:represents)
 
 # Object Property: mocho:represents (mocho:represents)
 
+AnnotationAssertion(dcterms:source mocho:represents openwemi:instantiates)
 AnnotationAssertion(rdfs:label mocho:represents "mocho:represents"@en)
+AnnotationAssertion(skos:definition mocho:represents "An item linked to the expression it represents."@en)
 AnnotationAssertion(schema:domainIncludes mocho:represents mocho:Item)
 AnnotationAssertion(schema:rangeIncludes mocho:represents mocho:Expression)
 SubObjectPropertyOf(mocho:represents openwemi:instantiates)
@@ -1310,7 +1349,9 @@ ObjectPropertyRange(mocho:sector skos:Concept)
 
 # Object Property: mocho:workExemplifiedBy (mocho:workExemplifiedBy)
 
+AnnotationAssertion(dcterms:source mocho:workExemplifiedBy openwemi:instantiatedBy)
 AnnotationAssertion(rdfs:label mocho:workExemplifiedBy "mocho:workExemplifiedBy"@en)
+AnnotationAssertion(skos:definition mocho:workExemplifiedBy "A work linked to an item that is an exemplar of it."@en)
 AnnotationAssertion(schema:domainIncludes mocho:workExemplifiedBy mocho:Work)
 AnnotationAssertion(schema:rangeIncludes mocho:workExemplifiedBy mocho:Item)
 SubObjectPropertyOf(mocho:workExemplifiedBy openwemi:instantiatedBy)
@@ -1386,10 +1427,14 @@ AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/datatype/P301
 
 # Data Property: edm:begin (edm:begin)
 
+AnnotationAssertion(rdfs:comment edm:begin "This property denotes the start date of a period of time."@en)
+AnnotationAssertion(rdfs:comment edm:begin "If the specializations of, for example, date of birth, cannot be used then this property provides a generic start date."@en)
 AnnotationAssertion(rdfs:label edm:begin "edm:begin"@en)
 
 # Data Property: edm:end (edm:end)
 
+AnnotationAssertion(rdfs:comment edm:end "This property denotes the end date of a period of time."@en)
+AnnotationAssertion(rdfs:comment edm:end "If the specializations of begin and end dates cannot be used, for example, date of death, this property provides a generic end date."@en)
 AnnotationAssertion(rdfs:label edm:end "edm:end"@en)
 
 # Data Property: wdt:P791 (wdt:P791)
@@ -1398,13 +1443,15 @@ SubDataPropertyOf(wdt:P791 mocho:hasIdentifier)
 
 # Data Property: mocho:hasIdentifier (mocho:hasIdentifier)
 
+AnnotationAssertion(dcterms:source mocho:hasIdentifier dc:identifier)
 AnnotationAssertion(rdfs:comment mocho:hasIdentifier "Generic hub for identifier strings of a resource or agent, e.g. the ISIL of a data provider (wdt:P791). A datatype property: its values are literals."@en)
 AnnotationAssertion(rdfs:label mocho:hasIdentifier "mocho:hasIdentifier"@en)
+AnnotationAssertion(skos:definition mocho:hasIdentifier "A string that identifies a resource or agent within a given context, such as the ISIL of a data provider."@en)
 
 # Data Property: mocho:mimeType (mocho:mimeType)
 
-AnnotationAssertion(rdfs:comment mocho:mimeType "MIME type of the digital binary associated with this WebResource. Sourced from binaries.binary[].mimetype in the DDB JSON API response (non-EDM field). Example: \"image/jpeg\"."@en)
 AnnotationAssertion(rdfs:label mocho:mimeType "mocho:mimeType"@en)
+AnnotationAssertion(skos:definition mocho:mimeType "The MIME type (IANA media type) of the digital file associated with a web resource, such as image/jpeg."@en)
 DataPropertyDomain(mocho:mimeType edm:WebResource)
 DataPropertyRange(mocho:mimeType xsd:string)
 
@@ -1689,7 +1736,10 @@ SubClassOf(aco:AudioManifestation mocho:Manifestation)
 
 # Class: mocho:Agent (mocho:Agent)
 
+AnnotationAssertion(dcterms:source mocho:Agent dcterms:Agent)
+AnnotationAssertion(dcterms:source mocho:Agent rico:Agent)
 AnnotationAssertion(rdfs:label mocho:Agent "mocho:Agent"@en)
+AnnotationAssertion(skos:definition mocho:Agent "An entity that acts or has the power to act, such as a person, a group of persons, or a mechanism created by them."@en)
 SubClassOf(mocho:Agent dcterms:Agent)
 DisjointClasses(mocho:Agent mocho:Event)
 DisjointClasses(mocho:Agent mocho:Place)
@@ -1711,7 +1761,9 @@ SubClassOf(mocho:Conference mocho:Event)
 
 # Class: mocho:CorporateBody (mocho:CorporateBody)
 
+AnnotationAssertion(dcterms:source mocho:CorporateBody rdac:C10005)
 AnnotationAssertion(rdfs:label mocho:CorporateBody "mocho:CorporateBody"@en)
+AnnotationAssertion(skos:definition mocho:CorporateBody "A collective agent who is composed of persons who are organized for a common purpose or activity."@en)
 SubClassOf(mocho:CorporateBody mocho:CollectiveAgent)
 DisjointClasses(mocho:CorporateBody mocho:Person)
 
@@ -1723,7 +1775,10 @@ AnnotationAssertion(skos:definition mocho:CulturalHeritage "A legacy, tangible o
 
 # Class: mocho:Event (mocho:Event)
 
+AnnotationAssertion(dcterms:source mocho:Event crm:E5_Event)
+AnnotationAssertion(dcterms:source mocho:Event edm:Event)
 AnnotationAssertion(rdfs:label mocho:Event "mocho:Event"@en)
+AnnotationAssertion(skos:definition mocho:Event "Something that happens, described by the time span and place in which it happens and by the agents, things and concepts involved in it, each in its role; for example, the production of a print in which an agent took part as engraver."@en)
 DisjointClasses(mocho:Event mocho:Place)
 
 # Class: mocho:Expression (mocho:Expression)
@@ -1738,7 +1793,9 @@ SubClassOf(mocho:Expression openwemi:Expression)
 
 # Class: mocho:Family (mocho:Family)
 
+AnnotationAssertion(dcterms:source mocho:Family rdac:C10008)
 AnnotationAssertion(rdfs:label mocho:Family "mocho:Family"@en)
+AnnotationAssertion(skos:definition mocho:Family "A collective agent who is composed of persons who are related by birth, marriage, adoption, civil union, or similar legal status, or who otherwise present themselves as a family."@en)
 SubClassOf(mocho:Family mocho:CollectiveAgent)
 
 # Class: mocho:ImmovableHeritage (mocho:ImmovableHeritage)
@@ -1790,12 +1847,16 @@ SubClassOf(mocho:MovableHeritage mocho:TangibleHeritage)
 
 # Class: mocho:Person (mocho:Person)
 
+AnnotationAssertion(dcterms:source mocho:Person rdac:C10004)
 AnnotationAssertion(rdfs:label mocho:Person "mocho:Person"@en)
+AnnotationAssertion(skos:definition mocho:Person "An agent who is an individual human being who lives or is assumed to have lived."@en)
 SubClassOf(mocho:Person mocho:Agent)
 
 # Class: mocho:Place (mocho:Place)
 
+AnnotationAssertion(dcterms:source mocho:Place rdac:C10009)
 AnnotationAssertion(rdfs:label mocho:Place "mocho:Place"@en)
+AnnotationAssertion(skos:definition mocho:Place "A given extent of space."@en)
 SubClassOf(mocho:Place dcterms:Location)
 
 # Class: mocho:TangibleHeritage (mocho:TangibleHeritage)
@@ -1809,7 +1870,10 @@ SubClassOf(mocho:TangibleHeritage mocho:CulturalHeritage)
 
 # Class: mocho:TimeSpan (mocho:TimeSpan)
 
+AnnotationAssertion(dcterms:source mocho:TimeSpan rdac:C10010)
+AnnotationAssertion(dcterms:source mocho:TimeSpan edm:TimeSpan)
 AnnotationAssertion(rdfs:label mocho:TimeSpan "mocho:TimeSpan"@en)
+AnnotationAssertion(skos:definition mocho:TimeSpan "A period of time, as an abstract temporal extent with a beginning, an end and a duration, any of which may be known only approximately, such as a day, a year, a century or a date range."@en)
 SubClassOf(mocho:TimeSpan dcterms:PeriodOfTime)
 
 # Class: mocho:Work (mocho:Work)

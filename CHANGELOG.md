@@ -12,6 +12,7 @@
 - `dc:title` and `dcterms:alternative` are annotation properties (`cls-D78`): DCMI gives `dc:title` no range, and an alternative title is a kind of title; the sub-property axioms `rico:title` ⊑ `dc:title` and `dcterms:alternative` ⊑ `dc:title` are withdrawn.
 - The six FRBR Core class tops (`frbr:ResponsibleEntity`, `Person`, `CorporateBody`, `Place`, `Event`, `Concept`) are removed, so MOCHO declares no FRBR Core class; `mocho:Place` sits below `dcterms:Location`; `mocho:Event` has no generic top (`cls-D80`).
 - `mocho:Concept` is retired (`cls-D80`).
+- 29 MOCHO terms that had no definition (the agent, place, time-span and event classes, the WEMI link properties, and `depicts`, `depictedBy`, `isContributorOf`, `isDedicateeOf`, `isReproductionOf`, `hierarchyType`, `hasIdentifier`, `mimeType`) now carry a `skos:definition` and, except `mimeType`, its `dcterms:source`; the `rdfs:comment` of `mocho:mimeType` and the FRBR Core comments of `mocho:adapts` and `mocho:adaptedBy` are replaced by the definitions. `edm:begin` and `edm:end` carry EDM's definition and comment as `rdfs:comment` (`cls-D67`).
 
 ## [v2.0] — 2026-12-17
 
