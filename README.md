@@ -2,7 +2,7 @@
 
 MOCHO /ˈmo.tʃo/ is a middle ontology for the metadata of the [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/) (DDB).
 It links DDB records, which the DDB delivers in the Europeana Data Model (EDM), to the domain ontologies of the DDB sectors: RDA, Records in Contexts (RiC-O), CIDOC CRM with LRMoo, the Music Ontology, the Audio Commons Ontology (ACO) and EBUCore Plus.
-MOCHO is a hub layer: each source class or property sits below a MOCHO hub, and each hub sits below a generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI).
+MOCHO is a hub layer: each source class or property sits below a MOCHO hub, and each hub sits below a generic top where one exists (Dublin Core, OpenWEMI).
 At the WEMI levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI, and a level axiom is stated only for classes that their own source defines at that level.
 The [GEMEA](https://github.com/ISE-FIZKarlsruhe/gemea) /ɡəˈmeɪ.jə/ knowledge graph uses MOCHO for 27.5 million DDB objects.
 
