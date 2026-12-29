@@ -18,6 +18,7 @@
 ### Added
 
 - `crm:P7_took_place_at` and `crm:P4_has_time-span`, with their CIDOC CRM 7.1.3 label and definition, as members of `mocho:hasPlace` and `mocho:hasTimeSpan`, for the place and time span of sector 6 (Museum) event nodes; the event type is `edm:hasType` from DDB-EDM v1.0, without a MOCHO hub (`cls-D83`).
+- `crm:P12i_was_present_at`, with its CIDOC CRM 7.1.3 label and definition and a display label, links a record to each of its sector 6 (Museum) event nodes, whatever the event type; no MOCHO hub, as for `edm:hasType` (`cls-D83` second amendment).
 
 ## [v2.0] — 2026-12-17
 
