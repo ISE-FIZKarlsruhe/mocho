@@ -19,4 +19,4 @@ Licences were checked on 2026-12-13, in the file itself or, where the file has n
 
 Some mirrors are pre-processed before the ODK reads them (spurious declarations and axioms removed); `src/ontology/imports/stripped-terms.tsv` lists each removal with its reason.
 
-Retired in v2.0, no longer mirrored: DoCO, FaBiO, FRBR Core (its classes stay referenced by IRI), LIO and VRA Core.
+Retired in v2.0, no longer mirrored: DoCO, FaBiO, FRBR Core, LIO and VRA Core.

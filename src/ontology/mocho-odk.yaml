@@ -19,7 +19,7 @@ description: >
   (RiC-O), CIDOC CRM with LRMoo, the Music Ontology, the Audio Commons Ontology
   and EBUCore Plus. mocho is a hub layer: each
   source class or property sits below a mocho hub, and each hub sits below a
-  generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI). At the WEMI
+  generic top where one exists (Dublin Core, OpenWEMI). At the WEMI
   levels (Work, Expression, Manifestation, Item) the hubs sit below OpenWEMI,
   and a level axiom is stated only for classes that their own source defines
   at that level.

@@ -28,9 +28,8 @@
   and EBUCore Plus <a href="#ref-8">[8]</a>, the Music Ontology <a href="#ref-6">[6]</a> and the
   Audio Commons Ontology (ACO) <a href="#ref-7">[7]</a> for media libraries (sector 5).
   Records of sectors 4 (Research) and 7 (Other) have no sector standard and are typed by the media-type dispatch.
-  Each source class or property sits below a MOCHO hub, and each hub sits below a generic top:
-  OpenWEMI <a href="#ref-9">[9]</a> for the WEMI levels, Dublin Core for properties, and FRBR Core and DCMI
-  classes for agents, places, events and concepts.
+  Each source class or property sits below a MOCHO hub, and each hub sits below a generic top where one exists:
+  OpenWEMI <a href="#ref-9">[9]</a> for the WEMI levels, Dublin Core for properties, and DCMI classes for agents, places and time spans.
   The GEMEA /ɡəˈmeɪ.jə/ knowledge graph uses MOCHO for 27.5 million DDB objects.
 </p>
 
@@ -148,8 +147,7 @@
   The heritage tree is not under WEMI, since tangible heritage is physical and a Work is abstract.
   SHACL connects the two trees: tangible heritage must also be a <code>mocho:Item</code>, and
   intangible heritage a <code>mocho:Work</code>.
-  Agents, places, events, time spans and concepts are context classes below the FRBR Core
-  <a href="#ref-14">[14]</a> and DCMI classes, which MOCHO declares by IRI without importing FRBR Core.
+  Agents, places, events and time spans are context classes; agents, places and time spans sit below the DCMI classes, which MOCHO declares by IRI.
 </p>
 
 <figure class="mocho-fig">
@@ -295,18 +293,18 @@
   <div style="overflow-x:auto">
     <table>
       <thead>
-        <tr><th>Retired</th><th>Reason</th><th>In 2.0</th></tr>
+        <tr><th>Retired</th><th>Reason</th><th>In 2.1</th></tr>
       </thead>
       <tbody>
         <tr>
           <td>FRBR Core</td>
           <td>Its four levels are pairwise disjoint, so it cannot be the top for RiC-O's two-level classes; OpenWEMI took over the levels in 1.1.</td>
-          <td>Not imported. Six classes (<code>frbr:ResponsibleEntity</code>, <code>Person</code>, <code>CorporateBody</code>, <code>Place</code>, <code>Concept</code>, <code>Event</code>) are declared by IRI as tops of MOCHO's context classes; FRBR Core properties map to MOCHO in SSSOM, without axioms.</td>
+          <td>Not imported; MOCHO declares no FRBR Core class. Seven of its properties (the three WEMI link pairs and <code>frbr:relatedEndeavour</code>) map to MOCHO in SSSOM, without axioms.</td>
         </tr>
         <tr>
           <td>FaBiO</td>
           <td>Builds on FRBR Core: its Expression&ndash;Manifestation link is <code>frbr:embodiment</code>.</td>
-          <td>SSSOM rows only.</td>
+          <td>Four of its properties map to MOCHO in SSSOM, without axioms.</td>
         </tr>
         <tr>
           <td>VRA Core</td>

@@ -10,7 +10,7 @@ abstract: >
   Europeana Data Model (EDM), to the domain ontologies of the DDB sectors: RDA, RiC-O, CIDOC CRM with
   LRMoo, the Music Ontology, the Audio Commons Ontology and EBUCore Plus.
   Each source class or property sits below a MOCHO hub, and each hub below a
-  generic top (Dublin Core, OpenWEMI, FRBR Core classes by IRI).
+  generic top where one exists (Dublin Core, OpenWEMI).
 authors:
   - family-names: Tan
     given-names: Mary Ann
