@@ -162,6 +162,7 @@ Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10256>))
 Declaration(ObjectProperty(<http://rdaregistry.info/Elements/w/object/P10287>))
 Declaration(ObjectProperty(crm:P109_has_current_or_former_curator))
 Declaration(ObjectProperty(crm:P11_had_participant))
+Declaration(ObjectProperty(crm:P12i_was_present_at))
 Declaration(ObjectProperty(crm:P4_has_time-span))
 Declaration(ObjectProperty(crm:P62_depicts))
 Declaration(ObjectProperty(crm:P70_documents))
@@ -783,6 +784,24 @@ SubObjectPropertyOf(crm:P109_has_current_or_former_curator mocho:hasRelatedAgent
 AnnotationAssertion(rdfs:label crm:P11_had_participant "P11 had participant"@en)
 AnnotationAssertion(rdfs:label crm:P11_had_participant "crm:P11 \"had participant\""@en)
 SubObjectPropertyOf(crm:P11_had_participant mocho:hasRelatedAgent)
+
+# Object Property: crm:P12i_was_present_at (P12i was present at)
+
+AnnotationAssertion(rdfs:comment crm:P12i_was_present_at "Quantification of the inverse property: many to many, necessary (1,n:0,n)
+
+Scope note of the inverse property:
+This property describes the active or passive presence of an E77 Persistent Item in an instance of E5 Event without implying any specific role. 
+It documents known events in which an instance of E77 Persistent Item was present during the course of its life or history. For example, an object may be the desk, now in a museum, on which a treaty was signed. The instance of E53 Place and the instance of E52 Time-Span where and when these events happened provide constraints about the presence of the related instance E77 Persistent Item in the past. Instances of E90 Symbolic Object, in particular information objects, are physically present in events via at least one of the instances of E18 Physical Thing carrying them. Note, that the human mind can be such a carrier. A precondition for a transfer of information to a person or another new physical carrier is the presence of the respective information object and this person or physical thing in one event.
+
+Examples of the inverse property:
+- Deckchair 42 (E19) was present at the sinking of the Titanic (E5). (Aldridge, 2008)
+
+In First Order Logic of the inverse property:
+- P12(x,y) ⇒ E5(x)
+- P12(x,y) ⇒ E77(y)
+"@en)
+AnnotationAssertion(rdfs:label crm:P12i_was_present_at "P12i was present at"@en)
+AnnotationAssertion(rdfs:label crm:P12i_was_present_at "crm:P12i \"was present at\""@en)
 
 # Object Property: crm:P4_has_time-span (P4 has time-span)
 
