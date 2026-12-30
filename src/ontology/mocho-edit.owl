@@ -73,6 +73,7 @@ Declaration(Class(crm:E52_Time-Span))
 Declaration(Class(crm:E53_Place))
 Declaration(Class(crm:E55_Type))
 Declaration(Class(crm:E5_Event))
+Declaration(Class(crm:E65_Creation))
 Declaration(Class(crm:E78_Curated_Holding))
 Declaration(Class(gndo:ConferenceOrEvent))
 Declaration(Class(openwemi:Expression))
@@ -1720,6 +1721,23 @@ AnnotationAssertion(rdfs:label crm:E55_Type "crm:E55 \"Type\""@en)
 
 AnnotationAssertion(rdfs:label crm:E5_Event "crm:E5 \"Event\""@en)
 SubClassOf(crm:E5_Event mocho:Event)
+
+# Class: crm:E65_Creation (E65 Creation)
+
+AnnotationAssertion(rdfs:comment crm:E65_Creation "Scope note:
+This class comprises events that result in the creation of conceptual items or immaterial products, such as legends, poems, texts, music, images, movies, laws, types, etc.
+
+Examples:
+- the framing of the U.S. Constitution (Farrand, 1913)
+- the drafting of U.N. Resolution 1441 (United Nations Security Council, 2002)
+
+In First Order Logic:
+- E65(x) ⇒ E7(x)
+- E65(x) ⇒ E63(x)
+"@en)
+AnnotationAssertion(rdfs:label crm:E65_Creation "E65 Creation"@en)
+AnnotationAssertion(rdfs:label crm:E65_Creation "crm:E65 \"Creation\""@en)
+SubClassOf(crm:E65_Creation mocho:Event)
 
 # Class: crm:E78_Curated_Holding (crm:E78 "Curated Holding")
 
