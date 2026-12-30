@@ -261,6 +261,7 @@ Declaration(AnnotationProperty(dcterms:alternative))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/a/datatype/P50006>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40162>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30020>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30106>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30107>))
 Declaration(DataProperty(edm:begin))
 Declaration(DataProperty(edm:end))
@@ -1496,6 +1497,11 @@ AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P401
 
 AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/datatype/P30020> <http://rdaregistry.info/Elements/m/datatype/>)
 AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/datatype/P30020> "is part of manifestation"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/m/datatype/P30106> (has series statement)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/m/datatype/P30106> <http://rdaregistry.info/Elements/m/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/m/datatype/P30106> "has series statement"@en)
 
 # Data Property: <http://rdaregistry.info/Elements/m/datatype/P30107> (has edition statement)
 

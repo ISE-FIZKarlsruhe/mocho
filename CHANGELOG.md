@@ -20,6 +20,7 @@
 - `crm:P7_took_place_at` and `crm:P4_has_time-span`, with their CIDOC CRM 7.1.3 label and definition, as members of `mocho:hasPlace` and `mocho:hasTimeSpan`, for the place and time span of sector 6 (Museum) event nodes; the event type is `edm:hasType` from DDB-EDM v1.0, without a MOCHO hub (`cls-D83`).
 - `crm:P12i_was_present_at`, with its CIDOC CRM 7.1.3 label and definition and a display label, links a record to each of its sector 6 (Museum) event nodes, whatever the event type; no MOCHO hub, as for `edm:hasType` (`cls-D83` second amendment).
 - `crm:E65_Creation`, with its CIDOC CRM 7.1.3 label and definition and a display label, as a member of `mocho:Event` beside `crm:E5_Event` and `crm:E12_Production`, for sector 6 (Museum) Creation event nodes (`cls-D83` third amendment).
+- RDA's datatype variant of `rdam:P30106` "has series statement" (`http://rdaregistry.info/Elements/m/datatype/P30106`), as a datatype property with its RDA 5.4.9 label and no hub, for series statements taken from a text `dcterms:isPartOf`, beside the datatype variant of `rdam:P30020` "is part of manifestation" (`cls-D84` second amendment).
 
 ## [v2.0] — 2026-12-17
 
