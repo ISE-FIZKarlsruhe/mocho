@@ -20,6 +20,7 @@
 - `crm:P7_took_place_at` and `crm:P4_has_time-span`, with their CIDOC CRM 7.1.3 label and definition, as members of `mocho:hasPlace` and `mocho:hasTimeSpan`, for the place and time span of sector 6 (Museum) event nodes; the event type is `edm:hasType` from DDB-EDM v1.0, without a MOCHO hub (`cls-D83`).
 - `crm:P12i_was_present_at`, with its CIDOC CRM 7.1.3 label and definition and a display label, links a record to each of its sector 6 (Museum) event nodes, whatever the event type; no MOCHO hub, as for `edm:hasType` (`cls-D83` second amendment).
 - `crm:E65_Creation`, with its CIDOC CRM 7.1.3 label and definition and a display label, as a member of `mocho:Event` beside `crm:E5_Event` and `crm:E12_Production`, for sector 6 (Museum) Creation event nodes (`cls-D83` third amendment).
+- RDA's datatype variants of four Item elements, `rdai:P40028` "has note on item", `rdai:P40078` "has related timespan of item", `rdai:P40082` "has title of item" and `rdai:P40086` "has variant title of item" (`http://rdaregistry.info/Elements/i/datatype/…`), as datatype properties with their RDA 5.4.9 labels and no hub, for Item records, beside the datatype variant of `rdai:P40162` "has location of item" (`cls-D86` decision 8).
 
 ## [v2.0] — 2026-12-17
 
