@@ -259,6 +259,10 @@ Declaration(DataProperty(dc:publisher))
 Declaration(AnnotationProperty(dc:title))
 Declaration(AnnotationProperty(dcterms:alternative))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/a/datatype/P50006>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40028>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40078>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40082>))
+Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40086>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/i/datatype/P40162>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30020>))
 Declaration(DataProperty(<http://rdaregistry.info/Elements/m/datatype/P30106>))
@@ -1487,6 +1491,26 @@ AnnotationAssertion(rdfs:label dcterms:alternative "Alternative Title"@en)
 AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/a/datatype/P50006> <http://rdaregistry.info/Elements/a/datatype/>)
 AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/a/datatype/P50006> "has identifier for corporate body"@en)
 SubDataPropertyOf(<http://rdaregistry.info/Elements/a/datatype/P50006> mocho:hasIdentifier)
+
+# Data Property: <http://rdaregistry.info/Elements/i/datatype/P40028> (has note on item)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/datatype/P40028> <http://rdaregistry.info/Elements/i/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P40028> "has note on item"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/i/datatype/P40078> (has related timespan of item)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/datatype/P40078> <http://rdaregistry.info/Elements/i/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P40078> "has related timespan of item"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/i/datatype/P40082> (has title of item)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/datatype/P40082> <http://rdaregistry.info/Elements/i/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P40082> "has title of item"@en)
+
+# Data Property: <http://rdaregistry.info/Elements/i/datatype/P40086> (has variant title of item)
+
+AnnotationAssertion(rdfs:isDefinedBy <http://rdaregistry.info/Elements/i/datatype/P40086> <http://rdaregistry.info/Elements/i/datatype/>)
+AnnotationAssertion(rdfs:label <http://rdaregistry.info/Elements/i/datatype/P40086> "has variant title of item"@en)
 
 # Data Property: <http://rdaregistry.info/Elements/i/datatype/P40162> (has location of item)
 
