@@ -14,6 +14,7 @@
 - `mocho:Concept` is retired (`cls-D80`).
 - 29 MOCHO terms that had no definition (the agent, place, time-span and event classes, the WEMI link properties, and `depicts`, `depictedBy`, `isContributorOf`, `isDedicateeOf`, `isReproductionOf`, `hierarchyType`, `hasIdentifier`, `mimeType`) now carry a `skos:definition` and, except `mimeType`, its `dcterms:source`; the `rdfs:comment` of `mocho:mimeType` and the FRBR Core comments of `mocho:adapts` and `mocho:adaptedBy` are replaced by the definitions. `edm:begin` and `edm:end` carry EDM's definition and comment as `rdfs:comment` (`cls-D67`).
 - The definitions of `mocho:hasPlace` and its inverse `mocho:isPlaceOf` name events, as those of `mocho:hasTimeSpan` and `mocho:isTimeSpanOf` do. `crm:P11_had_participant`, `crm:P62_depicts` and `crm:P94_has_created` carry their CIDOC CRM label; these three and the two new members also carry a display label. `edm:hasType` has no label in DDB-EDM or EDM, so its label is MOCHO's (`cls-D83`).
+- The definitions of `mocho:hasCreator` and of the nine role hubs `mocho:hasArchitect`, `hasArtist`, `hasAuthor`, `hasCommissioner`, `hasDedicator`, `hasDesigner`, `hasIssuer`, `hasPhotographer` and `hasSculptor`, and of their inverses, name items, so a record without a work carries its creator or other work-level agent on the item (`cls-D88`); the hubs keep no domain.
 
 ### Added
 
