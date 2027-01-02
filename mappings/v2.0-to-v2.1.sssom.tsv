@@ -1,0 +1,17 @@
+# curie_map:
+#   mocho: https://w3id.org/mocho#
+#   mochorel: https://w3id.org/mocho/releases/
+#   orcid: https://orcid.org/
+#   skos: http://www.w3.org/2004/02/skos/core#
+# mapping_set_id: https://w3id.org/mocho/mappings/v2.0-to-v2.1.sssom.tsv
+# mapping_set_version: "2.1"
+# mapping_set_title: mocho v2.0 to v2.1 term mapping
+# mapping_set_description: "One row per mocho term declared in v2.0 and not in v2.1. skos:closeMatch: a retired class, mapped to its closest successor (cls-D80 second and third amendments). Every other v2.0 term keeps its IRI in v2.1. Written by hand (one row); mappings/v1-to-v2.sssom.tsv stays at v2.0."
+# creator_id:
+#   - orcid:0000-0003-3634-3550
+# license: https://creativecommons.org/licenses/by/4.0/
+# object_source: mochorel:2.1/mocho-full.owl
+# object_source_version: "2.1"
+# mapping_date: 2026-12-29
+subject_id	subject_label	subject_type	predicate_id	object_id	object_label	object_type	mapping_justification	author_id	subject_source	comment
+mocho:Concept	mocho:Concept	owl class	skos:closeMatch	skos:Concept	Concept	owl class	semapv:ManualMappingCuration	orcid:0000-0003-3634-3550	mochorel:2.0/mocho-full.owl	cls-D80 second amendment: mocho:Concept is retired in v2.1; rico:Concept, crm:E55_Type and mo:ReleaseType map to skos:Concept by skos:closeMatch in mocho-members.sssom.tsv
